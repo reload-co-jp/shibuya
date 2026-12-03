@@ -2758,17 +2758,20 @@
     "type": "event",
     "title": "W CONCEPTがラフォーレ原宿でリレー形式のPOP UP、第1弾は韓国ブランド「RE RHEE」",
     "summary": "韓国のファッションプラットフォーム「W CONCEPT」がラフォーレ原宿1Fで長期POPUP STOREを始める。第1弾は韓国デザイナーズブランド「RE RHEE（リイ）」で、2026年11月12日〜12月7日に展開する。",
-    "body": "韓国を代表するファッションプラットフォーム「**W CONCEPT**」が、ラフォーレ原宿1Fで長期のPOPUP STOREを始める。新世界グループとW CONCEPTが主催するリレー形式のポップアップで、数週間ごとに取り扱いブランドを入れ替える。\n\n## 第1弾「RE RHEE」\n\n第1弾は、洗練されたシルエットと現代的な感性を備えた韓国のデザイナーズブランド「**RE RHEE（リイ）**」。最新コレクションを中心に展開し、CASHMERE WOOL BLEND HOODED BELTED COAT（61,900円）、SOFT FAUX FUR JACKET（52,900円）などが並ぶ（いずれも税込）。\n\n税込30,000円以上の購入でキャップ、50,000円以上でカードウォレットなど、購入額に応じたノベルティがある（1人1点、なくなり次第終了）。\n\n## 開催概要\n\n- **期間**：2026年11月12日（木）〜12月7日（月）\n- **時間**：11:00〜20:00（12月4日は顧客招待制パーティーのため17:00まで）\n- **会場**：ラフォーレ原宿 1F\n\n最新情報はRE RHEEの公式Instagramで確認してほしい。",
+    "body": "韓国を代表するファッションプラットフォーム「**W CONCEPT**」が、ラフォーレ原宿1Fで長期のPOPUP STOREを始める。新世界グループとW CONCEPTが主催するリレー形式のポップアップで、数週間ごとに取り扱いブランドを入れ替える。\n\n## 第1弾「RE RHEE」\n\n第1弾は、洗練されたシルエットと現代的な感性を備えた韓国のデザイナーズブランド「**RE RHEE（リイ）**」。最新コレクションを中心に展開し、CASHMERE WOOL BLEND HOODED BELTED COAT（61,900円）、SOFT FAUX FUR JACKET（52,900円）などが並ぶ（いずれも税込）。\n\n税込30,000円以上の購入でキャップ、50,000円以上でカードウォレットなど、購入額に応じたノベルティがある（1人1点、なくなり次第終了）。\n\n## 第2弾「MONOROW」\n\n第2弾は、ミニマルなデザインとリサイクル素材を取り入れたものづくりで知られる韓国のバッグブランド「**MONOROW（モノロウ）**」。12月8日（火）〜27日（日）にラフォーレ原宿1Fで、日本のオフライン店舗で初販売となる新作「MARE」や、NOA BAG（税込20,700円）などのベストセラーを展開する。12月23日〜27日は税込20,000円以上の購入で「exclusive Card Wallet」を先着60名に贈る。\n\n## 開催概要\n\n- **期間**：第1弾 2026年11月12日（木）〜12月7日（月）、第2弾 12月8日（火）〜12月27日（日）\n- **時間**：11:00〜20:00（12月4日は顧客招待制パーティーのため17:00まで）\n- **会場**：ラフォーレ原宿 1F\n\n最新情報はRE RHEEの公式Instagramで確認してほしい。",
     "category": "popup",
     "area": "harajuku",
     "tags": [],
     "published_at": "2026-11-11",
     "start_at": "2026-11-12",
-    "end_at": "2026-12-07",
+    "end_at": "2026-12-27",
     "place_id": null,
     "source_id": "prtimes-harajuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000238.000077024.html",
-    "image_url": "/images/contents/149.jpg"
+    "image_url": "/images/contents/149.jpg",
+    "source_urls": [
+      "https://prtimes.jp/main/html/rd/p/000000240.000077024.html"
+    ]
   },
   {
     "id": 150,
@@ -3327,7 +3330,8 @@
     "source_id": "hikarie",
     "source_url": "https://www.hikarie.jp/event/detail/?cd=000999",
     "source_urls": [
-      "https://www.bunkamura.co.jp/gallery/exhibition/261204yabuuchi.html"
+      "https://www.bunkamura.co.jp/gallery/exhibition/261204yabuuchi.html",
+      "https://www.hikarie.jp/event/detail/index_cd-000999.html"
     ],
     "image_url": "/images/contents/179.jpg"
   },
@@ -3349,7 +3353,8 @@
     "source_id": "hikarie",
     "source_url": "https://www.hikarie.jp/event/detail/?cd=000998",
     "source_urls": [
-      "https://www.hikarie8.com/cube/exhibition/mofgmona2026"
+      "https://www.hikarie8.com/cube/exhibition/mofgmona2026",
+      "https://www.hikarie.jp/event/detail/index_cd-000998.html"
     ],
     "image_url": "/images/contents/180.jpg"
   },
@@ -3736,7 +3741,8 @@
     "source_id": "hikarie",
     "source_url": "https://www.hikarie.jp/event/detail/?cd=001001",
     "source_urls": [
-      "https://www.shibuyamov.com/aiiima/canako-inoue-2026-exhibition-helmi.html"
+      "https://www.shibuyamov.com/aiiima/canako-inoue-2026-exhibition-helmi.html",
+      "https://www.hikarie.jp/event/detail/index_cd-001001.html"
     ],
     "image_url": "/images/contents/200.jpg"
   },
@@ -3758,7 +3764,8 @@
     "source_id": "hikarie",
     "source_url": "https://www.hikarie.jp/event/detail/?cd=001000",
     "source_urls": [
-      "https://www.shibuyamov.com/aiiima/2026-the-winter-edit.html"
+      "https://www.shibuyamov.com/aiiima/2026-the-winter-edit.html",
+      "https://www.hikarie.jp/event/detail/index_cd-001000.html"
     ],
     "image_url": "/images/contents/201.jpg"
   },
@@ -4105,7 +4112,8 @@
     "source_id": "hikarie",
     "source_url": "https://www.hikarie.jp/event/detail/?cd=001003",
     "source_urls": [
-      "https://www.hikarie8.com/d47museum/exhibition/47-fashion-2027-wear-we-where"
+      "https://www.hikarie8.com/d47museum/exhibition/47-fashion-2027-wear-we-where",
+      "https://www.hikarie.jp/event/detail/index_cd-001003.html"
     ],
     "image_url": "/images/contents/219.jpg"
   },
@@ -4210,7 +4218,7 @@
     "type": "event",
     "title": "表参道ヒルズがディオールのホリデー仕様に、大階段にツリーとB3Fでポップアップ",
     "summary": "表参道ヒルズで12月11日(金)〜27日(日)、吹抜け大階段に「ディオール ホリデー ツリー」が登場し、B3Fでポップアップ「ディオール スウィート アトリエ オブ ドリームズ」が開かれる。",
-    "body": "表参道ヒルズが12月11日から、パルファン・クリスチャン・ディオールとのホリデー企画で彩られる。館内の装飾に加え、ポップアップイベントも開催する。\n\n## 見どころ\n\n- 本館の吹抜け大階段に、シュガーパウダーとジンジャーブレッドで彩られた「ディオール ホリデー ツリー」が登場する。メインエントランスにもホリデー装飾を施す\n- 館内4つのスポットを巡ってデジタルカードを集める「ディオール ホリデー ハント」（無料）\n- 本館B3F スペース オーのポップアップ「ディオール スウィート アトリエ オブ ドリームズ」では、お菓子の世界を表現した空間で限定アクティビティやブティック、テイクアウト限定カフェを展開する\n\n## 開催概要\n\n- 期間: 2026年12月11日(金)〜12月27日(日)\n- ポップアップの時間: 11:00〜21:00（最終入場20:30）\n- 会場: 表参道ヒルズ 本館（吹抜け大階段、メインエントランス、B3F スペース オー）\n- 料金: 無料（ポップアップは予約優先制。11月26日(木)から予約受付開始）\n- ポップアップ会場での支払いはキャッシュレス決済のみ\n\n予約方法など最新情報はディオールの公式サイトで確認してほしい。",
+    "body": "表参道ヒルズが12月11日から、パルファン・クリスチャン・ディオールとのホリデー企画で彩られる。館内の装飾に加え、ポップアップイベントも開催する。\n\n## 見どころ\n\n- 本館の吹抜け大階段に、シュガーパウダーとジンジャーブレッドで彩られた「ディオール ホリデー ツリー」が登場する。メインエントランスにもホリデー装飾を施す\n- 館内4つのスポットを巡ってデジタルカードを集める「ディオール ホリデー ハント」（無料）\n- 本館B3F スペース オーのポップアップ「ディオール スウィート アトリエ オブ ドリームズ」では、お菓子の世界を表現した空間で限定アクティビティやブティック、テイクアウト限定カフェを展開する\n\n## 開催概要\n\n- 期間: 2026年12月11日(金)〜12月27日(日)\n- ポップアップの時間: 11:00〜21:00（最終入場20:30）\n- 会場: 表参道ヒルズ 本館（吹抜け大階段、メインエントランス、B3F スペース オー）\n- 料金: 無料（ポップアップは予約優先制。11月26日(木)から予約受付開始）\n- ポップアップ会場での支払いはキャッシュレス決済のみ\n- ポップアップの入場にはLINE公式アカウントの友だち追加が必要。当日来場枠もある\n\n予約方法など最新情報はディオールの公式サイトで確認してほしい。",
     "category": "popup",
     "area": "omotesando",
     "tags": [
@@ -4224,7 +4232,8 @@
     "source_id": "prtimes-harajuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000041.000072321.html",
     "source_urls": [
-      "https://www.dior.com/ja_jp/beauty/sweet-atelier-of-dreams-popup.html"
+      "https://www.dior.com/ja_jp/beauty/sweet-atelier-of-dreams-popup.html",
+      "https://www.omotesandohills.com/events/event/2026/010779.html"
     ],
     "image_url": "/images/contents/225.jpg"
   },
@@ -4495,7 +4504,10 @@
     "place_id": "shibuya-hikarie",
     "source_id": "hikarie",
     "source_url": "https://www.hikarie.jp/event/detail/?cd=001007",
-    "image_url": "/images/contents/240.jpg"
+    "image_url": "/images/contents/240.jpg",
+    "source_urls": [
+      "https://www.hikarie.jp/event/detail/index_cd-001007.html"
+    ]
   },
   {
     "id": 241,
@@ -4513,7 +4525,8 @@
     "source_id": "hikarie",
     "source_url": "https://www.hikarie.jp/event/detail/?cd=001006",
     "source_urls": [
-      "https://www.shibuyamov.com/aiiima/post-423.html"
+      "https://www.shibuyamov.com/aiiima/post-423.html",
+      "https://www.hikarie.jp/event/detail/index_cd-001006.html"
     ],
     "image_url": "/images/contents/241.jpg"
   },
@@ -4537,7 +4550,8 @@
     "source_id": "hikarie",
     "source_url": "https://www.hikarie.jp/event/detail/?cd=001005",
     "source_urls": [
-      "https://www.hikarie8.com/court/event/edotokyo_kirari_workshop_12"
+      "https://www.hikarie8.com/court/event/edotokyo_kirari_workshop_12",
+      "https://www.hikarie.jp/event/detail/index_cd-001005.html"
     ],
     "image_url": "/images/contents/242.jpg"
   },
@@ -4605,5 +4619,421 @@
       "https://shibuya-factory.jp/"
     ],
     "image_url": "/images/contents/245.jpg"
+  },
+  {
+    "id": 246,
+    "type": "event",
+    "title": "若手日本画作家3人の展覧会「三つのまなざし」、渋谷ヒカリエ8F aiiimaで",
+    "summary": "藤生百音、星野千慧、福嶋彩乃の3人の若手作家による日本画展「三つのまなざし」が、12月9日(水)〜14日(月)に渋谷ヒカリエ8FのCreative Lounge MOV aiiima2で開かれる。入場無料。",
+    "body": "渋谷ヒカリエ8FのCreative Lounge MOV aiiima2で、三人の若手日本画作家による展覧会「**三つのまなざし**」が開かれる。主催はArtBrikka（アートブリッカ）。\n\n## 見どころ\n\n- 藤生百音、星野千慧、福嶋彩乃の3人が、それぞれの視点と感性で描いた日本画作品を紹介する\n- モチーフの捉え方や色彩、素材の扱い方の違いを見比べ、日本画の多彩な魅力や可能性を探る構成だ\n- 異なる環境で制作を続ける作家の作品が一堂に会する\n\n## 開催概要\n\n- 会期: 2026年12月9日(水)〜12月14日(月)\n- 時間: 平日12:00〜18:00、土日11:00〜18:00（初日12/9は13:00〜19:00、最終日12/14は12:00〜17:00）\n- 会場: Creative Lounge MOV aiiima2（渋谷ヒカリエ 8F）\n- 料金: 入場無料\n\n最新情報は主催者の公式サイトで確認してほしい。",
+    "category": "exhibition",
+    "area": "shibuya",
+    "tags": [
+      "free"
+    ],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-09",
+    "end_at": "2026-12-14",
+    "place_id": "shibuya-hikarie",
+    "source_id": "hikarie",
+    "source_url": "https://www.hikarie.jp/event/detail/index_cd-001002.html",
+    "source_urls": [
+      "https://www.shibuyamov.com/aiiima/post-422.html"
+    ],
+    "image_url": "/images/contents/246.jpg"
+  },
+  {
+    "id": 247,
+    "type": "event",
+    "title": "恵比寿ガーデンプレイス時計広場で「GOOD MUSIC TERRACE by BLUE NOTE PLACE」",
+    "summary": "BLUE NOTE PLACEが贈るDJイベント「GOOD MUSIC TERRACE」が、12月の週末を中心に4期間、恵比寿ガーデンプレイスの時計広場とBLUE NOTE PLACEテラス周辺で開かれる。",
+    "body": "恵比寿ガーデンプレイスで、BLUE NOTE PLACEによる毎年恒例のDJイベント「**GOOD MUSIC TERRACE**」が開かれる。多彩なジャンルの人気DJが、時計広場をグッドミュージックで盛り上げる。\n\n## 見どころ\n\n- BLUE NOTE PLACEの店外に併設されたテイクアウトスタンド「BNP STAND」で、ニューオーリンズ名物の揚げドーナツ「ベニエ」や季節限定スイーツ、オリジナルブレンドのコーヒー・カフェオレを提供する\n- 平日は夕方から夜にかけての開催となる\n\n## 開催概要\n\n- 期間: 2026年12月4日(金)〜6日(日)、11日(金)〜13日(日)、18日(金)〜20日(日)、23日(水)〜25日(金)\n- 時間: 平日17:30〜20:00、土日祝15:00〜20:00\n- 会場: 恵比寿ガーデンプレイス 時計広場、BLUE NOTE PLACEテラス周辺\n- 雨天・強風の場合は中止することがある\n\nDJのスケジュールなど詳細はBLUE NOTE PLACEのイベントページで確認してほしい。",
+    "category": "event",
+    "area": "ebisu",
+    "tags": [
+      "night"
+    ],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-04",
+    "end_at": "2026-12-25",
+    "place_id": "ebisu-garden-place",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/1121",
+    "image_url": null
+  },
+  {
+    "id": 248,
+    "type": "event",
+    "title": "岡田敦「幻の馬 Yururi Island 1950-2026」、東京都写真美術館で",
+    "summary": "北海道・ユルリ島に残された馬を15年にわたり撮影してきた写真家・岡田敦の展覧会が、12月1日(火)〜2027年1月17日(日)に東京都写真美術館 地下1F展示室で開かれる。",
+    "body": "恵比寿ガーデンプレイス内の東京都写真美術館で、写真家・岡田敦の展覧会「**幻の馬 Yururi Island 1950-2026**」が開かれる。東京の美術館で開く初の大規模展で、2011年から撮り続けたユルリ島の馬の記録の集大成となる。\n\n## 見どころ\n\n- ユルリ島は根室半島の沖合にある無人島。1950年に移入された馬の子孫が雌馬だけで暮らし、撮影を始めた2011年の10数頭から現在は2頭にまで減った\n- 写真作品約80点、映像作品2点、関連資料を展示する\n- 最後の2頭となった馬を捉えた未発表作品や、対岸の根室半島で撮影した新作を初公開する\n- 会期中はアーティスト・トークやギャラリートークも予定されている\n\n## 開催概要\n\n- 会期: 2026年12月1日(火)〜2027年1月17日(日)\n- 休館日: 毎週月曜日（祝休日の場合は開館し、翌平日休館）\n- 会場: 東京都写真美術館 地下1F展示室\n- 料金: 一般1,200円、学生・65歳以上950円、小中高生400円（未就学児などは無料）。オンラインで日時指定チケットも購入できる\n\n関連イベントや開館時間など最新情報は東京都写真美術館の公式サイトで確認してほしい。",
+    "category": "exhibition",
+    "area": "ebisu",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-01",
+    "end_at": "2027-01-17",
+    "place_id": "topmuseum",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/1118",
+    "source_urls": [
+      "https://topmuseum.jp/exhibition/12698/"
+    ],
+    "image_url": "/images/contents/248.jpg"
+  },
+  {
+    "id": 249,
+    "type": "event",
+    "title": "TOP×山ドキュフィルムライブラリー 12月の上映、フィルムでドキュメンタリー2作品",
+    "summary": "山形ドキュメンタリーフィルムライブラリーの所蔵作品を上映する「TOP×山ドキュフィルムライブラリー」の12月上映が、12月3日(木)〜5日(土)と10日(木)〜12日(土)に東京都写真美術館1Fホールで行われる。1作品1,200円。",
+    "body": "東京都写真美術館1Fホールで、「**TOP×山ドキュフィルムライブラリー**」の12月上映が行われる。山形国際ドキュメンタリー映画祭で上映された作品などを保存する山形ドキュメンタリーフィルムライブラリーの所蔵作品から、鑑賞機会の少ない過去作を主に16mmや35mmフィルムで上映する企画だ。\n\n## 上映作品\n\n- 『テキサステナー：イリノイ・ジャケー・ストーリー』監督：アーサー・エルゴート（アメリカ／1991-2／35mm／81分）。サキソフォン奏者イリノイ・ジャケーの晩年の日常や公演を追う\n- 『母がクリスマスに帰るとき…』監督：ニリタ・ヴァチャニ（インド、ギリシャ、ドイツ／1995／16mm／107分）。アテネへ出稼ぎに出た母親が8年ぶりにスリランカへ帰る姿を描く\n\n## 開催概要\n\n- 上映日: 2026年12月3日(木)〜5日(土)、10日(木)〜12日(土)\n- 会場: 東京都写真美術館 1Fホール\n- 料金: 1,200円／1作品（当日券を1階ホール受付で販売。鑑賞当日の10:00から当日全上映回を販売）\n\n上映スケジュールは東京都写真美術館の公式サイトで確認してほしい。",
+    "category": "event",
+    "area": "ebisu",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-03",
+    "end_at": "2026-12-12",
+    "place_id": "topmuseum",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/1108",
+    "image_url": null
+  },
+  {
+    "id": 250,
+    "type": "event",
+    "title": "ショート作品4本を500円で、「OneCoin映画館」12月上映",
+    "summary": "世界各国のショートフィルム4本を500円で鑑賞できる「OneCoin映画館～ショートフィルム特選～」の12月上映が、12月1日(火)〜4日(金)と8日(火)〜11日(金)に東京都写真美術館1Fホールで行われる。",
+    "body": "恵比寿ガーデンプレイス内の東京都写真美術館1Fホールで、「**OneCoin映画館～ショートフィルム特選～**」の12月上映が行われる。世界各国のショート作品4本をワンコイン500円で鑑賞できる企画で、買い物や食事のついでに気軽に立ち寄れる。\n\n## 上映作品\n\n- 『VHS Tape Replaced（僕の恋とVHSテープ）』2022年／サウジアラビア／監督：Maha Al-Saati\n- 『Blackmoll（クロネズミ）』2024年／ドイツ／監督：Alessia Mandanici\n- 『Borekas（ボレカス）』2020年／パレスチナ／監督：Saleh Saadi\n- 『Cold Feet（マリッジ・ブルー）』2024年／ニュージーランド／監督：Isla Macleod\n\n## 開催概要\n\n- **上映日**：12月1日（火）〜4日（金）、8日（火）〜11日（金）\n- **上映時間**：各日13:00／14:15／15:30／16:45\n- **会場**：東京都写真美術館 1Fホール\n- **料金**：500円（4作品）\n\n最新情報は東京都写真美術館の公式サイトで確認してほしい。",
+    "category": "event",
+    "area": "ebisu",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-01",
+    "end_at": "2026-12-11",
+    "place_id": "topmuseum",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/1107",
+    "image_url": null
+  },
+  {
+    "id": 251,
+    "type": "event",
+    "title": "ドキュメンタリー映画『ヴィック・ムニーズ / ごみアートの奇跡』、東京都写真美術館で上映",
+    "summary": "現代芸術家ヴィック・ムニーズがブラジルの巨大ごみ処理場で働く人々とアートをつくる姿を追ったドキュメンタリーが、12月15日(火)〜27日(日)に東京都写真美術館1Fホールで上映される（21日休映）。",
+    "body": "東京都写真美術館1Fホールで、ドキュメンタリー映画『**ヴィック・ムニーズ / ごみアートの奇跡**』が上映される。第83回アカデミー賞長編ドキュメンタリー部門にノミネートされた作品だ。\n\n## 見どころ\n\n- ニューヨークを拠点とする現代芸術家ヴィック・ムニーズが、故郷ブラジル・リオデジャネイロ郊外の巨大ごみ処理場「ジャウジン・グラマーショ」を訪れ、リサイクル素材を拾い集める“カタドール”たちのポートレイトを制作する\n- ごみ山で集めた素材で巨大なモザイク画をつくり、その売上を寄付していく過程を描く\n- 監督はルーシー・ウォーカー、音楽はモービー（98分／2011年／イギリス・ブラジル）\n\n## 開催概要\n\n- 上映期間: 2026年12月15日(火)〜12月27日(日)（12月21日(月)は休映）\n- 会場: 東京都写真美術館 1Fホール\n- 料金（当日券・座席指定）: 一般1,700円、シニア（60歳以上）・学生1,400円、高校生・中学生以下（3歳以上）900円\n\n上映時間は東京都写真美術館の公式サイトで確認してほしい。",
+    "category": "event",
+    "area": "ebisu",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-15",
+    "end_at": "2026-12-27",
+    "place_id": "topmuseum",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/1099",
+    "source_urls": [
+      "https://topmuseum.jp/movie/13329/"
+    ],
+    "image_url": "/images/contents/251.jpg"
+  },
+  {
+    "id": 252,
+    "type": "event",
+    "title": "名誉伝説の1stワンマンツアー、12月4日に恵比寿ザ・ガーデンホールで",
+    "summary": "名誉伝説の初のワンマンツアー「名誉伝説 1st ONEMAN TOUR 2026」の公演が、12月4日(金)に恵比寿ザ・ガーデンホールで行われる。前売りオールスタンディング8,470円（税込、ドリンク代別）。",
+    "body": "恵比寿ザ・ガーデンホールで、名誉伝説の初のワンマンツアー「**名誉伝説 1st ONEMAN TOUR 2026**」の公演が行われる。\n\n## 開催概要\n\n- 日時: 2026年12月4日(金) 18:00開場 / 19:00開演\n- 会場: 恵比寿 ザ・ガーデンホール\n- 料金: 前売りオールスタンディング ¥8,470（税込、1ドリンク代別途）。当日券は未定\n- プレイガイド: e+（1人4枚まで、電子チケットのみ）\n\nチケットの最新情報は主催者のサイトで確認してほしい。",
+    "category": "concert",
+    "area": "ebisu",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-04",
+    "end_at": "2026-12-04",
+    "place_id": "ebisu-garden-place",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/998",
+    "image_url": null
+  },
+  {
+    "id": 253,
+    "type": "event",
+    "title": "カーネーション「Winter Tour 2026 \"市内観光\"」、12月6日に恵比寿ザ・ガーデンルームで",
+    "summary": "ロックバンド・カーネーションのツアー「Winter Tour 2026 \"市内観光\"」の公演が、12月6日(日)に恵比寿ザ・ガーデンルームで行われる。前売り全自由6,000円（税込、ドリンク代別）。",
+    "body": "恵比寿ザ・ガーデンルームで、カーネーションの「**Winter Tour 2026 \"市内観光\"**」の公演が行われる。\n\n## 見どころ\n\n- 出演は直枝政広、大田譲、張替智広、松江潤、谷口雄\n- 学割チケット（3,000円）があり、入場時に学生証を確認する\n\n## 開催概要\n\n- 日時: 2026年12月6日(日) 17:15開場 / 18:00開演\n- 会場: 恵比寿 ザ・ガーデンルーム\n- 料金: 前売り全自由 6,000円、学割 3,000円（いずれも税込、ドリンク代別）\n- 3歳以上はチケットが必要。未就学児は保護者同伴のみ入場可\n- プレイガイド: イープラス、チケットぴあ、ローソンチケット（1人4枚まで）\n\nチケットの最新情報は主催者のサイトで確認してほしい。",
+    "category": "concert",
+    "area": "ebisu",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-06",
+    "end_at": "2026-12-06",
+    "place_id": "ebisu-garden-place",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/1116",
+    "image_url": null
+  },
+  {
+    "id": 254,
+    "type": "event",
+    "title": "原田知世「恋愛小説5」リリース記念ライブ、12月11日・12日に恵比寿ザ・ガーデンホールで",
+    "summary": "原田知世のアルバム『恋愛小説5』リリース記念Special Liveが、「L'ULTIMO Anno 26」の一環として12月11日(金)・12日(土)に恵比寿ザ・ガーデンホールで行われる。指定席11,000円（税込）。",
+    "body": "J-WAVEとホットスタッフ・プロモーションが恵比寿ザ・ガーデンホールで開く冬の公演シリーズ「L'ULTIMO Anno 26」の一環として、原田知世の『**恋愛小説5**』リリース記念Special Liveが行われる。\n\n## 見どころ\n\n- プレミアムシートはゆったりした椅子の席で、ドリンクフリーフローとタパスBOX（持ち帰り可）付き。ロビーに専用エリアがある\n\n## 開催概要\n\n- 日時: 2026年12月11日(金) 18:00開場 / 19:00開演、12月12日(土) 16:00開場 / 17:00開演\n- 会場: 恵比寿 ザ・ガーデンホール\n- 料金（前売り・税込）: 指定席 ¥11,000（別途ドリンク代¥700）、プレミアムシート ¥18,000\n- 未就学児は入場不可\n\nチケットの最新情報は主催者のサイトで確認してほしい。",
+    "category": "concert",
+    "area": "ebisu",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-11",
+    "end_at": "2026-12-12",
+    "place_id": "ebisu-garden-place",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/1049",
+    "image_url": null
+  },
+  {
+    "id": 255,
+    "type": "event",
+    "title": "佐野元春 & THE COYOTE BAND「ロッキン・クリスマス 2026」、恵比寿ザ・ガーデンホールで2夜",
+    "summary": "佐野元春 & THE COYOTE BANDの「ロッキン・クリスマス 2026」が、「L'ULTIMO Anno 26」の一環として12月14日(月)・15日(火)に恵比寿ザ・ガーデンホールで行われる。指定席11,000円（税込）。",
+    "body": "J-WAVEとホットスタッフ・プロモーションが恵比寿ザ・ガーデンホールで開く冬の公演シリーズ「L'ULTIMO Anno 26」の一環として、佐野元春 & THE COYOTE BANDの「**ロッキン・クリスマス 2026**」が2夜にわたって行われる。\n\n## 見どころ\n\n- プレミアムシートはゆったりした椅子の席で、ドリンクフリーフローとタパスBOX（持ち帰り可）付き\n\n## 開催概要\n\n- 日時: 2026年12月14日(月)・15日(火) 18:00開場 / 19:00開演\n- 会場: 恵比寿 ザ・ガーデンホール\n- 料金（税込）: 指定席 ¥11,000（別途ドリンク代¥700）、プレミアムシート ¥18,000\n- 3歳未満は入場不可、6歳以上はチケットが必要\n- プレイガイド: チケットぴあ（紙チケットのみ）\n\nチケットの最新情報は主催者のサイトで確認してほしい。",
+    "category": "concert",
+    "area": "ebisu",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-14",
+    "end_at": "2026-12-15",
+    "place_id": "ebisu-garden-place",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/1109",
+    "image_url": null
+  },
+  {
+    "id": 256,
+    "type": "event",
+    "title": "ドレスコーズ「2026年のドレスコーズ」、12月17日に恵比寿ザ・ガーデンホールで",
+    "summary": "ドレスコーズの公演「2026年のドレスコーズ」が、「L'ULTIMO Anno 26」の一環として12月17日(木)に恵比寿ザ・ガーデンホールで行われる。前売り指定席7,500円（税込、ドリンク代別）。",
+    "body": "J-WAVEとホットスタッフ・プロモーションが恵比寿ザ・ガーデンホールで開く冬の公演シリーズ「L'ULTIMO Anno 26」の一環として、ドレスコーズの公演「**2026年のドレスコーズ**」が行われる。\n\n## 開催概要\n\n- 日時: 2026年12月17日(木) 18:15開場 / 19:00開演\n- 会場: 恵比寿 ザ・ガーデンホール\n- 料金（税込）: 前売り指定席 ¥7,500、当日指定席 ¥8,000（販売未定）。いずれもドリンク代別\n- 未就学児は入場不可\n\nチケットの最新情報は主催者のサイトで確認してほしい。",
+    "category": "concert",
+    "area": "ebisu",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-17",
+    "end_at": "2026-12-17",
+    "place_id": "ebisu-garden-place",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/1050",
+    "image_url": null
+  },
+  {
+    "id": 257,
+    "type": "event",
+    "title": "Mega Shinnosuke「メガ劇場 -青春編-」、12月18日に恵比寿ザ・ガーデンホールで",
+    "summary": "シンガーソングライターMega Shinnosukeの公演「メガ劇場 -青春編-」が、12月18日(金)に恵比寿ザ・ガーデンホールで行われる。後方スタンディング・前方指定席とも6,900円（税込、ドリンク代別）。",
+    "body": "恵比寿ザ・ガーデンホールで、Mega Shinnosukeの公演「**メガ劇場 -青春編-**」が行われる。\n\n## 開催概要\n\n- 日時: 2026年12月18日(金) 18:00開場 / 19:00開演\n- 会場: 恵比寿 ザ・ガーデンホール\n- 料金: 後方スタンディング ¥6,900、前方指定席 ¥6,900（いずれも税込、ドリンク代別）\n- 未就学児は入場不可。小学生以上はチケットが必要\n\nチケットの最新情報は主催者のサイトで確認してほしい。",
+    "category": "concert",
+    "area": "ebisu",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-18",
+    "end_at": "2026-12-18",
+    "place_id": "ebisu-garden-place",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/1026",
+    "source_urls": [
+      "https://www.red-hot.ne.jp/play/detail.php?pid=py28591"
+    ],
+    "image_url": null
+  },
+  {
+    "id": 258,
+    "type": "event",
+    "title": "「フジコ・ヘミング ラストコンサート in パリ」独占上映＆トークショー、12月21日に恵比寿で",
+    "summary": "映像作品「フジコ・ヘミング ラストコンサート in パリ」の独占上映とトークショーが、「L'ULTIMO Anno 26」の一環として12月21日(月)に恵比寿ザ・ガーデンホールでマチネ・ソワレの2回行われる。指定席5,800円（税込、1ドリンク付）。",
+    "body": "J-WAVEとホットスタッフ・プロモーションが恵比寿ザ・ガーデンホールで開く冬の公演シリーズ「L'ULTIMO Anno 26」の一環として、「**フジコ・ヘミング ラストコンサート in パリ**」の独占上映とトークショーが行われる。\n\n## 見どころ\n\n- マチネとソワレの2回上映\n- 25歳以下が購入できるU-25席（1ドリンク付）を用意する。入場時に年齢を確認できる身分証が必要\n\n## 開催概要\n\n- 日時: 2026年12月21日(月) マチネ 13:00開場 / 14:00開演、ソワレ 17:30開場 / 18:30開演\n- 会場: 恵比寿 ザ・ガーデンホール\n- 料金（前売り・税込）: 指定席 ¥5,800、U-25席 ¥3,800（いずれも1ドリンク付）、プレミアムシート ¥9,800。当日料金は未定\n- 未就学児は入場不可\n\nチケットの最新情報は主催者のサイトで確認してほしい。",
+    "category": "concert",
+    "area": "ebisu",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-21",
+    "end_at": "2026-12-21",
+    "place_id": "ebisu-garden-place",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/1051",
+    "image_url": null
+  },
+  {
+    "id": 259,
+    "type": "event",
+    "title": "鈴木真海子 one-man LIVE、12月20日に恵比寿ザ・ガーデンホールで",
+    "summary": "鈴木真海子のワンマンライブが、「L'ULTIMO Anno 26」の一環として12月20日(日)に恵比寿ザ・ガーデンホールで行われる。前売り6,800円（税込、スタンディング）。",
+    "body": "J-WAVEとホットスタッフ・プロモーションが恵比寿ザ・ガーデンホールで開く冬の公演シリーズ「L'ULTIMO Anno 26」の一環として、鈴木真海子のワンマンライブが行われる。\n\n## 開催概要\n\n- 日時: 2026年12月20日(日) 16:00開場 / 17:00開演\n- 会場: 恵比寿 ザ・ガーデンホール\n- 料金: 前売り ¥6,800（税込、スタンディング）\n- 未就学児は入場不可\n\nチケットの最新情報は主催者のサイトで確認してほしい。",
+    "category": "concert",
+    "area": "ebisu",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-20",
+    "end_at": "2026-12-20",
+    "place_id": "ebisu-garden-place",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/1076",
+    "image_url": null
+  },
+  {
+    "id": 260,
+    "type": "event",
+    "title": "KIRINJI「L'ULTIMO Special Live 2026」、12月23日・24日に恵比寿ザ・ガーデンホールで",
+    "summary": "KIRINJIの「L'ULTIMO Special Live 2026」が、12月23日(水)・24日(木)に恵比寿ザ・ガーデンホールで行われる。指定席9,500円（税込、別途ドリンク代）。",
+    "body": "J-WAVEとホットスタッフ・プロモーションが恵比寿ザ・ガーデンホールで開く冬の公演シリーズ「L'ULTIMO Anno 26」の一環として、KIRINJIの「**L'ULTIMO Special Live 2026**」が2日間行われる。\n\n## 見どころ\n\n- プレミアムシートはゆったりした椅子の席で、ドリンクフリーフローとタパスBOX（持ち帰り可）付き\n\n## 開催概要\n\n- 日時: 2026年12月23日(水)・24日(木) 18:00開場 / 19:00開演\n- 会場: 恵比寿 ザ・ガーデンホール\n- 料金（前売り・税込）: 指定席 ¥9,500（別途ドリンク代¥700）、プレミアムシート ¥15,500\n- 3歳以上は有料（3歳未満は大人1名につき1名まで膝上に限り無料）\n\nチケットの最新情報は主催者のサイトで確認してほしい。",
+    "category": "concert",
+    "area": "ebisu",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-23",
+    "end_at": "2026-12-24",
+    "place_id": "ebisu-garden-place",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/1052",
+    "image_url": null
+  },
+  {
+    "id": 261,
+    "type": "event",
+    "title": "渡辺満里奈 40周年記念ライブ「Ring,Ring,Ring the Bells」、12月22日に恵比寿で",
+    "summary": "渡辺満里奈の40th Anniversary Special LIVE「Ring,Ring,Ring the Bells」が、12月22日(火)に恵比寿ザ・ガーデンホールで行われる。全席指定11,000円（税込、ドリンク代別）。",
+    "body": "恵比寿ザ・ガーデンホールで、渡辺満里奈の40周年を記念した「**40th Anniversary Special LIVE \"Ring,Ring,Ring the Bells\"**」が行われる。\n\n## 見どころ\n\n- バンドは堂島孝平（Gt）、外園一馬（Gt）、YUNA（Dr）、関根史織 from Base Ball Bear（Ba）、工藤寛丈（Key）\n- スペシャルゲストに土岐麻子、トータス松本\n\n## 開催概要\n\n- 日時: 2026年12月22日(火) 17:45開場 / 18:30開演\n- 会場: 恵比寿 ザ・ガーデンホール\n- 料金: 全席指定 前売り 11,000円（税込、ドリンク代別）\n- 未就学児は入場不可。1人4枚まで\n- プレイガイド: ローソンチケット、チケットぴあ、e+\n\nチケットの最新情報は主催者のサイトで確認してほしい。",
+    "category": "concert",
+    "area": "ebisu",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-22",
+    "end_at": "2026-12-22",
+    "place_id": "ebisu-garden-place",
+    "source_id": "gardenplace",
+    "source_url": "https://gardenplace.jp/event/detail/1011",
+    "image_url": null
+  },
+  {
+    "id": 262,
+    "type": "event",
+    "title": "BUYMAのPOP-UP「Ublanc × BUYMA POP-UP」、神宮前のBUYMA studioで12月10日から",
+    "summary": "ソーシャルショッピングサイト「BUYMA」が、12月10日(木)〜13日(日)に渋谷区神宮前のBUYMA studioでPOP-UPを開く。Maison MargielaやLOEWEなどのアイテムを実際に試着でき、来場者限定クーポンも配布する。",
+    "body": "ソーシャルショッピングサイト「**BUYMA（バイマ）**」が、渋谷区神宮前のBUYMA studioで「Ublanc × BUYMA POP-UP」を開く。オンラインでは比べにくいアウターのシルエットや着心地、バッグ・アクセサリーの質感を店頭で確かめられる。\n\n## 見どころ\n\n- Maison Margiela、Tom Wood、Vivienne Westwood、MARNI、TATRAS、UGG、HERNO、LOEWE、Max Maraなどのアイテムを展示予定\n- 気に入った商品はその場でBUYMAから注文でき、自宅へ配送される\n- 来場者限定クーポン（50,000円以上の購入で5,000円OFF、100,000円以上で10,000円OFF）を配布。12月10日〜15日はBUYMAで最大58％OFFの特別タイムセールも実施する\n\n## 開催概要\n\n- 期間: 2026年12月10日(木)〜12月13日(日)\n- 時間: 12:00〜18:00\n- 会場: BUYMA studio（渋谷区神宮前。渋谷駅・明治神宮前〈原宿〉駅から徒歩約8分）\n\n展示アイテムは在庫状況により変わることがある。最新情報はBUYMAの特設ページで確認してほしい。",
+    "category": "popup",
+    "area": "harajuku",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-10",
+    "end_at": "2026-12-13",
+    "place_id": null,
+    "source_id": "prtimes",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000396.000012678.html",
+    "image_url": "/images/contents/262.jpg"
+  },
+  {
+    "id": 263,
+    "type": "event",
+    "title": "代官山 蔦屋書店が12月5日に15周年、記念の栞配布や復刻商品の販売",
+    "summary": "代官山 蔦屋書店が12月5日(土)にオープン15周年を迎え、同日から記念企画を順次展開する。書籍購入者へのカスミソウの栞配布、開業時の「メモブロック」の復刻、『Magazine B』特別セットの販売などを行う。",
+    "body": "代官山 蔦屋書店が2026年12月5日(土)にオープン15周年を迎える。これを記念し、同日から記念企画を順次展開する。\n\n## 主な企画\n\n- **記念の栞**: 店内で開催中の「ART OF PLACE 2026」のアートインスタレーション「reminiscence-記憶の花」（edenworks 篠崎恵美さん、12月25日まで）と連動したカスミソウの栞を、12月5日に有人レジで書籍を購入した人に配布する（全国17店舗、なくなり次第終了）\n- **復刻商品**: 2011年の開業時に販売した、建物の「T」のレリーフをモチーフにした「メモブロック」（6,600円・税込）と「ペーパーウェイト」（価格未定）を復刻する\n- **Magazine B 特別セット**: 2011年創刊のブランドドキュメンタリーマガジン『Magazine B』の100号刊行と両者の15周年を記念したセット（6,820円・税込）を代官山 蔦屋書店で販売する（なくなり次第終了）\n\n## 概要\n\n- 栞の配布日: 2026年12月5日(土)\n- 会場: 代官山 蔦屋書店ほか\n\n販売開始日など最新情報は蔦屋書店の公式サイトで確認してほしい。",
+    "category": "campaign",
+    "area": "daikanyama",
+    "tags": [],
+    "published_at": "2026-12-03",
+    "start_at": "2026-12-05",
+    "end_at": null,
+    "place_id": null,
+    "source_id": "prtimes",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000002026.000009848.html",
+    "image_url": "/images/contents/263.jpg"
+  },
+  {
+    "id": 264,
+    "type": "event",
+    "title": "渋谷の教育と街を考える公開トーク「Shibuya Thinking × Pen」、12月13日に原宿で",
+    "summary": "雑誌『Pen』の創刊30周年記念イベントの一環として、公開トークセッション「シブヤ式『クリエイティブな公教育』は未来の人材をつくれるのか？」が12月13日(日)にWeWork アイスバーグで開かれる。参加無料。",
+    "body": "ライフスタイル誌『Pen』が創刊30周年記念イベント「New Attitude Museum」の一環として、メディア連動プロジェクト「Shibuya Thinking」との公開トークセッションを開く。テーマは「シブヤ式『クリエイティブな公教育』は未来の人材をつくれるのか？」だ。\n\n## 見どころ\n\n- 先進的な学校教育や渋谷区の公教育改革を手がかりに、子どもの創造性を育む教育と街の可能性を語り合う\n- 登壇者は木村健太（千代田中学校・高等学校 校長）、柳田俊（渋谷区教育委員会事務局 統括指導主事）、松本恵（東急不動産）、杉山央（新領域 CEO）。モデレーターはPen編集長の石川康太\n\n## 開催概要\n\n- 日時: 2026年12月13日(日) 16:00〜17:00\n- 会場: WeWork アイスバーグ（渋谷区神宮前6-12-18）\n- 参加費: 無料（事前申込み、または当日参加）\n\n申込みなど最新情報はPenの公式サイトで確認してほしい。",
+    "category": "event",
+    "area": "harajuku",
+    "tags": [
+      "free"
+    ],
+    "published_at": "2026-12-02",
+    "start_at": "2026-12-13",
+    "end_at": "2026-12-13",
+    "place_id": null,
+    "source_id": "prtimes-harajuku",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000001131.000011369.html",
+    "source_urls": [
+      "https://www.pen-online.jp/article/022831.html"
+    ],
+    "image_url": "/images/contents/264.jpg"
+  },
+  {
+    "id": 265,
+    "type": "news",
+    "title": "宇田川町に「（仮称）東急ステイ渋谷 公園通り」、既存ホテルを改装し2028年夏開業予定",
+    "summary": "東急リゾーツ＆ステイは、渋谷区宇田川町3-1の既存建物をフルリノベーションし、「（仮称）東急ステイ渋谷 公園通り」として2028年夏に開業する予定と発表した。広域渋谷圏で5施設目の東急ステイとなる。",
+    "body": "東急リゾーツ＆ステイは、国際株式会社が所有する渋谷区宇田川町3-1の物件をフルリノベーションし、「**（仮称）東急ステイ渋谷 公園通り**」としてリブランドオープンすると発表した。開業は2028年夏の予定で、広域渋谷圏で5施設目の東急ステイとなる。\n\n## 計画のポイント\n\n- 客室数を205室から134室へ見直し、平均客室面積を約14.8㎡から約22.7㎡に広げる。グループでの宿泊や中長期滞在に対応しやすくする\n- 1階には朝食からディナーまで提供するオールデイダイニングを配置する\n- 地下1階には「Arrival Reset Lounge」の導入を予定している\n- ゲスト同士や地域との交流を生むラウンジやキャビンなども設ける\n\n詳細は今後の発表を確認してほしい。",
+    "category": "local_news",
+    "area": "shibuya",
+    "tags": [],
+    "published_at": "2026-12-02",
+    "start_at": null,
+    "end_at": null,
+    "place_id": null,
+    "source_id": "prtimes-harajuku",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000001096.000055787.html",
+    "image_url": "/images/contents/265.jpg"
+  },
+  {
+    "id": 266,
+    "type": "event",
+    "title": "ラコステ原宿店が3周年、12月5日からコラボアイテムが集まるHOLIDAY EVENT",
+    "summary": "12月で3周年を迎えるラコステ原宿店で、12月5日(土)から「コネクト」をテーマにしたHOLIDAY EVENTを開く。アーティストやブランドとのコラボアイテムを販売し、5日・6日は書道パフォーマンスも行う。",
+    "body": "12月で3周年を迎える**ラコステ原宿店**で、12月5日(土)から原宿店限定のHOLIDAY EVENTが始まる。「コネクト」をテーマに、アーティストやクリエイター、ブランドとのコラボレーションアイテムをそろえる。\n\n## 見どころ\n\n- 12月5日発売: 加治木功延（Tシャツ 各11,000円など）、PACIFICA COLLECTIVES（チェアラグ 9,900円）、Bodocos、D.Y.E のアイテム\n- 12月12日発売: Hande und Stitch（19,800円〜）\n- 12月5日・6日は「My Lacoste Customization ― 漢字をまとう、新しいカスタマイゼーション―」として、加治木氏による限定アイテムの販売と書道パフォーマンスを行う。条件を満たす購入者には和紙ハガキや色紙への名入れ特典がある（数量限定）\n- 12月5日から、原宿店で22,000円（税込）以上購入した人にオリジナル風呂敷を贈る（なくなり次第終了）\n\n## 開催概要\n\n- 開始日: 2026年12月5日(土)\n- 書道パフォーマンス: 12月5日(土)・6日(日) 12:00〜17:00\n- 会場: LACOSTE 原宿店\n- 価格はすべて税込\n\n最新情報はラコステの公式サイトで確認してほしい。",
+    "category": "popup",
+    "area": "harajuku",
+    "tags": [],
+    "published_at": "2026-12-02",
+    "start_at": "2026-12-05",
+    "end_at": null,
+    "place_id": null,
+    "source_id": "prtimes-harajuku",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000259.000007377.html",
+    "image_url": "/images/contents/266.jpg"
+  },
+  {
+    "id": 267,
+    "type": "event",
+    "title": "奥志賀発のウェアブランド「ZUICA」、表参道で3日間のPOPUP STORE",
+    "summary": "長野・奥志賀発のマウンテンリゾートウェアブランド「ZUICA」が、12月11日(金)〜13日(日)に渋谷区神宮前のYUNXIビル1FでPOPUP STORE「Winter Escape」を開く。入場無料。",
+    "body": "長野・奥志賀発のマウンテンリゾートウェアブランド「**ZUICA（ズイカ）**」が、表参道でPOPUP STORE「Winter Escape -都市で奥志賀を体験する3日間」を開く。\n\n## 見どころ\n\n- 街着としての美しさと雪山スペックを兼ね備えた今シーズンの新作アウター「City to Snow Jacket」などを試着販売する\n- ふくらはぎ用コンディショニングギア「ReCALF」（税込5,500円）を一般のオンライン販売に先がけて紹介する\n- ホテルグランフェニックス奥志賀のグルメアイテムや、「ヴィノ・ルサファ」によるスペイン自然派ワインもそろう。グルメアイテムは店頭限定20%OFF\n\n## 開催概要\n\n- 期間: 2026年12月11日(金)〜12月13日(日)\n- 時間: 11日 15:00〜20:00、12日 12:00〜19:00、13日 11:00〜16:00\n- 会場: YUNXIビル1F（渋谷区神宮前4-9-3）。表参道駅A2出口から徒歩3分\n- 入場無料\n\n最新情報はZUICAの公式サイトで確認してほしい。",
+    "category": "popup",
+    "area": "omotesando",
+    "tags": [
+      "free"
+    ],
+    "published_at": "2026-12-01",
+    "start_at": "2026-12-11",
+    "end_at": "2026-12-13",
+    "place_id": null,
+    "source_id": "prtimes-omotesando",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000031.000041753.html",
+    "image_url": "/images/contents/267.jpg"
+  },
+  {
+    "id": 268,
+    "type": "event",
+    "title": "アトレ恵比寿 西館8F「GARDEN WHITE」にクリスマス限定メニュー",
+    "summary": "JR恵比寿駅直結のアトレ恵比寿 西館8Fにあるカリフォルニアイタリアン「GARDEN WHITE」で、12月1日(火)〜25日(金)にクリスマス限定メニューを提供する。",
+    "body": "JR恵比寿駅直結、アトレ恵比寿 西館8Fのカリフォルニアイタリアン「**GARDEN WHITE（ガーデンホワイト）**」で、クリスマス限定メニューが登場した。\n\n## 主なメニュー（価格は税込）\n\n- リッチクラブ＆アメリケーヌソースのパスタ 3,080円\n- ワイルドマッシュルーム＆トリュフリコッタピッツァ 3,080円\n- レッドベルベット＆ストロベリーティラミス 1,320円\n- デザートブーケ付きの「Xmas＆アニバーサリープラン」（1人5,500円）も用意する\n\n## 概要\n\n- 提供期間: 2026年12月1日(火)〜12月25日(金)\n- 提供時間: 17:00〜23:00\n- 店舗: GARDEN WHITE（渋谷区恵比寿南1-6-1 アトレ恵比寿 西館8F）\n\n予約や最新情報は店舗の予約ページで確認してほしい。",
+    "category": "campaign",
+    "area": "ebisu",
+    "tags": [
+      "night"
+    ],
+    "published_at": "2026-12-01",
+    "start_at": "2026-12-01",
+    "end_at": "2026-12-25",
+    "place_id": null,
+    "source_id": "prtimes-ebisu",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000002382.000024488.html",
+    "image_url": "/images/contents/268.jpg"
   }
 ]

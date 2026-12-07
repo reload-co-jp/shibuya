@@ -12,6 +12,9 @@ import {
   getLatestContents,
   getOngoingContentsByCategory,
   getPlace,
+  getNearbyPlaces,
+  getPlaceArea,
+  getPlacesByArea,
   getNextFestivalEvent,
   getThemeEvents,
   places,
@@ -126,6 +129,45 @@ describe("data", () => {
       expect(getMonthEvents(year, month).length).toBeGreaterThanOrEqual(
         ARCHIVE_MIN_EVENTS
       )
+    }
+  })
+
+  it("getNearbyPlaces は自施設を除き近い順に返す", () => {
+    const target = getPlace("shibuya-parco")!
+    const nearby = getNearbyPlaces(target, 3)
+    expect(nearby).toHaveLength(3)
+    expect(nearby.some((place) => place.id === target.id)).toBe(false)
+    const distance = (id: string) => {
+      const place = getPlace(id)!
+      return (
+        (place.latitude! - target.latitude!) ** 2 +
+        (place.longitude! - target.longitude!) ** 2
+      )
+    }
+    const all = places
+      .filter((place) => place.id !== target.id && place.latitude != null)
+      .map((place) => distance(place.id))
+      .sort((a, b) => a - b)
+    expect(distance(nearby[0].id)).toBe(all[0])
+  })
+
+  it("getPlaceArea は紐づく記事で最も多いエリアを返す", () => {
+    expect(getPlaceArea("laforet-harajuku")).toBe("harajuku")
+    expect(getPlaceArea("ebisu-garden-place")).toBe("ebisu")
+    expect(getPlaceArea("no-such-place")).toBeUndefined()
+  })
+
+  it("getPlacesByArea はそのエリアの施設のみを返す", () => {
+    const harajuku = getPlacesByArea("harajuku")
+    expect(harajuku.map((place) => place.id)).toContain("laforet-harajuku")
+    expect(
+      harajuku.every((place) => getPlaceArea(place.id) === "harajuku")
+    ).toBe(true)
+  })
+
+  it("記事の place_id はすべて places に存在する", () => {
+    for (const content of contents) {
+      if (content.place_id) expect(getPlace(content.place_id)).toBeDefined()
     }
   })
 })

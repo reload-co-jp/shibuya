@@ -192,7 +192,7 @@ const ja = {
     listTitle:
       "渋谷の観光スポット・施設情報｜商業施設・ホール・公園・神社｜渋谷ライブ",
     listDescription: (count: number) =>
-      `渋谷ヒカリエ・渋谷スクランブルスクエア・渋谷パルコなどの商業施設、LINE CUBE SHIBUYAなどのホール、代々木公園・明治神宮まで、渋谷の施設${count}件の基本情報と開催中・今後のイベントをまとめています。`,
+      `渋谷ヒカリエ・渋谷パルコ・ラフォーレ原宿・恵比寿ガーデンプレイスなどの商業施設、LINE CUBE SHIBUYA・Spotify O-EASTなどのホール、代官山 蔦屋書店・タワーレコード渋谷店、代々木公園・明治神宮まで、渋谷の施設${count}件の基本情報と開催中・今後のイベントをまとめています。`,
     listHeading: "渋谷の観光スポット・施設",
     listLead: "施設ごとに開催中・今後のイベントや関連ニュースを掲載",
     typeTitle: (type: string) => `渋谷の${type}一覧`,
@@ -219,6 +219,7 @@ const ja = {
     upcoming: (name: string) => `${name}の今後のイベント・行事`,
     others: (name: string) => `${name}の関連ニュース・過去のイベント`,
     otherPlaces: "渋谷のほかの施設",
+    nearbyPlaces: (name: string) => `${name}周辺のスポット・施設`,
   },
   categories: CATEGORIES as Record<Category, string>,
   categoryTitles: CATEGORY_TITLES,
@@ -246,6 +247,7 @@ const ja = {
     description: (area: string, count: number) =>
       `${area}エリアのイベント・新店舗・地域ニュースなど${count}件を公開日順に掲載。`,
     link: (area: string) => `${area}エリアの情報一覧 →`,
+    places: (area: string) => `${area}のスポット・施設`,
     listTitle: "エリアから探す｜渋谷周辺のイベント・新店舗・ニュース",
     listHeading: "エリアから探す",
     listDescription:
@@ -459,6 +461,7 @@ const en: Dictionary = {
     upcoming: (name) => `Upcoming Events at ${name}`,
     others: (name) => `News & Past Events at ${name}`,
     otherPlaces: "Other Places in Shibuya",
+    nearbyPlaces: (name: string) => `Places near ${name}`,
   },
   categories: {
     event: "Events",
@@ -553,6 +556,7 @@ const en: Dictionary = {
     description: (area, count) =>
       `${count} listings of events, new shops and local news in the ${area} area, sorted by publication date.`,
     link: (area) => `All listings in ${area} →`,
+    places: (area) => `Places in ${area}`,
     listTitle: "Browse by Area | Events, New Shops & News around Shibuya",
     listHeading: "Browse by Area",
     listDescription:
@@ -766,6 +770,7 @@ const zh: Dictionary = {
     upcoming: (name) => `${name}即将举办的活动・仪式`,
     others: (name) => `${name}的相关新闻・往期活动`,
     otherPlaces: "涩谷其他设施",
+    nearbyPlaces: (name: string) => `${name}周边的景点与设施`,
   },
   categories: {
     event: "活动",
@@ -859,6 +864,7 @@ const zh: Dictionary = {
     description: (area, count) =>
       `按发布日期介绍${area}地区的活动、新店及地区新闻等共${count}条信息。`,
     link: (area) => `${area}地区信息一览 →`,
+    places: (area) => `${area}的景点与设施`,
     listTitle: "按地区查找｜涩谷周边的活动・新店・新闻",
     listHeading: "按地区查找",
     listDescription:

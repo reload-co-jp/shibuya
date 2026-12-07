@@ -1,5 +1,6 @@
 import { Metadata } from "next"
 import Image from "next/image"
+import Link from "next/link"
 import { notFound } from "next/navigation"
 import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad"
@@ -12,7 +13,9 @@ import { ContentList, Section } from "@/components/elements/content"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 import {
   getNearbyHotels,
+  getNearbyPlaces,
   getPlace,
+  getPlaceArea,
   getPlaceContents,
   localizePlace,
   places,
@@ -101,6 +104,15 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const { locale, t } = await getDictionary()
   const place = localizePlace(original, locale)
   const { ongoing, upcoming, others } = getPlaceContents(place.id)
+  const area = getPlaceArea(place.id)
+  const nearby = getNearbyPlaces(place)
+  // 周辺のスポットに出したものは除き、同じジャンル(グルメ以外は施設全体)の残りを出す
+  const otherPlaces = places.filter(
+    (other) =>
+      other.id !== place.id &&
+      other.genre === place.genre &&
+      !nearby.some((near) => near.id === other.id)
+  )
   // 緯度経度未設定の施設は渋谷駅基準
   const hotels = getNearbyHotels(
     place.latitude ?? 35.659,
@@ -231,6 +243,16 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             </a>
           </p>
         )}
+        {area && (
+          <p style={{ fontSize: ".85rem", margin: ".6rem 0 0" }}>
+            <Link
+              href={localePath(locale, `/area/${area}/`)}
+              style={{ color: "var(--accent)" }}
+            >
+              {t.area.link(t.areas[area])}
+            </Link>
+          </p>
+        )}
         {latitude != null && longitude != null && (
           <PlaceMap
             latitude={latitude}
@@ -330,30 +352,44 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           <ContentList contents={others} />
         </Section>
       )}
-      <Section
-        more={
-          place.genre && {
-            href: localePath(locale, "/gourmet/"),
-            label: t.gourmet.viewAll,
-          }
-        }
-        title={
-          place.genre
-            ? t.gourmet.sameGenre(t.gourmetGenres[place.genre])
-            : t.place.otherPlaces
-        }
-      >
-        <LinkList
-          links={places
-            .filter(
-              (other) => other.id !== place.id && other.genre === place.genre
-            )
-            .map((other) => ({
+      {nearby.length > 0 && (
+        <Section
+          more={{
+            href: localePath(locale, "/place/"),
+            label: t.nav.places,
+          }}
+          title={t.place.nearbyPlaces(place.name)}
+        >
+          <LinkList
+            links={nearby.map((other) => ({
               name: localizePlace(other, locale).name,
               href: `/place/${other.id}/`,
             }))}
-        />
-      </Section>
+          />
+        </Section>
+      )}
+      {otherPlaces.length > 0 && (
+        <Section
+          more={
+            place.genre && {
+              href: localePath(locale, "/gourmet/"),
+              label: t.gourmet.viewAll,
+            }
+          }
+          title={
+            place.genre
+              ? t.gourmet.sameGenre(t.gourmetGenres[place.genre])
+              : t.place.otherPlaces
+          }
+        >
+          <LinkList
+            links={otherPlaces.map((other) => ({
+              name: localizePlace(other, locale).name,
+              href: `/place/${other.id}/`,
+            }))}
+          />
+        </Section>
+      )}
     </>
   )
 }

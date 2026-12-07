@@ -713,6 +713,62 @@
       "address": "东京都涩谷区神宫前4-8-5",
       "opening_hours": "11:00～22:00（最后点单 21:00），1月1日、2日休息",
       "area": "表参道"
+    },
+    "laforet-harajuku": {
+      "name": "Laforet原宿",
+      "description": "位于表参道与明治通交叉口的原宿时尚大楼。除个性品牌店铺外，6楼的“Laforet Museum原宿”及各楼层活动空间经常举办展览、快闪店和限时商店。",
+      "address": "东京都涩谷区神宫前1-11-6",
+      "opening_hours": null,
+      "area": "原宿・神宫前交叉口"
+    },
+    "tokyu-plaza-omokado": {
+      "name": "东急广场表参道“Omokado”",
+      "description": "位于神宫前交叉口一角的商业设施。除时尚和杂货店铺外，6楼屋顶露台“Omohara之森”等处会举办市集和快闪活动。对面是姊妹设施Harakado。",
+      "address": "东京都涩谷区神宫前4-30-3",
+      "opening_hours": null,
+      "area": "表参道・神宫前交叉口"
+    },
+    "shibuya-zero-gate": {
+      "name": "涩谷ZERO GATE",
+      "description": "位于涩谷宇田川町的商业大楼。入驻有KOMEHYO SHIBUYA以及地下1楼的书店兼画廊“NONLECTURE books/arts”等，也是个展和讲座活动的会场。",
+      "address": "东京都涩谷区宇田川町16-9",
+      "opening_hours": null,
+      "area": "涩谷・宇田川町"
+    },
+    "tower-records-shibuya": {
+      "name": "TOWER RECORDS涩谷店",
+      "description": "位于涩谷神南的大型唱片店。地下1楼的演出空间“CUTUP STUDIO”和高层的活动空间会举办店内演出和快闪活动。",
+      "address": "东京都涩谷区神南1-22-14",
+      "opening_hours": null,
+      "area": "涩谷・神南"
+    },
+    "daikanyama-tsutaya": {
+      "name": "代官山茑屋书店",
+      "description": "位于旧山手通沿线代官山T-SITE内的书店。除书籍、音乐、电影外还经营文具和杂货，店内会举办书展、快闪店和讲座活动。",
+      "address": "东京都涩谷区猿乐町16-15 代官山T-SITE",
+      "opening_hours": null,
+      "area": "代官山・旧山手通"
+    },
+    "shibuya-stream": {
+      "name": "涩谷STREAM",
+      "description": "与涩谷站C2出口直通、位于涩谷川沿岸的综合设施。除以餐饮为主的商店和餐厅外，稻荷桥广场和涩谷川沿岸步道也会举办活动。",
+      "address": "东京都涩谷区涩谷3-21-3",
+      "opening_hours": null,
+      "area": "涩谷站南侧・涩谷川沿岸"
+    },
+    "atre-ebisu": {
+      "name": "atré惠比寿",
+      "description": "与JR惠比寿站直通的车站大楼。本馆和西馆入驻时尚、杂货、食品店铺及餐厅，并举办限时快闪店和季节性活动。",
+      "address": "东京都涩谷区惠比寿南1-5-5",
+      "opening_hours": null,
+      "area": "惠比寿站"
+    },
+    "spotify-o-east": {
+      "name": "Spotify O-EAST",
+      "description": "位于涩谷道玄坂的Livehouse。与附近的O-WEST、O-nest、O-Crest、duo MUSIC EXCHANGE一起，也是巡回音乐活动的会场。",
+      "address": "东京都涩谷区道玄坂2-14-8",
+      "opening_hours": null,
+      "area": "涩谷・道玄坂"
     }
   }
 }

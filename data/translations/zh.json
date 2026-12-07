@@ -846,6 +846,41 @@
       "address": "东京都涩谷区涩谷1-25",
       "opening_hours": null,
       "area": "涩谷站东口・宫下公园前"
+    },
+    "monsoon-cafe-daikanyama": {
+      "name": "Monsoon Cafe 代官山",
+      "description": "由Global Dining经营的亚洲民族风味餐厅，可品尝亚洲各地料理，夏季还会举办露台啤酒节。距代官山站步行约10分钟。",
+      "address": "东京都涩谷区钵山町15-4",
+      "opening_hours": null,
+      "area": "代官山・钵山町"
+    },
+    "carvaan-tokyo": {
+      "name": "CARVAAN TOKYO",
+      "description": "位于涩谷Scramble Square 12楼的餐厅，可品尝阿拉伯、埃及、摩洛哥等地中海国家的异国料理。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 12F",
+      "opening_hours": null,
+      "area": "与涩谷站直通"
+    },
+    "tsubame-grill-shibuya-mark-city": {
+      "name": "燕子烧烤 涩谷Mark City店",
+      "description": "老字号西餐厅“燕子烧烤（Tsubame Grill）”的涩谷店，招牌是用铝箔包裹烤制的汉堡排。2026年1月2日重新装修开业。",
+      "address": "东京都涩谷区道玄坂1-12-3 涩谷Mark City Restaurant Avenue 4F",
+      "opening_hours": null,
+      "area": "涩谷站西口・道玄坂"
+    },
+    "wako-metro-plaza-shibuya": {
+      "name": "炸猪排和幸 Metro Plaza大楼涩谷店",
+      "description": "炸猪排专门店“和幸”的涩谷店，位于涩谷站东口的涩谷地铁大楼1楼，共55席。2024年8月1日重新装修开业。",
+      "address": "东京都涩谷区涩谷1-16-14 涩谷地铁大楼1F",
+      "opening_hours": "11:00～21:30（最后点餐21:00）",
+      "area": "涩谷站东口"
+    },
+    "kitchen-march-hikarie": {
+      "name": "Kitchen MARCH",
+      "description": "位于涩谷Hikarie 7楼的西餐厅。自制手工汉堡排等经典西餐主菜附带多种熟食，晚餐时段熟食无限量供应。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
+      "opening_hours": null,
+      "area": "涩谷站东口"
     }
   }
 }

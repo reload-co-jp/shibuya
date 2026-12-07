@@ -14,6 +14,7 @@ import {
   getPlace,
   getNearbyPlaces,
   getPlaceArea,
+  getContentsByPlace,
   getPlacesByArea,
   getNextFestivalEvent,
   getThemeEvents,
@@ -169,5 +170,16 @@ describe("data", () => {
     for (const content of contents) {
       if (content.place_id) expect(getPlace(content.place_id)).toBeDefined()
     }
+  })
+
+  it("本文から施設ページへリンクする記事も施設の記事として扱う", () => {
+    const linked = contents.find(
+      (content) =>
+        content.place_id !== "afuri-ebisu" &&
+        content.body.includes("](/place/afuri-ebisu/)")
+    )
+    expect(linked).toBeDefined()
+    expect(getContentsByPlace("afuri-ebisu")).toContainEqual(linked)
+    expect(getPlaceArea("afuri-ebisu")).toBe("ebisu")
   })
 })

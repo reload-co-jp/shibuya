@@ -881,6 +881,55 @@
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Shibuya Station East"
+    },
+    "afuri-shibuya-dogenzaka": {
+      "name": "AFURI Shibuya Dogenzaka",
+      "description": "AFURI's Shibuya shop, known for its yuzu shio ramen. On the 1st floor of ReRaiMa Shibuya Dogenzaka, open until 5:00 a.m. on Fridays and Saturdays. Cashless only.",
+      "address": "ReRaiMa Shibuya Dogenzaka 1F, 1-19-12 Dogenzaka, Shibuya-ku, Tokyo",
+      "opening_hours": "Sun–Thu 11:00–23:00, Fri–Sat 11:00–5:00 next day (closes when soup runs out), open every day",
+      "area": "Shibuya / Dogenzaka"
+    },
+    "ramen-nagi-butao-shibuya": {
+      "name": "Ramen Nagi BUTAO Shibuya",
+      "description": "The Shibuya shop of \"BUTAO,\" the tonkotsu ramen brand of Nagi Spirits, known for its niboshi (dried sardine) ramen. An 8-minute walk from the East Exit of Shibuya Station.",
+      "address": "Caminito 1F, 1-3-1 Higashi, Shibuya-ku, Tokyo",
+      "opening_hours": "Mon–Sat 10:00–22:30, Sun 10:00–20:00",
+      "area": "Shibuya / Higashi"
+    },
+    "moukotanmen-nakamoto-shibuya": {
+      "name": "Mouko Tanmen Nakamoto Shibuya",
+      "description": "The Shibuya shop of Nakamoto, known for its spicy miso \"Mouko Tanmen.\" Located on B2 of TOHO Cinemas Shibuya.",
+      "address": "TOHO Cinemas Shibuya B2, 2-6-17 Dogenzaka, Shibuya-ku, Tokyo",
+      "opening_hours": "10:00–22:30",
+      "area": "Shibuya / Dogenzaka"
+    },
+    "afuri-harajuku": {
+      "name": "AFURI Harajuku",
+      "description": "AFURI's Harajuku shop, known for its yuzu shio ramen, on the 1st floor of Grande Foresta Harajuku near Harajuku Station. Cashless only.",
+      "address": "Grande Foresta Harajuku 1F, 3-63-1 Sendagaya, Shibuya-ku, Tokyo",
+      "opening_hours": "10:00–23:00 (closes when soup runs out), open every day",
+      "area": "Harajuku"
+    },
+    "afuri-karakurenai-harajuku": {
+      "name": "Yakuzen Ramen Karakurenai Harajuku",
+      "description": "AFURI's specialty shop for \"spicy, savory and sour\" ramen. Besides the signature Karakurenai ramen, it offers its spiciest bowl made with Bhut Jolokia.",
+      "address": "Onden Bldg. 1F, 4-29-9 Jingumae, Shibuya-ku, Tokyo",
+      "opening_hours": "11:00–22:00 (closes when soup runs out), open every day",
+      "area": "Harajuku / Jingumae"
+    },
+    "ippudo-harajuku-takeshita": {
+      "name": "IPPUDO Harajuku Takeshita-dori",
+      "description": "A Harajuku shop of IPPUDO, the Hakata tonkotsu ramen chain, on B1 of FPG links TAKESHITADORI on Takeshita Street.",
+      "address": "FPG links TAKESHITADORI B1F, 1-19-9 Jingumae, Shibuya-ku, Tokyo",
+      "opening_hours": "11:00–22:30 (last order 30 minutes before closing)",
+      "area": "Harajuku / Takeshita Street"
+    },
+    "ippudo-ebisu": {
+      "name": "IPPUDO Ebisu",
+      "description": "The Ebisu shop of IPPUDO, the Hakata tonkotsu ramen chain, in Haines Ebisu in Hiroo 1-chome, east of Ebisu Station.",
+      "address": "Haines Ebisu, 1-3-12 Hiroo, Shibuya-ku, Tokyo",
+      "opening_hours": "11:00–22:00 (last order 30 minutes before closing)",
+      "area": "Ebisu / Hiroo"
     }
   }
 }

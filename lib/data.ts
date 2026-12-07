@@ -138,11 +138,15 @@ export const getNearbyPlaces = (target: Place, limit = 6): Place[] => {
     .map(({ place }) => place)
 }
 
+// 記事が施設を扱っているか。place_id のほか、本文から施設ページへリンクしている記事(まとめ記事等)も含む
+export const isAboutPlace = (content: Content, placeId: string): boolean =>
+  content.place_id === placeId || content.body.includes(`](/place/${placeId}/)`)
+
 // 施設のエリア。紐づく記事で最も多いエリア(同数は先に出たもの)。記事が無ければ undefined
 export const getPlaceArea = (placeId: string): Area | undefined => {
   const counts = new Map<Area, number>()
   for (const content of contents) {
-    if (content.place_id !== placeId) continue
+    if (!isAboutPlace(content, placeId)) continue
     counts.set(content.area, (counts.get(content.area) ?? 0) + 1)
   }
   let best: Area | undefined
@@ -176,7 +180,7 @@ export const getContentsByArea = (area: Area): Content[] =>
   sortByLatest(contents.filter((content) => content.area === area))
 
 export const getContentsByPlace = (placeId: string): Content[] =>
-  sortByLatest(contents.filter((content) => content.place_id === placeId))
+  sortByLatest(contents.filter((content) => isAboutPlace(content, placeId)))
 
 const isInPeriod = (content: Content, from: string, to: string): boolean => {
   if (!content.start_at) return false
@@ -261,7 +265,7 @@ export const isEnded = (content: Content, now = new Date()): boolean => {
 // 施設ページ用: 開催中・今後・終了/ニュースに分類
 export const getPlaceContents = (placeId: string, now = new Date()) => {
   const today = jstDateString(now)
-  const items = contents.filter((content) => content.place_id === placeId)
+  const items = contents.filter((content) => isAboutPlace(content, placeId))
   const events = items.filter((content) => content.start_at)
   return {
     ongoing: sortByStart(

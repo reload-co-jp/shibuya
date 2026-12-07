@@ -881,6 +881,55 @@
       "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
       "opening_hours": null,
       "area": "涩谷站东口"
+    },
+    "afuri-shibuya-dogenzaka": {
+      "name": "AFURI 涩谷道玄坂",
+      "description": "以柚子盐拉面闻名的AFURI涩谷店，位于ReRaiMa涩谷道玄坂1楼，周五、周六营业至次日凌晨5点。仅支持无现金支付。",
+      "address": "东京都涩谷区道玄坂1-19-12 ReRaiMa涩谷道玄坂1F",
+      "opening_hours": "周日至周四 11:00～23:00，周五、周六 11:00～次日5:00（汤头售完即打烊），全年无休",
+      "area": "涩谷・道玄坂"
+    },
+    "ramen-nagi-butao-shibuya": {
+      "name": "拉面凪 BUTAO 涩谷店",
+      "description": "以小鱼干拉面闻名的凪Spirits旗下豚骨拉面“BUTAO（豚王）”的涩谷店。距涩谷站东口步行8分钟。",
+      "address": "东京都涩谷区东1-3-1 Caminito 1F",
+      "opening_hours": "周一至周六 10:00～22:30，周日 10:00～20:00",
+      "area": "涩谷・东"
+    },
+    "moukotanmen-nakamoto-shibuya": {
+      "name": "蒙古汤面中本 涩谷",
+      "description": "以辣味噌汤面“蒙古汤面”闻名的中本涩谷店，位于TOHO影城涩谷地下2楼。",
+      "address": "东京都涩谷区道玄坂2-6-17 TOHO影城涩谷B2",
+      "opening_hours": "10:00～22:30",
+      "area": "涩谷・道玄坂"
+    },
+    "afuri-harajuku": {
+      "name": "AFURI 原宿",
+      "description": "以柚子盐拉面闻名的AFURI原宿店，位于原宿站附近的Grande Foresta原宿1楼。仅支持无现金支付。",
+      "address": "东京都涩谷区千驮谷3-63-1 Grande Foresta原宿1F",
+      "opening_hours": "10:00～23:00（汤头售完即打烊），全年无休",
+      "area": "原宿"
+    },
+    "afuri-karakurenai-harajuku": {
+      "name": "药膳拉面 辛红 原宿",
+      "description": "AFURI旗下“香辣酸爽”拉面专门店。除招牌“辛红拉面”外，还有使用断魂椒（Bhut Jolokia）的最辣一碗。",
+      "address": "东京都涩谷区神宫前4-29-9 Onden大楼1F",
+      "opening_hours": "11:00～22:00（汤头售完即打烊），全年无休",
+      "area": "原宿・神宫前"
+    },
+    "ippudo-harajuku-takeshita": {
+      "name": "一风堂 原宿竹下通店",
+      "description": "博多豚骨拉面一风堂的原宿店，位于竹下通FPG links TAKESHITADORI地下1楼。",
+      "address": "东京都涩谷区神宫前1-19-9 FPG links TAKESHITADORI B1F",
+      "opening_hours": "11:00～22:30（打烊前30分钟最后点餐）",
+      "area": "原宿・竹下通"
+    },
+    "ippudo-ebisu": {
+      "name": "一风堂 惠比寿店",
+      "description": "博多豚骨拉面一风堂的惠比寿店，位于惠比寿站东侧广尾1丁目的Haines惠比寿。",
+      "address": "东京都涩谷区广尾1-3-12 Haines惠比寿",
+      "opening_hours": "11:00～22:00（打烊前30分钟最后点餐）",
+      "area": "惠比寿・广尾"
     }
   }
 }

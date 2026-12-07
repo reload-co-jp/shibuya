@@ -769,6 +769,118 @@
       "address": "2-14-8 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Shibuya / Dogenzaka"
+    },
+    "afuri-ebisu": {
+      "name": "AFURI Ebisu",
+      "description": "AFURI's first Tokyo shop, opened in 2003. Known for its light, clear \"yuzu shio ramen\" made with natural water from Mt. Afuri in the Tanzawa mountains and a chicken-and-seafood broth. Cashless only.",
+      "address": "117 Bldg. 1F, 1-1-7 Ebisu, Shibuya-ku, Tokyo",
+      "opening_hours": "11:00–5:00 next day (closes when soup runs out), open every day",
+      "area": "Ebisu"
+    },
+    "ichiran-shibuya": {
+      "name": "Ichiran Shibuya",
+      "description": "The Shibuya branch of Ichiran, a tonkotsu ramen specialist. You customize your bowl and eat at a 21-seat \"flavor concentration counter\" divided into booths. A 3-minute walk from the Hachiko Exit of Shibuya Station.",
+      "address": "Iwamoto Bldg. B1F, 1-22-7 Jinnan, Shibuya-ku, Tokyo",
+      "opening_hours": "Open 24 hours",
+      "area": "Shibuya / Jinnan"
+    },
+    "kyushu-jangara-harajuku": {
+      "name": "Kyushu Jangara Harajuku",
+      "description": "A Kyushu-style tonkotsu ramen shop in Harajuku since 1986, which celebrated its 40th anniversary in June 2026. Its sister restaurant \"Vegan Bistro Jangara\" is on the 2nd floor of the same building.",
+      "address": "1F, 1-13-21 Jingumae, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Harajuku / Omotesando"
+    },
+    "sushi-no-midori-shibuya": {
+      "name": "Umegaoka Sushi no Midori Shibuya",
+      "description": "The Shibuya branch of a sushi restaurant from Umegaoka, Setagaya. Located on the 4th floor of Shibuya Mark City, it is known for reasonably priced sushi and often has a line. Seating is managed with tickets sent to your smartphone.",
+      "address": "Shibuya Mark City East 4F, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
+      "opening_hours": "11:00–21:00 (L.O. 20:30), closed January 1",
+      "area": "Shibuya Station West / Dogenzaka"
+    },
+    "gonpachi-shibuya": {
+      "name": "Gonpachi Shibuya",
+      "description": "The Shibuya branch of the Japanese restaurant Gonpachi, on the 14th floor of E-Space Tower, a 3-minute walk from Shinsen Station.",
+      "address": "E-Space Tower 14F, 3-6 Maruyamacho, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Shibuya / Maruyamacho"
+    },
+    "jojoen-shibuya": {
+      "name": "Jojoen Shibuya",
+      "description": "The Shibuya branch of the upscale yakiniku restaurant Jojoen, opened in 2003 and renovated in 2018. Located on the 8th floor of a building in Udagawacho, with table seats and private rooms.",
+      "address": "Sun Louis Bldg. 8F, 26-2 Udagawacho, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Shibuya / Udagawacho"
+    },
+    "yakiniku-toraji-honten": {
+      "name": "Yakiniku Toraji Main Branch",
+      "description": "The main branch of Yakiniku Toraji, founded in Ebisu in 1995. It occupies the 1st and 2nd floors of a building a 5-minute walk from the West Exit of Ebisu Station.",
+      "address": "Yamane 2 Bldg. 1F/2F, 2-2-4 Ebisu-Minami, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Ebisu"
+    },
+    "pierre-herme-aoyama": {
+      "name": "Pierre Hermé Paris Aoyama",
+      "description": "Pierre Hermé Paris's flagship boutique in Japan, opened in 2005. The 1st floor is a pâtisserie with macarons, chocolates and cakes; the 2nd floor is \"Heaven,\" where you can enjoy haute pâtisserie.",
+      "address": "La Porte Aoyama 1F/2F, 5-51-8 Jingumae, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Omotesando / Aoyama-dori"
+    },
+    "blue-bottle-shibuya": {
+      "name": "Blue Bottle Coffee Shibuya Cafe",
+      "description": "A Blue Bottle Coffee cafe opened in 2021 inside Shibuya's Kitaya Park. A convenient stop while strolling Koen-dori and the Jinnan area.",
+      "address": "Inside Kitaya Park, 1-7-3 Jinnan, Shibuya-ku, Tokyo",
+      "opening_hours": "8:00–20:00",
+      "area": "Shibuya / Jinnan"
+    },
+    "ebisu-yokocho": {
+      "name": "Ebisu Yokocho",
+      "description": "A food alley a 2-minute walk from the East Exit of Ebisu Station. Small izakaya and bars line the passage, busy with people hopping from one to the next.",
+      "address": "1-7-4 Ebisu, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Ebisu Station East"
+    },
+    "shibuya-nonbei-yokocho": {
+      "name": "Shibuya Nonbei Yokocho",
+      "description": "An alley of tiny bars and drinking spots squeezed together along the railway tracks near Shibuya Station. Retaining a Showa-era atmosphere, it is popular with visitors from Japan and abroad.",
+      "address": "1-25 Shibuya, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Shibuya Station East / Miyashita Park"
+    },
+    "monsoon-cafe-daikanyama": {
+      "name": "Monsoon Cafe Daikanyama",
+      "description": "An Asian ethnic restaurant run by Global Dining, serving dishes from across Asia. A terrace beer fair is held in summer. About a 10-minute walk from Daikanyama Station.",
+      "address": "15-4 Hachiyamacho, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Daikanyama / Hachiyamacho"
+    },
+    "carvaan-tokyo": {
+      "name": "CARVAAN TOKYO",
+      "description": "A restaurant on the 12th floor of Shibuya Scramble Square serving exotic Mediterranean dishes from Arabia, Egypt, Morocco and beyond.",
+      "address": "Shibuya Scramble Square 12F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Directly connected to Shibuya Station"
+    },
+    "tsubame-grill-shibuya-mark-city": {
+      "name": "Tsubame Grill Shibuya Mark City",
+      "description": "The Shibuya branch of the long-established Western-style restaurant Tsubame Grill, famous for its hamburg steak baked wrapped in aluminum foil. Reopened after renovation on January 2, 2026.",
+      "address": "Shibuya Mark City Restaurant Avenue 4F, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Shibuya Station West / Dogenzaka"
+    },
+    "wako-metro-plaza-shibuya": {
+      "name": "Tonkatsu Wako Metro Plaza Shibuya",
+      "description": "A Shibuya branch of the tonkatsu specialist Wako, with 55 seats on the 1st floor of the Shibuya Subway Building by the East Exit of Shibuya Station. Reopened after renovation on August 1, 2024.",
+      "address": "Shibuya Subway Bldg. 1F, 1-16-14 Shibuya, Shibuya-ku, Tokyo",
+      "opening_hours": "11:00–21:30 (L.O. 21:00)",
+      "area": "Shibuya Station East"
+    },
+    "kitchen-march-hikarie": {
+      "name": "Kitchen MARCH",
+      "description": "A Western-style restaurant on the 7th floor of Shibuya Hikarie. Classic mains such as handmade hamburg steak come with a variety of deli dishes, which are all-you-can-eat at dinner.",
+      "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Shibuya Station East"
     }
   }
 }

@@ -3,7 +3,8 @@ import { FC } from "react"
 import { Breadcrumbs } from "@/components/elements/breadcrumbs"
 import { ContentList, Section } from "@/components/elements/content"
 import { EventNavigation } from "@/components/elements/event-hub"
-import { getContentsByArea } from "@/lib/data"
+import { PlaceList } from "@/components/elements/place-list"
+import { getContentsByArea, getPlacesByArea } from "@/lib/data"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { Area, AREAS } from "@/lib/types"
 
@@ -41,9 +42,10 @@ export const generateMetadata = async ({
 
 const Page: FC<{ params: Promise<{ area: Area }> }> = async ({ params }) => {
   const { area } = await params
-  const { t } = await getDictionary()
+  const { locale, t } = await getDictionary()
   const name = t.areas[area]
   const contents = getContentsByArea(area)
+  const places = getPlacesByArea(area)
   return (
     <>
       <Breadcrumbs
@@ -59,6 +61,14 @@ const Page: FC<{ params: Promise<{ area: Area }> }> = async ({ params }) => {
       >
         <ContentList contents={contents} />
       </Section>
+      {places.length > 0 && (
+        <Section
+          more={{ href: localePath(locale, "/place/"), label: t.nav.places }}
+          title={t.area.places(name)}
+        >
+          <PlaceList headingLevel={3} places={places} />
+        </Section>
+      )}
       <EventNavigation />
     </>
   )

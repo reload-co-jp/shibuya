@@ -668,7 +668,7 @@
     "published_at": "2026-11-04",
     "start_at": "2026-11-07",
     "end_at": "2027-01-31",
-    "place_id": null,
+    "place_id": "laforet-harajuku",
     "source_id": "prtimes-harajuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000054.000158859.html",
     "image_url": "/images/contents/35.jpg",
@@ -745,7 +745,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-11-06",
     "end_at": "2026-11-15",
-    "place_id": null,
+    "place_id": "shibuya-zero-gate",
     "source_id": "parco",
     "source_url": "https://shibuya.parco.jp/event/detail/?id=8977",
     "image_url": "/images/contents/39.jpg"
@@ -1146,7 +1146,7 @@
     "published_at": "2026-11-06",
     "start_at": "2026-11-11",
     "end_at": "2026-11-11",
-    "place_id": null,
+    "place_id": "ebisu-garden-place",
     "source_id": "gardenplace",
     "source_url": "https://gardenplace.jp/event/detail/1063",
     "image_url": "/images/contents/61.jpg"
@@ -1165,7 +1165,7 @@
     "published_at": "2026-11-06",
     "start_at": "2026-11-18",
     "end_at": "2026-11-18",
-    "place_id": null,
+    "place_id": "ebisu-garden-place",
     "source_id": "gardenplace",
     "source_url": "https://gardenplace.jp/event/detail/1040",
     "image_url": "/images/contents/62.jpg"
@@ -1184,7 +1184,7 @@
     "published_at": "2026-11-06",
     "start_at": "2026-11-19",
     "end_at": "2026-11-19",
-    "place_id": null,
+    "place_id": "ebisu-garden-place",
     "source_id": "gardenplace",
     "source_url": "https://gardenplace.jp/event/detail/1022",
     "image_url": "/images/contents/63.jpg"
@@ -1203,7 +1203,7 @@
     "published_at": "2026-11-06",
     "start_at": "2026-11-25",
     "end_at": "2026-11-25",
-    "place_id": null,
+    "place_id": "ebisu-garden-place",
     "source_id": "gardenplace",
     "source_url": "https://gardenplace.jp/event/detail/996",
     "image_url": "/images/contents/64.jpg"
@@ -1222,7 +1222,7 @@
     "published_at": "2026-11-06",
     "start_at": "2026-11-28",
     "end_at": "2026-11-28",
-    "place_id": null,
+    "place_id": "ebisu-garden-place",
     "source_id": "gardenplace",
     "source_url": "https://gardenplace.jp/event/detail/963",
     "image_url": "/images/contents/65.jpg"
@@ -1475,7 +1475,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-11-27",
     "end_at": "2026-12-25",
-    "place_id": null,
+    "place_id": "laforet-harajuku",
     "source_id": "prtimes-harajuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000438.000005658.html",
     "image_url": "/images/contents/79.png"
@@ -1726,7 +1726,7 @@
     "published_at": "2026-11-06",
     "start_at": "2026-11-26",
     "end_at": null,
-    "place_id": null,
+    "place_id": "shibuya-stream",
     "source_id": "google-news",
     "source_url": "https://news.yahoo.co.jp/articles/a8b3b56133ee838a9e5a04e50613a3f13bb660b1",
     "image_url": null
@@ -1762,7 +1762,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-11-14",
     "end_at": "2026-11-23",
-    "place_id": null,
+    "place_id": "shibuya-zero-gate",
     "source_id": "google-news",
     "source_url": "https://senken.co.jp/prtimes/aHR0cHM6Ly9wcnRpbWVzLmpwL21haW4vaHRtbC9yZC9wLzAwMDAwMDM5OS4wMDAwMDA4ODQuaHRtbA==",
     "image_url": "/images/contents/94.jpg",
@@ -1841,7 +1841,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-11-14",
     "end_at": "2026-11-23",
-    "place_id": null,
+    "place_id": "shibuya-zero-gate",
     "source_id": "google-news-event",
     "source_url": "https://news.google.com/rss/search?q=%E6%B8%8B%E8%B0%B7%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88&hl=ja&gl=JP&ceid=JP:ja",
     "image_url": null
@@ -1858,7 +1858,7 @@
     "published_at": "2026-11-02",
     "start_at": "2026-11-12",
     "end_at": "2026-11-14",
-    "place_id": null,
+    "place_id": "shibuya-stream",
     "source_id": "google-news-event",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000143.000001172.html",
     "image_url": null
@@ -2036,7 +2036,7 @@
     "published_at": "2026-11-06",
     "start_at": "2026-12-01",
     "end_at": null,
-    "place_id": null,
+    "place_id": "shibuya-stream",
     "source_id": "prtimes",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000159.000062610.html",
     "image_url": "/images/contents/109.jpg"
@@ -2284,7 +2284,7 @@
     "published_at": "2026-10-25",
     "start_at": "2026-10-24",
     "end_at": "2026-11-02",
-    "place_id": null,
+    "place_id": "tokyu-plaza-omokado",
     "source_id": "storm-mg",
     "source_url": "https://japan.storm.mg/articles/1175598",
     "image_url": "/images/contents/123.webp"
@@ -2732,7 +2732,7 @@
     "published_at": "2026-11-11",
     "start_at": "2026-11-27",
     "end_at": "2026-12-07",
-    "place_id": null,
+    "place_id": "laforet-harajuku",
     "source_id": "prtimes-harajuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000004612.000018505.html",
     "image_url": "/images/contents/147.jpg"
@@ -2768,7 +2768,7 @@
     "published_at": "2026-11-11",
     "start_at": "2026-11-12",
     "end_at": "2026-12-27",
-    "place_id": null,
+    "place_id": "laforet-harajuku",
     "source_id": "prtimes-harajuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000238.000077024.html",
     "image_url": "/images/contents/149.jpg",
@@ -2927,7 +2927,7 @@
     "published_at": "2026-11-12",
     "start_at": "2026-12-11",
     "end_at": "2026-12-11",
-    "place_id": null,
+    "place_id": "tower-records-shibuya",
     "source_id": "prtimes",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000017.000079156.html",
     "image_url": "/images/contents/157.jpg"
@@ -2946,7 +2946,7 @@
     "published_at": "2026-11-12",
     "start_at": "2026-11-12",
     "end_at": "2026-11-25",
-    "place_id": null,
+    "place_id": "daikanyama-tsutaya",
     "source_id": "prtimes",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000025.000088490.html",
     "source_urls": [
@@ -3127,7 +3127,7 @@
     "published_at": "2026-11-14",
     "start_at": "2026-11-19",
     "end_at": "2026-11-29",
-    "place_id": null,
+    "place_id": "tower-records-shibuya",
     "source_id": "prtimes",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000298.000012425.html",
     "image_url": "/images/contents/168.jpg"
@@ -3276,7 +3276,7 @@
     "published_at": "2026-11-16",
     "start_at": "2026-11-20",
     "end_at": "2026-11-30",
-    "place_id": null,
+    "place_id": "shibuya-zero-gate",
     "source_id": "parco",
     "source_url": "https://shibuya.parco.jp/event/detail/?id=9076",
     "image_url": "/images/contents/176.jpg"
@@ -3310,7 +3310,7 @@
     "published_at": "2026-11-16",
     "start_at": "2026-11-27",
     "end_at": "2026-12-07",
-    "place_id": null,
+    "place_id": "atre-ebisu",
     "source_id": "prtimes-ebisu",
     "source_url": "https://prtimes.jp/main/html/rd/p/000001489.000013125.html",
     "image_url": "/images/contents/178.jpg"
@@ -3610,7 +3610,7 @@
     "published_at": "2026-11-19",
     "start_at": "2026-11-21",
     "end_at": "2026-11-23",
-    "place_id": null,
+    "place_id": "tokyu-plaza-omokado",
     "source_id": "prtimes-omotesando",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000145.000014324.html",
     "image_url": "/images/contents/193.jpg"
@@ -4071,7 +4071,7 @@
     "published_at": "2026-11-21",
     "start_at": "2026-12-04",
     "end_at": "2026-12-25",
-    "place_id": null,
+    "place_id": "laforet-harajuku",
     "source_id": "prtimes-harajuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000017.000160632.html",
     "source_urls": [
@@ -4395,7 +4395,7 @@
     "published_at": "2026-11-27",
     "start_at": "2026-12-26",
     "end_at": "2026-12-26",
-    "place_id": null,
+    "place_id": "spotify-o-east",
     "source_id": "prtimes",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000197.000034628.html",
     "source_urls": [
@@ -4940,7 +4940,7 @@
     "published_at": "2026-12-03",
     "start_at": "2026-12-05",
     "end_at": null,
-    "place_id": null,
+    "place_id": "daikanyama-tsutaya",
     "source_id": "prtimes",
     "source_url": "https://prtimes.jp/main/html/rd/p/000002026.000009848.html",
     "image_url": "/images/contents/263.jpg"
@@ -5034,7 +5034,7 @@
     "published_at": "2026-12-01",
     "start_at": "2026-12-01",
     "end_at": "2026-12-25",
-    "place_id": null,
+    "place_id": "atre-ebisu",
     "source_id": "prtimes-ebisu",
     "source_url": "https://prtimes.jp/main/html/rd/p/000002382.000024488.html",
     "image_url": "/images/contents/268.jpg"
@@ -5125,7 +5125,7 @@
     "published_at": "2026-12-04",
     "start_at": "2026-12-09",
     "end_at": "2026-12-09",
-    "place_id": null,
+    "place_id": "shibuya-zero-gate",
     "source_id": "prtimes-omotesando",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000181.000054993.html",
     "image_url": "/images/contents/273.jpg"
@@ -5142,7 +5142,7 @@
     "published_at": "2026-12-03",
     "start_at": null,
     "end_at": null,
-    "place_id": null,
+    "place_id": "tokyu-plaza-omokado",
     "source_id": "prtimes-omotesando",
     "source_url": "https://prtimes.jp/main/html/rd/p/000001083.000055569.html",
     "image_url": "/images/contents/274.jpg"

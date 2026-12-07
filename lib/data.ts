@@ -34,7 +34,15 @@ export const sources = sourcesJson as Source[]
 export const festivals = festivalsJson as Festival[]
 export const hotels = hotelsJson as Hotel[]
 
-// 渋谷周辺の狭い範囲なので緯度経度の差の二乗和で近似して並べる
+// 渋谷周辺の狭い範囲なので緯度経度の差の二乗和で近似した距離
+const squaredDistance = (
+  latitude: number,
+  longitude: number,
+  other: { latitude: number; longitude: number }
+): number =>
+  (other.latitude - latitude) ** 2 +
+  ((other.longitude - longitude) * Math.cos((latitude * Math.PI) / 180)) ** 2
+
 export const getNearbyHotels = (
   latitude: number,
   longitude: number,
@@ -43,11 +51,7 @@ export const getNearbyHotels = (
   hotels
     .map((hotel) => ({
       hotel,
-      distance:
-        (hotel.latitude - latitude) ** 2 +
-        ((hotel.longitude - longitude) *
-          Math.cos((latitude * Math.PI) / 180)) **
-          2,
+      distance: squaredDistance(latitude, longitude, hotel),
     }))
     .sort((a, b) => a.distance - b.distance)
     .slice(0, limit)
@@ -108,6 +112,54 @@ export const getContent = (id: number): Content | undefined =>
 
 export const getSource = (id: string): Source | undefined =>
   sources.find((source) => source.id === id)
+
+// 施設ページの「周辺のスポット」。緯度経度が無い施設は対象外
+export const getNearbyPlaces = (target: Place, limit = 6): Place[] => {
+  const { latitude, longitude } = target
+  if (latitude == null || longitude == null) return []
+  return places
+    .flatMap((place) =>
+      place.id !== target.id &&
+      place.latitude != null &&
+      place.longitude != null
+        ? [
+            {
+              place,
+              distance: squaredDistance(latitude, longitude, {
+                latitude: place.latitude,
+                longitude: place.longitude,
+              }),
+            },
+          ]
+        : []
+    )
+    .sort((a, b) => a.distance - b.distance)
+    .slice(0, limit)
+    .map(({ place }) => place)
+}
+
+// 施設のエリア。紐づく記事で最も多いエリア(同数は先に出たもの)。記事が無ければ undefined
+export const getPlaceArea = (placeId: string): Area | undefined => {
+  const counts = new Map<Area, number>()
+  for (const content of contents) {
+    if (content.place_id !== placeId) continue
+    counts.set(content.area, (counts.get(content.area) ?? 0) + 1)
+  }
+  let best: Area | undefined
+  for (const [area, count] of counts) {
+    if (!best || count > (counts.get(best) ?? 0)) best = area
+  }
+  return best
+}
+
+// エリアページの「このエリアのスポット」。記事数の多い順
+export const getPlacesByArea = (area: Area): Place[] =>
+  places
+    .filter((place) => getPlaceArea(place.id) === area)
+    .sort(
+      (a, b) =>
+        getContentsByPlace(b.id).length - getContentsByPlace(a.id).length
+    )
 
 const sortByLatest = (items: Content[]): Content[] =>
   [...items].sort((a, b) => b.published_at.localeCompare(a.published_at))

@@ -713,6 +713,62 @@
       "address": "4-8-5 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00), closed January 1 and 2",
       "area": "Omotesando"
+    },
+    "laforet-harajuku": {
+      "name": "Laforet Harajuku",
+      "description": "A fashion building at the corner of Omotesando and Meiji-dori. Besides shops of distinctive brands, exhibitions, pop-ups and limited-time stores are frequently held at Laforet Museum Harajuku on the 6th floor and event spaces on each floor.",
+      "address": "1-11-6 Jingumae, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Harajuku / Jingumae Crossing"
+    },
+    "tokyu-plaza-omokado": {
+      "name": "Tokyu Plaza Omotesando \"Omokado\"",
+      "description": "A shopping complex on the corner of Jingumae Crossing. Along with fashion and lifestyle shops, markets and pop-ups are held at places such as the 6th-floor rooftop terrace \"Omohara Forest\". Its sister facility Harakado stands across the street.",
+      "address": "4-30-3 Jingumae, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Omotesando / Jingumae Crossing"
+    },
+    "shibuya-zero-gate": {
+      "name": "Shibuya ZERO GATE",
+      "description": "A commercial building in Udagawacho, Shibuya. Home to KOMEHYO SHIBUYA and the bookstore-gallery \"NONLECTURE books/arts\" on B1, it also hosts solo exhibitions and talk events.",
+      "address": "16-9 Udagawacho, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Shibuya / Udagawacho"
+    },
+    "tower-records-shibuya": {
+      "name": "TOWER RECORDS Shibuya",
+      "description": "A large music store in Jinnan, Shibuya. In-store live shows and pop-ups are held at the B1 live space \"CUTUP STUDIO\" and event spaces on the upper floors.",
+      "address": "1-22-14 Jinnan, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Shibuya / Jinnan"
+    },
+    "daikanyama-tsutaya": {
+      "name": "Daikanyama T-SITE Tsutaya Books",
+      "description": "A bookstore in Daikanyama T-SITE on Kyu-Yamate-dori. It carries books, music, films, stationery and lifestyle goods, and hosts fairs, pop-ups and talk events.",
+      "address": "Daikanyama T-SITE, 16-15 Sarugakucho, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Daikanyama / Kyu-Yamate-dori"
+    },
+    "shibuya-stream": {
+      "name": "SHIBUYA STREAM",
+      "description": "A complex along the Shibuya River, directly connected to Shibuya Station Exit C2. Besides shops and restaurants, events are held at Inaribashi Plaza and along the riverside promenade.",
+      "address": "3-21-3 Shibuya, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "South of Shibuya Station / Shibuya River"
+    },
+    "atre-ebisu": {
+      "name": "atré Ebisu",
+      "description": "A station building directly connected to JR Ebisu Station. The Main and West buildings house fashion, lifestyle and food shops and restaurants, with limited-time pop-ups and seasonal fairs.",
+      "address": "1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Ebisu Station"
+    },
+    "spotify-o-east": {
+      "name": "Spotify O-EAST",
+      "description": "A live music venue on Dogenzaka, Shibuya. Together with nearby O-WEST, O-nest, O-Crest and duo MUSIC EXCHANGE, it also serves as a venue for circuit events.",
+      "address": "2-14-8 Dogenzaka, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Shibuya / Dogenzaka"
     }
   }
 }

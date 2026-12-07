@@ -769,6 +769,83 @@
       "address": "东京都涩谷区道玄坂2-14-8",
       "opening_hours": null,
       "area": "涩谷・道玄坂"
+    },
+    "afuri-ebisu": {
+      "name": "AFURI 惠比寿",
+      "description": "2003年开业的AFURI东京1号店。以使用丹泽山系阿夫利山天然水、鸡骨与海鲜熬制的清淡汤头“柚子盐拉面”而闻名。仅支持无现金支付。",
+      "address": "东京都涩谷区惠比寿1-1-7 117大楼1F",
+      "opening_hours": "11:00～次日5:00（汤头售完即打烊），全年无休",
+      "area": "惠比寿"
+    },
+    "ichiran-shibuya": {
+      "name": "一兰 涩谷店",
+      "description": "天然豚骨拉面专门店“一兰”的涩谷店。可细致选择口味，在以隔板分隔的21席“味集中柜台”用餐。距涩谷站八公口步行3分钟。",
+      "address": "东京都涩谷区神南1-22-7 岩本大楼B1F",
+      "opening_hours": "24小时营业",
+      "area": "涩谷・神南"
+    },
+    "kyushu-jangara-harajuku": {
+      "name": "九州JANGARA 原宿店",
+      "description": "自1986年起在原宿营业的九州豚骨拉面店，2026年6月迎来开店40周年。同一建筑2楼为姊妹店“Vegan Bistro Jangara”。",
+      "address": "东京都涩谷区神宫前1-13-21 1F",
+      "opening_hours": null,
+      "area": "原宿・表参道"
+    },
+    "sushi-no-midori-shibuya": {
+      "name": "梅丘寿司之美登利 涩谷店",
+      "description": "源自世田谷梅丘的寿司店涩谷分店。位于涩谷Mark City 4楼，以实惠的寿司闻名，经常大排长龙。通过发送到智能手机的号码牌叫号入座。",
+      "address": "东京都涩谷区道玄坂1-12-3 涩谷Mark City East 4F",
+      "opening_hours": "11:00～21:00（最后点餐20:30），1月1日休息",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "gonpachi-shibuya": {
+      "name": "权八 涩谷",
+      "description": "和食餐厅“权八”的涩谷店，位于E・Space Tower 14楼，距神泉站步行3分钟。",
+      "address": "东京都涩谷区圆山町3-6 E・Space Tower 14F",
+      "opening_hours": null,
+      "area": "涩谷・圆山町"
+    },
+    "jojoen-shibuya": {
+      "name": "叙叙苑 涩谷店",
+      "description": "高级烤肉店“叙叙苑”的涩谷店，2003年开业，2018年重新装修。位于宇田川町大楼8楼，设有桌席和包间。",
+      "address": "东京都涩谷区宇田川町26-2 Sun Louis大楼8F",
+      "opening_hours": null,
+      "area": "涩谷・宇田川町"
+    },
+    "yakiniku-toraji-honten": {
+      "name": "烤肉TORAJI 本店",
+      "description": "1995年创立于惠比寿的烤肉TORAJI本店。位于距惠比寿站西口步行5分钟的大楼1、2楼。",
+      "address": "东京都涩谷区惠比寿南2-2-4 山燃2大楼1・2F",
+      "opening_hours": null,
+      "area": "惠比寿"
+    },
+    "pierre-herme-aoyama": {
+      "name": "Pierre Hermé Paris 青山",
+      "description": "2005年开业的Pierre Hermé Paris日本旗舰店。1楼为出售马卡龙、巧克力和蛋糕的甜品店，2楼是可品尝高级甜点的“Heaven”。",
+      "address": "东京都涩谷区神宫前5-51-8 La Porte青山1F/2F",
+      "opening_hours": null,
+      "area": "表参道・青山通"
+    },
+    "blue-bottle-shibuya": {
+      "name": "蓝瓶咖啡 涩谷咖啡馆",
+      "description": "2021年在涩谷区立北谷公园内开业的蓝瓶咖啡店。漫步公园通和神南一带时可顺道一游。",
+      "address": "东京都涩谷区神南1-7-3 涩谷区立北谷公园内",
+      "opening_hours": "8:00～20:00",
+      "area": "涩谷・神南"
+    },
+    "ebisu-yokocho": {
+      "name": "惠比寿横丁",
+      "description": "距惠比寿站东口步行2分钟的美食街。小型居酒屋和酒吧鳞次栉比，挤满了逐家畅饮的人们。",
+      "address": "东京都涩谷区惠比寿1-7-4",
+      "opening_hours": null,
+      "area": "惠比寿站东口"
+    },
+    "shibuya-nonbei-yokocho": {
+      "name": "涩谷NONBEI横丁",
+      "description": "在涩谷站附近的铁路沿线，小酒吧和小酒馆紧密相连的横丁。保留着昭和时代的风貌，深受国内外游客欢迎。",
+      "address": "东京都涩谷区涩谷1-25",
+      "opening_hours": null,
+      "area": "涩谷站东口・宫下公园前"
     }
   }
 }

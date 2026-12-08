@@ -955,6 +955,13 @@
       "address": "东京都涩谷区广尾1-3-12 Haines惠比寿",
       "opening_hours": "11:00～22:00（打烊前30分钟最后点餐）",
       "area": "惠比寿・广尾"
+    },
+    "shibuya-sakura-stage": {
+      "name": "涩谷樱花舞台（Shibuya Sakura Stage）",
+      "description": "位于涩谷区樱丘町的综合设施。在2楼“樱丘广场”、3楼活动空间“BLOOM GATE”、4楼“SHIBUYA SAKURAGAOKA BEER HALL”等处举办季节活动及期间限定企划。",
+      "address": "东京都涩谷区樱丘町1-1",
+      "opening_hours": null,
+      "area": "涩谷站南侧 / 樱丘"
     }
   }
 }

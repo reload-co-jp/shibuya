@@ -955,6 +955,13 @@
       "address": "Haines Ebisu, 1-3-12 Hiroo, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 30 minutes before closing)",
       "area": "Ebisu / Hiroo"
+    },
+    "shibuya-sakura-stage": {
+      "name": "Shibuya Sakura Stage",
+      "description": "A complex in Sakuragaokacho, Shibuya-ku. Seasonal events and limited-time programs are held at spaces such as the 2F \"Sakuragaoka Plaza,\" the 3F event space \"BLOOM GATE\" and the 4F \"SHIBUYA SAKURAGAOKA BEER HALL.\"",
+      "address": "1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
+      "opening_hours": null,
+      "area": "South of Shibuya Station / Sakuragaoka"
     }
   }
 }

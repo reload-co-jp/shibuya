@@ -822,5 +822,22 @@
     "source_url": "https://stores.ippudo.com/1005",
     "updated_at": "2026-12-07",
     "genre": "ramen"
+  },
+  {
+    "id": "shibuya-sakura-stage",
+    "name": "渋谷サクラステージ",
+    "type": "facility",
+    "description": "渋谷区桜丘町にある複合施設。2階「桜丘広場」や3階イベントスペース「BLOOM GATE」、4階「SHIBUYA SAKURAGAOKA BEER HALL」などで季節のイベントや期間限定企画を開催している。",
+    "address": "東京都渋谷区桜丘町1-1",
+    "latitude": 35.657352,
+    "longitude": 139.701874,
+    "opening_hours": null,
+    "phone": null,
+    "url": "https://www.shibuya-sakura-stage.com/",
+    "image_url": null,
+    "area": "渋谷駅南側 / 桜丘",
+    "source_id": null,
+    "source_url": "https://www.shibuya-sakura-stage.com/eventtopics/detail/?cd=000407",
+    "updated_at": "2026-12-08"
   }
 ]

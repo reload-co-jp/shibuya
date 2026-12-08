@@ -1293,7 +1293,7 @@
     "published_at": "2026-10-01",
     "start_at": "2026-10-01",
     "end_at": null,
-    "place_id": null,
+    "place_id": "harakado",
     "source_id": "harakado",
     "source_url": "https://harakado.tokyu-plaza.com/harakado/shop/detail/021800002?tenant_cd=021800002",
     "image_url": null
@@ -1310,7 +1310,7 @@
     "published_at": "2026-10-05",
     "start_at": "2026-10-05",
     "end_at": null,
-    "place_id": null,
+    "place_id": "harakado",
     "source_id": "harakado",
     "source_url": "https://harakado.tokyu-plaza.com/harakado/shop/detail/030600001?tenant_cd=030600001",
     "image_url": null
@@ -1327,7 +1327,7 @@
     "published_at": "2026-11-06",
     "start_at": null,
     "end_at": null,
-    "place_id": null,
+    "place_id": "harakado",
     "source_id": "harakado",
     "source_url": "https://harakado.tokyu-plaza.com/harakado/shopnews/detail/376?tenant_cd=021600001",
     "image_url": null
@@ -1615,7 +1615,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-11-13",
     "end_at": "2026-11-14",
-    "place_id": null,
+    "place_id": "ebisu-garden-place",
     "source_id": "prtimes-ebisu",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000127.000076985.html",
     "image_url": "/images/contents/86.jpg"
@@ -1673,7 +1673,7 @@
     "published_at": "2026-11-06",
     "start_at": "2026-11-14",
     "end_at": "2026-12-06",
-    "place_id": null,
+    "place_id": "shibuya-parco",
     "source_id": "google-news",
     "source_url": "https://news.yahoo.co.jp/articles/08efd466bb9b2a7ee4fa212893bdeb147f529e8e",
     "image_url": null
@@ -1966,7 +1966,7 @@
     "published_at": "2026-11-06",
     "start_at": "2026-11-11",
     "end_at": null,
-    "place_id": null,
+    "place_id": "harakado",
     "source_id": "harakado",
     "source_url": "https://harakado.tokyu-plaza.com/harakado/event/",
     "image_url": "/images/contents/105.png"
@@ -1983,7 +1983,7 @@
     "published_at": "2026-11-06",
     "start_at": null,
     "end_at": null,
-    "place_id": null,
+    "place_id": "harakado",
     "source_id": "harakado",
     "source_url": "https://harakado.tokyu-plaza.com/harakado/event/",
     "image_url": "/images/contents/106.jpg"
@@ -2000,7 +2000,7 @@
     "published_at": "2026-11-06",
     "start_at": null,
     "end_at": null,
-    "place_id": null,
+    "place_id": "harakado",
     "source_id": "harakado",
     "source_url": "https://harakado.tokyu-plaza.com/harakado/event/",
     "image_url": "/images/contents/107.jpg"
@@ -2017,7 +2017,7 @@
     "published_at": "2026-11-06",
     "start_at": null,
     "end_at": null,
-    "place_id": null,
+    "place_id": "harakado",
     "source_id": "harakado",
     "source_url": "https://harakado.tokyu-plaza.com/harakado/event/",
     "image_url": "/images/contents/108.jpg"
@@ -2025,8 +2025,8 @@
   {
     "id": 109,
     "type": "event",
-    "title": "スープストックトーキョーの新業態「秋野テーブル」が渋谷ストリームに開業",
-    "summary": "スープストックトーキョーの新業態「秋野テーブル」が、2026年12月1日に渋谷ストリーム内にオープンする。旬の食材を使った料理を昼から夜まで楽しめる。",
+    "title": "スープストックトーキョーの新業態「秋野テーブル」が渋谷ストリームに12月1日開業｜営業時間・予約方法",
+    "summary": "スープストックトーキョーの新業態「秋野テーブル」が、2026年12月1日に渋谷ストリーム内にオープンする。旬の食材を使った料理を昼から夜まで提供し、営業時間は11:00〜23:00。予約はWEBのみで、12月6日までは完全予約制、12月7日からは予約なしでも利用できる。",
     "body": "スープストックトーキョーは、2026年12月1日(火)、渋谷ストリーム内に新業態「秋野テーブル」を開業します。忙しい日常の中で自分に戻れる食の居場所を目指した店です。\n\n## 店のコンセプト\n\nカウンター席ながら、誰かと食卓を囲んでいるような温かさを感じられるテーブルが特徴です。席ごとに高さや椅子の表情が異なり、一人ひとりが自分らしく過ごせます。一人で静かに過ごす時間にも、大切な人と訪れる夜にも、知らない誰かとお酒や会話を楽しむひとときにも向いています。\n\n## 旬を一皿に\n\nスープづくりで培った全国の生産者とのつながりを生かし、旬の食材の力強さと個性を一皿で表現します。季節や仕入れに合わせてメニューも変化します。\n\n## 昼から夜まで\n\nしっかり食べたいランチ、甘いもので一息つく午後、ゆっくり過ごす夜、夜遅くの軽い立ち寄りまで、どの時間帯にも合うメニューをそろえています。\n\n## 店舗概要\n\n- 住所:東京都渋谷区渋谷3-21-3 渋谷ストリーム内\n- 営業時間:11:00〜23:00(料理L.O.22:00、ドリンクL.O.22:30)\n- 定休日:渋谷ストリームの定休日に準ずる\n- 電話番号:03-6427-6055\n\n## 予約について\n\n予約は2026年11月4日(水)からWEBのみで受付中です(電話予約は不可)。12月1日(火)〜12月6日(日)は完全予約制で、12月7日(月)からは予約なしでも利用できます。",
     "category": "new_opening",
     "area": "shibuya",
@@ -3775,8 +3775,8 @@
   {
     "id": 202,
     "type": "event",
-    "title": "Curél「キュレル セラミドケアPARK」",
-    "summary": "キュレルの体験イベント「キュレル セラミドケアPARK」が2026年11月21日・22日、MIYASHITA PARK South 2F吹き抜け広場で開催される。体験者には商品サンプルを贈る。",
+    "title": "キュレル「セラミドケアPARK」が渋谷・MIYASHITA PARKで開催（11/21・22）",
+    "summary": "スキンケアブランド「キュレル（Curél）」の体験イベント「キュレル セラミドケアPARK」が2026年11月21日・22日の11:00〜19:00、渋谷のMIYASHITA PARK South 2F吹き抜け広場で開催される。セラミドケアを学んで製品を体験でき、体験者には商品サンプルを贈る。",
     "body": "スキンケアブランド「キュレル」の体験イベントが、MIYASHITA PARKで2日間開かれる。\n\n## 内容\n\n- 冬の肌悩みとセラミドケア（セラミドの働きを補い、潤いを与えるケア）について学べる\n- キュレル製品を体験できる\n- 体験した人には商品サンプルをプレゼントする\n\n## 開催概要\n\n- 日程：2026年11月21日（土）〜11月22日（日）\n- 時間：11:00〜19:00\n- 会場：MIYASHITA PARK South 2F 吹き抜け広場\n\n最新情報は公式サイトで確認してほしい。",
     "category": "event",
     "area": "shibuya",

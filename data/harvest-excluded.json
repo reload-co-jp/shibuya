@@ -603,5 +603,35 @@
     "url": "https://prtimes.jp/main/html/rd/p/000000585.000055180.html",
     "reason": "多店舗共通・渋谷固有性なし",
     "date": "2026-12-07"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000973.000017258.html",
+    "reason": "アルバム発売のみで渋谷の会場イベントなし",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000001696.000041720.html",
+    "reason": "商品紹介のみ",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000006.000175001.html",
+    "reason": "終了済み(招待制イベントのレポート)",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000454.000022024.html",
+    "reason": "校内プロジェクトで一般来街者向けでない",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000144918.html",
+    "reason": "区外(新宿)",
+    "date": "2026-12-08"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000027.000136401.html",
+    "reason": "賃貸住宅の告知",
+    "date": "2026-12-08"
   }
 ]

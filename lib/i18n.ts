@@ -175,6 +175,13 @@ const ja = {
   category: {
     description: (base: string, count: number) =>
       `${base}。掲載${count}件を開催日・公開日順に紹介。`,
+    ongoing: (name: string) => `開催中の${name}`,
+    upcoming: (name: string) => `開催予定の${name}`,
+    ended: (name: string) => `終了した${name}`,
+    undated: (name: string) => `その他の${name}情報`,
+    statusLead: (ongoing: number, upcoming: number, updated: string) =>
+      `開催中${ongoing}件・開催予定${upcoming}件（${updated}更新）。終了したものはページ下部に分けて掲載しています。`,
+    byPlace: "施設から探す",
   },
   content: {
     ended: "開催終了",
@@ -219,6 +226,7 @@ const ja = {
     upcoming: (name: string) => `${name}の今後のイベント・行事`,
     others: (name: string) => `${name}の関連ニュース・過去のイベント`,
     otherPlaces: "渋谷のほかの施設",
+    categories: (name: string) => `${name}に関連するジャンル`,
     nearbyPlaces: (name: string) => `${name}周辺のスポット・施設`,
   },
   categories: CATEGORIES as Record<Category, string>,
@@ -418,6 +426,13 @@ const en: Dictionary = {
   category: {
     description: (base, count) =>
       `${base}. ${count} listings sorted by event or publication date.`,
+    ongoing: (name) => `${name}: Happening Now`,
+    upcoming: (name) => `${name}: Coming Up`,
+    ended: (name) => `${name}: Ended`,
+    undated: (name) => `${name}: Other`,
+    statusLead: (ongoing, upcoming, updated) =>
+      `${ongoing} happening now, ${upcoming} coming up (updated ${updated}). Ended listings are shown separately below.`,
+    byPlace: "Browse by Place",
   },
   content: {
     ended: "Ended",
@@ -461,6 +476,7 @@ const en: Dictionary = {
     upcoming: (name) => `Upcoming Events at ${name}`,
     others: (name) => `News & Past Events at ${name}`,
     otherPlaces: "Other Places in Shibuya",
+    categories: (name) => `Related Categories for ${name}`,
     nearbyPlaces: (name: string) => `Places near ${name}`,
   },
   categories: {
@@ -728,6 +744,13 @@ const zh: Dictionary = {
   category: {
     description: (base, count) =>
       `${base}。共${count}条，按举办日・发布日排序。`,
+    ongoing: (name) => `正在举办的${name}`,
+    upcoming: (name) => `即将举办的${name}`,
+    ended: (name) => `已结束的${name}`,
+    undated: (name) => `其他${name}信息`,
+    statusLead: (ongoing, upcoming, updated) =>
+      `正在举办${ongoing}条・即将举办${upcoming}条（${updated}更新）。已结束的信息在页面下方单独列出。`,
+    byPlace: "按设施查找",
   },
   content: {
     ended: "已结束",
@@ -770,6 +793,7 @@ const zh: Dictionary = {
     upcoming: (name) => `${name}即将举办的活动・仪式`,
     others: (name) => `${name}的相关新闻・往期活动`,
     otherPlaces: "涩谷其他设施",
+    categories: (name) => `与${name}相关的分类`,
     nearbyPlaces: (name: string) => `${name}周边的景点与设施`,
   },
   categories: {

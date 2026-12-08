@@ -27,7 +27,7 @@ import {
   isTranslated,
 } from "@/lib/data"
 import { formatDate } from "@/lib/date"
-import { alternates, getDictionary, localePath } from "@/lib/i18n"
+import { alternates, getDictionary, LOCALES, localePath } from "@/lib/i18n"
 import { postalAddress, SITE_URL } from "@/lib/json-ld"
 import { EVENT_CATEGORIES } from "@/lib/types"
 
@@ -51,7 +51,11 @@ export const generateMetadata = async ({
   return {
     title,
     description: content.summary,
-    alternates: alternates(locale, path),
+    alternates: alternates(
+      locale,
+      path,
+      LOCALES.filter((l) => isTranslated(original, l))
+    ),
     // 未翻訳(日本語のまま)の翻訳版ページは重複になるためインデックスさせない
     ...(!isTranslated(original, locale) && {
       robots: { index: false, follow: true },
@@ -117,9 +121,10 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     url: "https://reload.co.jp/",
   }
   // ページ上に表示している情報のみ構造化データに含める（座標は地図として表示）
-  // Event は location 必須のため、場所不明なら NewsArticle として出す
+  // Event は location 必須のため、場所不明なら NewsArticle として出す。
+  // 新店舗の開業日・施設ニュース等はイベントではないため、イベント系カテゴリのみ Event にする
   const jsonLd =
-    content.start_at && place
+    content.start_at && place && EVENT_CATEGORIES.includes(content.category)
       ? {
           "@context": "https://schema.org",
           "@type": "Event",

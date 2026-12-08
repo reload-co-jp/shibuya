@@ -19,12 +19,17 @@ export const LOCALE_NAMES: Record<Locale, string> = {
 export const localePath = (locale: Locale, path: string): string =>
   locale === "ja" ? path : `/${locale}${path}`
 
-// canonical + hreflang
-export const alternates = (locale: Locale, path: string) => ({
+// canonical + hreflang。available は内容のある(翻訳済みの)言語版。
+// noindexの未翻訳版をhreflangで指すと相互参照が成立しないため、指定時はその言語のみ出す
+export const alternates = (
+  locale: Locale,
+  path: string,
+  available: readonly Locale[] = LOCALES
+) => ({
   canonical: localePath(locale, path),
   languages: {
     ...Object.fromEntries(
-      LOCALES.map((l) => [HTML_LANG[l], localePath(l, path)])
+      available.map((l) => [HTML_LANG[l], localePath(l, path)])
     ),
     "x-default": path,
   },

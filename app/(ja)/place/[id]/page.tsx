@@ -16,6 +16,7 @@ import {
   getNearbyPlaces,
   getPlace,
   getPlaceArea,
+  getPlaceCategories,
   getPlaceContents,
   localizePlace,
   places,
@@ -105,6 +106,8 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const place = localizePlace(original, locale)
   const { ongoing, upcoming, others } = getPlaceContents(place.id)
   const area = getPlaceArea(place.id)
+  // 施設の記事があるカテゴリの一覧ページへリンク(施設→ジャンル別一覧の内部リンク)
+  const categories = getPlaceCategories(place.id)
   const nearby = getNearbyPlaces(place)
   // 周辺のスポットに出したものは除き、同じジャンル(グルメ以外は施設全体)の残りを出す
   const otherPlaces = places.filter(
@@ -350,6 +353,16 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
       {others.length > 0 && (
         <Section title={t.place.others(place.name)}>
           <ContentList contents={others} />
+        </Section>
+      )}
+      {categories.length > 0 && (
+        <Section title={t.place.categories(place.name)}>
+          <LinkList
+            links={categories.map((category) => ({
+              name: t.categoryTitles[category],
+              href: `/category/${category}/`,
+            }))}
+          />
         </Section>
       )}
       {nearby.length > 0 && (

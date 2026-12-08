@@ -6,7 +6,7 @@ import { imageWidth, isLargeImage } from "@/lib/image-size"
 import { getPlace, localizeContent, localizePlace } from "@/lib/data"
 import { addDays, formatDate, formatShortDate, jstDateString } from "@/lib/date"
 import { DICTIONARIES, getDictionary, Locale, localePath } from "@/lib/i18n"
-import { Content } from "@/lib/types"
+import { Content, EVENT_CATEGORIES } from "@/lib/types"
 
 export const formatContentPeriod = (
   content: Content,
@@ -78,7 +78,20 @@ export const StatusBadge: FC<{ content: Content; locale: Locale }> = ({
   content,
   locale,
 }) => {
-  const status = eventStatus(content, jstDateString(), locale)
+  const today = jstDateString()
+  const status = eventStatus(content, today, locale)
+  // 終了したイベント系記事は一覧上でも終了済みとわかるようにする(新店舗の開業日等は対象外)
+  if (
+    !status &&
+    content.start_at &&
+    EVENT_CATEGORIES.includes(content.category) &&
+    (content.end_at ?? content.start_at) < today
+  )
+    return (
+      <span className="badge" style={{ color: "var(--muted)" }}>
+        {DICTIONARIES[locale].content.ended}
+      </span>
+    )
   if (!status) return null
   const variant = status.urgent ? "urgent" : status.live ? "live" : ""
   return (

@@ -344,3 +344,62 @@ export const getArchiveMonths = (): { year: string; month: string }[] => {
         getMonthEvents(year, month).length >= ARCHIVE_MIN_EVENTS
     )
 }
+
+// イベント系カテゴリページ用: 開催中(終了が近い順)・開催予定(開始が近い順)・終了(新しい順)・日付なしに分類
+export const getCategoryContentsByStatus = (
+  category: Category,
+  now = new Date()
+) => {
+  const today = jstDateString(now)
+  const items = contents.filter((content) => content.category === category)
+  const dated = items.filter((content) => content.start_at)
+  return {
+    ongoing: dated
+      .filter((content) => isInPeriod(content, today, today))
+      .sort(
+        (a, b) =>
+          (a.end_at ?? a.start_at ?? "").localeCompare(
+            b.end_at ?? b.start_at ?? ""
+          ) || (b.start_at ?? "").localeCompare(a.start_at ?? "")
+      ),
+    upcoming: sortByStart(
+      dated.filter((content) => (content.start_at ?? "") > today)
+    ),
+    ended: dated
+      .filter((content) => isEnded(content, now))
+      .sort((a, b) =>
+        (b.end_at ?? b.start_at ?? "").localeCompare(
+          a.end_at ?? a.start_at ?? ""
+        )
+      ),
+    undated: sortByLatest(items.filter((content) => !content.start_at)),
+  }
+}
+
+// カテゴリの記事を扱う施設(記事数の多い順)。カテゴリページの「施設から探す」用
+export const getCategoryPlaces = (
+  category: Category,
+  minCount = 1
+): Place[] => {
+  const items = contents.filter((content) => content.category === category)
+  return places
+    .map((place) => ({
+      place,
+      count: items.filter((content) => isAboutPlace(content, place.id)).length,
+    }))
+    .filter(({ count }) => count >= minCount)
+    .sort((a, b) => b.count - a.count)
+    .map(({ place }) => place)
+}
+
+// 施設に関連する記事のカテゴリ(記事数の多い順)。施設ページからカテゴリページへの内部リンク用
+export const getPlaceCategories = (placeId: string): Category[] => {
+  const counts = new Map<Category, number>()
+  for (const content of contents) {
+    if (!isAboutPlace(content, placeId)) continue
+    counts.set(content.category, (counts.get(content.category) ?? 0) + 1)
+  }
+  return [...counts.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .map(([category]) => category)
+}

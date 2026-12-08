@@ -18,6 +18,9 @@ import {
   getPlacesByArea,
   getNextFestivalEvent,
   getThemeEvents,
+  getCategoryContentsByStatus,
+  getCategoryPlaces,
+  getPlaceCategories,
   places,
 } from "./data"
 
@@ -181,5 +184,56 @@ describe("data", () => {
     expect(linked).toBeDefined()
     expect(getContentsByPlace("afuri-ebisu")).toContainEqual(linked)
     expect(getPlaceArea("afuri-ebisu")).toBe("ebisu")
+  })
+
+  it("getCategoryContentsByStatus は開催中・開催予定・終了・日付なしに重複なく分ける", () => {
+    const now = new Date("2026-11-21T12:00:00+09:00")
+    const { ongoing, upcoming, ended, undated } = getCategoryContentsByStatus(
+      "popup",
+      now
+    )
+    const all = [...ongoing, ...upcoming, ...ended, ...undated]
+    expect(all.length).toBe(getContentsByCategory("popup").length)
+    expect(new Set(all.map((content) => content.id)).size).toBe(all.length)
+    expect(ongoing.some((content) => content.id === 203)).toBe(true)
+    expect(
+      ongoing.every(
+        (content) =>
+          content.start_at! <= "2026-11-21" &&
+          (content.end_at ?? content.start_at)! >= "2026-11-21"
+      )
+    ).toBe(true)
+    expect(upcoming.every((content) => content.start_at! > "2026-11-21")).toBe(
+      true
+    )
+    expect(
+      ended.every(
+        (content) => (content.end_at ?? content.start_at)! < "2026-11-21"
+      )
+    ).toBe(true)
+    // 開催中は終了が近い順
+    for (let i = 1; i < ongoing.length; i++) {
+      const end = (c: (typeof ongoing)[number]) => c.end_at ?? c.start_at!
+      expect(end(ongoing[i - 1]) <= end(ongoing[i])).toBe(true)
+    }
+  })
+
+  it("getCategoryPlaces は該当カテゴリの記事がある施設を返す", () => {
+    const popupPlaces = getCategoryPlaces("popup")
+    expect(popupPlaces.some((place) => place.id === "miyashita-park")).toBe(
+      true
+    )
+    expect(
+      popupPlaces.every((place) =>
+        getContentsByPlace(place.id).some(
+          (content) => content.category === "popup"
+        )
+      )
+    ).toBe(true)
+  })
+
+  it("getPlaceCategories は施設の記事のカテゴリを返す", () => {
+    expect(getPlaceCategories("miyashita-park")).toContain("popup")
+    expect(getPlaceCategories("unknown")).toEqual([])
   })
 })

@@ -1,34 +1,23 @@
 import { contents } from "@/lib/data"
 import { addDays, jstDateString } from "@/lib/date"
-import { SITE_URL } from "@/lib/json-ld"
+import { escapeXml, jstDateTime, SITE_URL } from "@/lib/json-ld"
 
 export const dynamic = "force-static"
 
-const escapeXml = (s: string): string =>
-  s.replace(
-    /[<>&'"]/g,
-    (c) =>
-      ({
-        "<": "&lt;",
-        ">": "&gt;",
-        "&": "&amp;",
-        "'": "&apos;",
-        '"': "&quot;",
-      })[c]!
-  )
-
-// Google News サイトマップ。対象は直近2日以内に公開したニュース記事のみ
+// Google News サイトマップ。対象は直近2日以内に公開した記事(最大1000件)
+// イベント告知・新店舗情報なども地域ニュースとして扱うため、種別で絞らない
 // https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap
 export const GET = () => {
   const since = addDays(jstDateString(), -2)
   const urls = contents
-    .filter((c) => c.type === "news" && c.published_at >= since)
+    .filter((c) => c.published_at >= since)
+    .slice(0, 1000)
     .map(
       (c) => `<url>
 <loc>${SITE_URL}/content/${c.id}/</loc>
 <news:news>
 <news:publication><news:name>渋谷ライブ</news:name><news:language>ja</news:language></news:publication>
-<news:publication_date>${c.published_at}</news:publication_date>
+<news:publication_date>${jstDateTime(c.published_at)}</news:publication_date>
 <news:title>${escapeXml(c.title)}</news:title>
 </news:news>
 </url>`

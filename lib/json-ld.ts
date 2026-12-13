@@ -17,3 +17,21 @@ export const postalAddress = (address: string) => {
     streetAddress: match ? match[3] || address : address,
   }
 }
+
+// サイトマップ・RSS等のXMLに埋め込む文字列をエスケープする
+export const escapeXml = (s: string): string =>
+  s.replace(
+    /[<>&'"]/g,
+    (c) =>
+      ({
+        "<": "&lt;",
+        ">": "&gt;",
+        "&": "&amp;",
+        "'": "&apos;",
+        '"': "&quot;",
+      })[c]!
+  )
+
+// "YYYY-MM-DD"を日本時間0時のISO 8601日時にする。
+// 構造化データの datePublished はタイムゾーン付き日時が推奨のため
+export const jstDateTime = (date: string): string => `${date}T00:00:00+09:00`

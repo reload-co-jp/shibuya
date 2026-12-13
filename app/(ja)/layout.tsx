@@ -24,6 +24,8 @@ export const generateMetadata = async (): Promise<Metadata> => {
     robots: { "max-image-preview": "large" },
     // 動的セグメント[locale]下ではファイル規約のopengraph-imageが静的exportで正しく出力されないためpublic/に置く
     openGraph: { images: "/opengraph-image.png" },
+    // SNS共有・Discover向けに大きい画像カードを使う
+    twitter: { card: "summary_large_image" },
   }
 }
 
@@ -71,7 +73,15 @@ const RootLayout = async ({ children }: { children: React.ReactNode }) => {
       className={`${heading.variable} ${display.variable}`}
       lang={HTML_LANG[locale]}
     >
-      <head />
+      <head>
+        {/* Google ニュース・Discover のフォロー機能が参照するRSSフィード */}
+        <link
+          href={`${SITE_URL}/feed.xml`}
+          rel="alternate"
+          title={t.siteName}
+          type="application/rss+xml"
+        />
+      </head>
       <body>
         {GA_MEASUREMENT_ID && (
           <>

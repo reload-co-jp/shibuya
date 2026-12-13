@@ -27,8 +27,14 @@ import {
   isTranslated,
 } from "@/lib/data"
 import { formatDate } from "@/lib/date"
-import { alternates, getDictionary, LOCALES, localePath } from "@/lib/i18n"
-import { postalAddress, SITE_URL } from "@/lib/json-ld"
+import {
+  alternates,
+  getDictionary,
+  HTML_LANG,
+  LOCALES,
+  localePath,
+} from "@/lib/i18n"
+import { jstDateTime, postalAddress, SITE_URL } from "@/lib/json-ld"
 import { EVENT_CATEGORIES } from "@/lib/types"
 
 export const generateStaticParams = () =>
@@ -66,6 +72,9 @@ export const generateMetadata = async ({
       url: localePath(locale, path),
       images: content.image_url ? [content.image_url] : undefined,
       type: "article",
+      publishedTime: jstDateTime(content.published_at),
+      section: t.categories[content.category],
+      authors: [t.footer.operatorName],
     },
   }
 }
@@ -123,50 +132,56 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   // ページ上に表示している情報のみ構造化データに含める（座標は地図として表示）
   // Event は location 必須のため、場所不明なら NewsArticle として出す。
   // 新店舗の開業日・施設ニュース等はイベントではないため、イベント系カテゴリのみ Event にする
+  // Google ニュース・Discover は記事として扱うため、イベントページにも NewsArticle を併記する
+  const imageUrl = content.image_url ? `${SITE_URL}${content.image_url}` : null
+  const article = {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    headline: content.title,
+    description: content.summary,
+    datePublished: jstDateTime(content.published_at),
+    articleSection: t.categories[content.category],
+    inLanguage: HTML_LANG[locale],
+    ...(imageUrl && { image: [imageUrl] }),
+    ...(source && {
+      isBasedOn: source.url,
+    }),
+    mainEntityOfPage: url,
+    // Google News/トップニュース向け。運営会社を著者・発行者とする
+    author: operator,
+    publisher: operator,
+  }
   const jsonLd =
     content.start_at && place && EVENT_CATEGORIES.includes(content.category)
-      ? {
-          "@context": "https://schema.org",
-          "@type": "Event",
-          name: content.title,
-          description: content.summary,
-          startDate: content.start_at,
-          ...(content.end_at && { endDate: content.end_at }),
-          ...(content.image_url && {
-            image: `${SITE_URL}${content.image_url}`,
-          }),
-          url,
-          eventStatus: "https://schema.org/EventScheduled",
-          eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-          location: {
-            "@type": "Place",
-            name: place.name,
-            // 翻訳版でも住所は日本語の原文から PostalAddress に分解する
-            address: postalAddress(jaPlace?.address ?? place.address),
-            ...(coords && {
-              geo: { "@type": "GeoCoordinates", ...coords },
-              hasMap: googleMapsUrl(coords.latitude, coords.longitude),
+      ? [
+          {
+            "@context": "https://schema.org",
+            "@type": "Event",
+            name: content.title,
+            description: content.summary,
+            startDate: content.start_at,
+            ...(content.end_at && { endDate: content.end_at }),
+            ...(content.image_url && {
+              image: `${SITE_URL}${content.image_url}`,
             }),
+            url,
+            eventStatus: "https://schema.org/EventScheduled",
+            eventAttendanceMode:
+              "https://schema.org/OfflineEventAttendanceMode",
+            location: {
+              "@type": "Place",
+              name: place.name,
+              // 翻訳版でも住所は日本語の原文から PostalAddress に分解する
+              address: postalAddress(jaPlace?.address ?? place.address),
+              ...(coords && {
+                geo: { "@type": "GeoCoordinates", ...coords },
+                hasMap: googleMapsUrl(coords.latitude, coords.longitude),
+              }),
+            },
           },
-        }
-      : {
-          "@context": "https://schema.org",
-          "@type": "NewsArticle",
-          headline: content.title,
-          description: content.summary,
-          datePublished: content.published_at,
-          articleSection: t.categories[content.category],
-          ...(content.image_url && {
-            image: `${SITE_URL}${content.image_url}`,
-          }),
-          ...(source && {
-            isBasedOn: source.url,
-          }),
-          mainEntityOfPage: url,
-          // Google News/トップニュース向け。運営会社を著者・発行者とする
-          author: operator,
-          publisher: operator,
-        }
+          article,
+        ]
+      : article
   return (
     <>
       <Breadcrumbs items={crumbs} />

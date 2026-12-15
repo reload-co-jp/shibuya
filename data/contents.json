@@ -5491,7 +5491,7 @@
     "type": "event",
     "title": "映画『あなたの息子ひき出します！』、恵比寿ガーデンシネマで12月11日公開",
     "summary": "ひきこもり支援の活動をする女性を主人公にした映画『あなたの息子ひき出します！』が、12月11日(金)から恵比寿ガーデンシネマで公開される。",
-    "body": "映画『あなたの息子ひき出します！』が、恵比寿ガーデンプレイス内の恵比寿ガーデンシネマで公開される。\n\n## あらすじ\n\n- 都会から離れた温泉街で幼い息子と暮らす小林典子は、社会から孤立する「ひきこもり」を支援する活動をしている\n- 典子が新たに任されたのは、20年以上ひきこもったままの三浦雅彦という男だった\n- 典子の地道な働きかけで雅彦は徐々に周囲と言葉を交わし始めるが、彼の中には決してひき出してはならない過去があった\n\n## 上映概要\n\n- 公開日: 2026年12月11日(金)\n- 劇場: 恵比寿ガーデンシネマ\n\n上映時間やチケットは恵比寿ガーデンシネマの作品情報ページで確認してほしい。",
+    "body": "映画『あなたの息子ひき出します！』が、恵比寿ガーデンプレイス内の恵比寿ガーデンシネマで公開される。\n\n## あらすじ\n\n- 都会から離れた温泉街で幼い息子と暮らす小林典子は、社会から孤立する「ひきこもり」を支援する活動をしている\n- 典子が新たに任されたのは、20年以上ひきこもったままの三浦雅彦という男だった\n- 典子の地道な働きかけで雅彦は徐々に周囲と言葉を交わし始めるが、彼の中には決してひき出してはならない過去があった\n\n## 上映概要\n\n- 公開日: 2026年12月11日(金)\n- 劇場: 恵比寿ガーデンシネマ\n\n## 舞台挨拶\n\n- 日時: 2026年12月17日(木) 19:00の回上映前\n- 登壇者: 江口のりこ、宮澤美保、深川栄洋監督（予告なく変更の場合あり）\n- 料金: 通常料金（ムビチケ・各種割引適用可。招待券などの無料鑑賞は利用不可）\n- チケット: YEBISU GARDEN CINEMAのホームページで販売中。全席指定\n\n上映時間やチケットは恵比寿ガーデンシネマの作品情報ページで確認してほしい。",
     "category": "theater",
     "area": "ebisu",
     "tags": [],
@@ -5501,6 +5501,9 @@
     "place_id": "ebisu-garden-place",
     "source_id": "gardenplace",
     "source_url": "https://gardenplace.jp/event/detail/1123",
+    "source_urls": [
+      "https://gardenplace.jp/event/detail/1131"
+    ],
     "image_url": "/images/contents/293.jpg"
   },
   {
@@ -5715,5 +5718,177 @@
     "source_id": "prtimes-ebisu",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000021.000109772.html",
     "image_url": "/images/contents/305.jpg"
+  },
+  {
+    "id": 306,
+    "type": "event",
+    "title": "住吉明子 個展「花束とスターライト」、12月26日から渋谷ヒカリエのBunkamura Gallery 8/で",
+    "summary": "植物と不思議な生き物たちを細やかに描く住吉明子の個展「花束とスターライト」が、2026年12月26日(土)〜2027年1月11日(月)に渋谷ヒカリエ8階のBunkamura Gallery 8/で開かれる。入場無料。",
+    "body": "瑞々しい植物と、愛らしくもちょっと不思議な生き物たちを描く住吉明子の個展が、渋谷ヒカリエ8階のBunkamura Gallery 8/で開かれる。Bunkamura Galleryでは初の個展となる。\n\n## 見どころ\n\n- 資料や図鑑のリサーチと自身の記憶や心情を重ね合わせて生み出した、現実には存在しない生き物たちが森の中に息づく作品世界\n- 最新作をはじめ、干支シリーズなど多彩なラインナップで展開する\n- 立体、平面、インスタレーションと幅広い表現を続けてきた作家の制作の歩みをたどる\n\n## 開催概要\n\n- 会期: 2026年12月26日(土)〜2027年1月11日(月)\n- 時間: 11:00〜20:00\n- 会場: 渋谷ヒカリエ 8階 Bunkamura Gallery 8/\n- 料金: 入場無料\n\n年末年始の営業など最新情報は公式サイトで確認してほしい。",
+    "category": "exhibition",
+    "area": "shibuya",
+    "tags": [
+      "free"
+    ],
+    "published_at": "2026-12-15",
+    "start_at": "2026-12-26",
+    "end_at": "2027-01-11",
+    "place_id": "shibuya-hikarie",
+    "source_id": "hikarie",
+    "source_url": "https://www.hikarie.jp/event/detail/index_cd-001013.html",
+    "source_urls": [
+      "https://www.bunkamura.co.jp/gallery/exhibition/261226sumiyoshi.html"
+    ],
+    "image_url": "/images/contents/306.jpg"
+  },
+  {
+    "id": 307,
+    "type": "event",
+    "title": "京友禅の「羽織るもの」を披露する染匠新作発表会・図案コンペ発表会、12月18日から渋谷ヒカリエで",
+    "summary": "京友禅の技法で創作した「羽織るもの」を発表する「26染匠新作発表会・京友禅図案コンペ発表会」が、12月18日(金)〜20日(日)に渋谷ヒカリエ8階のCreative Lounge MOV aiiimaで開かれる。料金は不要。",
+    "body": "京友禅協同組合連合会が主催し、京友禅の新作と図案コンペの成果を発表する催しが渋谷ヒカリエ8階で開かれる。\n\n## 見どころ\n\n- 服飾文化や伝統を想う意匠・図案を公募し、京友禅の技術・技法でファッションアイテム「羽織るもの」に仕立てて発表する\n- 日本の伝統産業と服飾意匠文化を国内外に発信し、伝統産業の振興を目指す取り組み\n- 京友禅は手描染・型染などの工程で専門分業化された、経済産業大臣指定の伝統的工芸品\n\n## 開催概要\n\n- 会期: 2026年12月18日(金)〜12月20日(日)\n- 時間: 11:00〜18:00（最終日12月20日は16:00まで）\n- 会場: 渋谷ヒカリエ 8階 Creative Lounge MOV aiiima1&2\n- 料金: 不要\n- 主催: 京友禅協同組合連合会\n\n最新情報は公式サイトで確認してほしい。",
+    "category": "exhibition",
+    "area": "shibuya",
+    "tags": [
+      "free"
+    ],
+    "published_at": "2026-12-15",
+    "start_at": "2026-12-18",
+    "end_at": "2026-12-20",
+    "place_id": "shibuya-hikarie",
+    "source_id": "hikarie",
+    "source_url": "https://www.hikarie.jp/event/detail/index_cd-001010.html",
+    "source_urls": [
+      "https://www.shibuyamov.com/aiiima/26-1.html"
+    ],
+    "image_url": "/images/contents/307.jpg"
+  },
+  {
+    "id": 308,
+    "type": "event",
+    "title": "数式から生まれるアートを見る「数学美術館」SPIRA SUURA個展、1月3日から渋谷ヒカリエ8/CUBEで",
+    "summary": "数式やアルゴリズムから作品を生み出すアーティストSPIRA SUURAの個展「数学美術館 鑑賞する数学」が、2027年1月3日(日)〜11日(月)に渋谷ヒカリエ8階の8/CUBEで開かれる。入場無料。",
+    "body": "数学を使って新しい造形を探求するアーティスト、SPIRA SUURA（スピラ・スウラ）の個展が渋谷ヒカリエ8階の8/CUBEで開かれる。テーマは「鑑賞する数学」。\n\n## 見どころ\n\n- 円運動、割り算の余り、複素数、色の並べ替えなど、異なる規則から生まれた約25点の作品を6つの章に分けて展示する\n- 作品のもとになった数式は、パネルと配布資料で解説する\n- 会期中は作家が全日在廊する\n- 数学の知識がなくても、形や色を眺めながら気軽に鑑賞できる\n\n## 開催概要\n\n- 会期: 2027年1月3日(日)〜1月11日(月)\n- 時間: 11:00〜20:00（最終日は17:00まで）\n- 会場: 渋谷ヒカリエ 8/CUBE\n- 料金: 入場無料\n\n最新情報は特設ページで確認してほしい。",
+    "category": "exhibition",
+    "area": "shibuya",
+    "tags": [
+      "free"
+    ],
+    "published_at": "2026-12-15",
+    "start_at": "2027-01-03",
+    "end_at": "2027-01-11",
+    "place_id": "shibuya-hikarie",
+    "source_id": "hikarie",
+    "source_url": "https://www.hikarie.jp/event/detail/index_cd-001012.html",
+    "source_urls": [
+      "https://www.hikarie8.com/cube/exhibition/spira-suura"
+    ],
+    "image_url": "/images/contents/308.jpg"
+  },
+  {
+    "id": 309,
+    "type": "event",
+    "title": "京都・奈良・滋賀の12のつくり手が集う「Local Impact Selection」、1月16・17日に渋谷ヒカリエで",
+    "summary": "地域の素材や伝統の技を生かした商品を扱うセレクトショップ「Local Impact Selection（LIS）」の体験型展示・商談会が、2027年1月16日(土)・17日(日)に渋谷ヒカリエ8階の8/COURTで開かれる。入場無料。",
+    "body": "京都・奈良・滋賀の12のつくり手が渋谷ヒカリエに集まる、2日間限定の体験型展示・商談会である。\n\n## 見どころ\n\n- 地域の素材や伝統の技、有機農業・未利用資源の活用といった社会的価値（ローカルインパクト）を大切にするセレクトショップ「LIS」の商品を、実際に見て・触れて・味わえる\n- 作り手本人から、ものづくりの背景や製法のこだわりを直接聞ける\n- 試飲・試食や香りの体験も用意する\n- 日本蜜蜂の生はちみつ、オーガニックキムチ、麹調味料、ブドウジュース、ハーブティー、スキンケアなどが並ぶ\n- 一般来場のほか、仕入れを検討するバイヤーや企業担当者も対象\n\n## 開催概要\n\n- 日程: 2027年1月16日(土)・17日(日)\n- 時間: 11:00〜20:00\n- 会場: 渋谷ヒカリエ 8/COURT\n- 料金: 入場無料\n\n最新情報は公式サイトで確認してほしい。",
+    "category": "event",
+    "area": "shibuya",
+    "tags": [
+      "free"
+    ],
+    "published_at": "2026-12-15",
+    "start_at": "2027-01-16",
+    "end_at": "2027-01-17",
+    "place_id": "shibuya-hikarie",
+    "source_id": "hikarie",
+    "source_url": "https://www.hikarie.jp/event/detail/index_cd-001011.html",
+    "source_urls": [
+      "https://www.hikarie8.com/court/event/lis"
+    ],
+    "image_url": "/images/contents/309.jpg"
+  },
+  {
+    "id": 310,
+    "type": "event",
+    "title": "漢字ネームのキーチェーンなど日本モチーフのお土産を集めた「J-KANJI.COM POP UP STORE」、12月29日からラフォーレ原宿で",
+    "summary": "漢字や伝統文様、日本の風景をモチーフにしたお土産・雑貨の「J-KANJI.COM POP UP STORE」が、2026年12月29日(火)〜2027年1月7日(木)の10日間、ラフォーレ原宿1Fエントランススペースで開かれる。",
+    "body": "お土産や雑貨の企画・デザインを手がける株式会社ZENの「J-KANJI.COM」が、ラフォーレ原宿に初出店する。年末年始の原宿で、日本の文化や伝統をモチーフにしたアイテムを販売する。\n\n## 見どころ\n\n- 英語の名前を日本の漢字で表現する漢字ネームブランド「J-KANJI」から、小判をモチーフにした「小判型キーチェーン」と千社札をモチーフにした「千社札キーチェーン」を展開する\n- いずれも約300種類の英語名に対応している\n- 日本の器や文様をモチーフにした陶器製の「お皿マグネットコレクション」など、伝統美を取り入れたデザイン雑貨も並ぶ\n\n## 開催概要\n\n- 期間: 2026年12月29日(火)〜2027年1月7日(木)\n- 時間: 11:00〜20:00（2026年12月31日(木)・2027年1月1日(金)は11:00〜18:00）\n- 会場: ラフォーレ原宿 1F エントランススペース\n\n最新情報は公式SNSで確認してほしい。",
+    "category": "popup",
+    "area": "harajuku",
+    "tags": [],
+    "published_at": "2026-12-15",
+    "start_at": "2026-12-29",
+    "end_at": "2027-01-07",
+    "place_id": "laforet-harajuku",
+    "source_id": "prtimes-harajuku",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000052.000021677.html",
+    "image_url": "/images/contents/310.jpg"
+  },
+  {
+    "id": 311,
+    "type": "event",
+    "title": "パックマンイエローのツリーが輝く「PAC-HOLIDAY 2026」、12月25日まで渋谷キャスト ガーデンで",
+    "summary": "ニューヨーク、リヨンを巡ったパックマンのホリデー企画「PAC-HOLIDAY 2026」のフィナーレが、12月12日(土)〜25日(金)に渋谷キャスト ガーデンで開かれている。黄色いクリスマスツリーや体験型ごみ箱が登場する。入場無料。",
+    "body": "バンダイナムコエンターテインメントが「PAC-MAN」誕生の地・渋谷で、グローバルホリデー企画「PAC-HOLIDAY 2026」のフィナーレとなるイベントを開いている。日本での開催は初めて。\n\n## 見どころ\n\n- パックマンのシンボルカラー“イエロー”に輝くメインクリスマスツリーと、パックマンやゴーストの光のオブジェ\n- ペットボトルや缶、燃えるごみを捨てると光や音の演出が楽しめる体験型ごみ箱「PAC-MAN CLEANUP BOX」（12:00〜19:45予定。17:00までは音声演出のみ）\n- 見る角度によってパックマンの表情が変わる「ドット絵フォトスポット」\n- 12月19日(土)・20日(日)はパックマンのグリーティングがあり、パックマン日本公式YouTubeのチャンネル登録で限定ノベルティがもらえる（数量限定）\n\n12月12日には渋谷区主催の清掃活動「PAC-MAN CLEANUP CREW in シブヤ」も行われ、小中学生とその保護者34名が渋谷・原宿エリアで33袋分のごみを集めた。\n\n## 開催概要\n\n- 期間: 2026年12月12日(土)〜12月25日(金)\n- 点灯時間: 16:00〜23:00\n- 会場: 渋谷キャスト ガーデン（東京都渋谷区渋谷1-23-21）\n- 料金: 入場無料\n- 雨天決行（荒天時は点灯中止や演出変更の場合あり）\n\n最新情報はPAC-MAN OFFICIAL WEBSITEで確認してほしい。",
+    "category": "event",
+    "area": "shibuya",
+    "tags": [
+      "free",
+      "kids",
+      "night"
+    ],
+    "published_at": "2026-12-14",
+    "start_at": "2026-12-12",
+    "end_at": "2026-12-25",
+    "place_id": null,
+    "source_id": "prtimes-harajuku",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000002433.000051316.html",
+    "source_urls": [
+      "https://pacman.com/jp/news/?p=5560"
+    ],
+    "image_url": "/images/contents/311.jpg"
+  },
+  {
+    "id": 312,
+    "type": "event",
+    "title": "Hasselbladの中判カメラとレンズを試せるタッチ＆トライ、12月19日に表参道のDJI | Hasselbladストアで",
+    "summary": "1億画素の中判ミラーレスカメラ「X2D II 100C」などHasselblad製品を試せるタッチ＆トライが、12月19日(土)にDJI | Hasselblad Authorized Concept Store 東京表参道で開かれる。参加無料・予約不要。",
+    "body": "Hasselbladの日本総代理店であるセキドが、表参道のDJI | Hasselblad Authorized Concept Storeでタッチ＆トライイベントを開く。\n\n## 見どころ\n\n- 1億画素の中判ミラーレスカメラ「X2D II 100C」や、クラシックな撮影体験とデジタル性能を兼ね備えた「907X & CFV 100C」を手に取って試せる\n- XCDシリーズの各種レンズで、レンズごとの画角の違いを確かめられる\n- 14:00と16:00の2回、ストアスタッフがHasselbladのレンズの魅力を紹介するトークショーを行う\n\n## 開催概要\n\n- 日時: 2026年12月19日(土) 11:00〜20:00\n- トークショー: 14:00〜14:30／16:00〜16:30\n- 会場: DJI | Hasselblad Authorized Concept Store 東京表参道（東京都渋谷区神宮前5-51-8 ラ・ポルト青山 1F・2F）\n- 参加費: 無料（予約不要）\n\n最新情報は公式サイトで確認してほしい。",
+    "category": "event",
+    "area": "omotesando",
+    "tags": [
+      "free",
+      "workshop"
+    ],
+    "published_at": "2026-12-15",
+    "start_at": "2026-12-19",
+    "end_at": "2026-12-19",
+    "place_id": null,
+    "source_id": "prtimes-omotesando",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000001384.000016343.html",
+    "image_url": "/images/contents/312.jpg"
+  },
+  {
+    "id": 313,
+    "type": "event",
+    "title": "宝石おみくじで天然石がもらえる体験型ジュエリーイベント「Mille TOKYO」、12月26・27日にRand表参道で",
+    "summary": "神戸の宝石店フクヤによる体験型ジュエリーイベント「Mille TOKYO」が、12月26日(土)・27日(日)にRand表参道で開かれる。来場者全員が「宝石おみくじ」で天然石をひとつ受け取れる。入場無料（一部体験は有料）。",
+    "body": "創業94年の神戸の宝石店・フクヤが、8月に大阪中之島美術館で初開催した体験型ジュエリーイベント「Mille」を東京・表参道で開く。大阪では2日間で1,577名が来場した。\n\n## 見どころ\n\n- 来場者全員がデジタルの「宝石おみくじ」を引き、ダイヤモンドを含む50種類以上・合計1,000石を超える天然石からひとつを持ち帰れる\n- ラジコンのショベルカーを操作して天然石を掘り上げる「トレジャーストーン」（通常1,500円、Mille公式LINEの友だち登録で1,000円）\n- 日独宝石研究所が所蔵する鉱物の展示や、ルース（裸石）が並ぶ「Gemstone Market」\n- 天然石のお守りジュエリー「KNOT&」をはじめ、「Sirena Azzurro」「Moixx」「GraVie」が参加する\n\n## 開催概要\n\n- 日時: 2026年12月26日(土) 10:30〜18:00、27日(日) 10:30〜17:00\n- 会場: Rand表参道（東京都渋谷区神宮前4-24-3 神宮前 COURT-C 1F）\n- 入場料: 無料（一部体験は有料）\n- 来場予約: Mille公式LINEで受付中\n\n問い合わせや予約は会場ではなくMille公式サイトへ。最新情報は公式サイトで確認してほしい。",
+    "category": "event",
+    "area": "omotesando",
+    "tags": [
+      "free",
+      "workshop"
+    ],
+    "published_at": "2026-12-14",
+    "start_at": "2026-12-26",
+    "end_at": "2026-12-27",
+    "place_id": null,
+    "source_id": "prtimes-omotesando",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000010.000158857.html",
+    "source_urls": [
+      "https://mille-site.fukuyacorp.co.jp/"
+    ],
+    "image_url": "/images/contents/313.jpg"
   }
 ]

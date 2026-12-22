@@ -186,7 +186,21 @@ KAITEN_OPTS = {
     "label": [r"東京", r"【(開店|閉店)】", r"渋谷|原宿|表参道|恵比寿|代官山|代々木|千駄ヶ谷|神宮前|神南|宇田川|道玄坂|宮益坂|桜丘|広尾|北参道"],
     "max_age_days": 45,
 }
-PRTIMES_SHOP_OPTS = {"label": [SHOP_WORDS]}
+# PR TIMES のキーワード検索は全文一致で「オープンイノベーション」なども当たり、1ページ40件では
+# 数日分しか遡れない。検索APIでページをたどり、見出しに区内の地名と開店・閉店の語があるものだけ拾う
+PRTIMES_API = "https://prtimes.jp/api/keyword_search.php/search"
+PRTIMES_SHOP_OPTS = {
+    "api": "prtimes",
+    "label": [
+        r"渋谷|原宿|表参道|恵比寿|代官山|代々木|千駄ヶ谷|神宮前|神南|宇田川|道玄坂|宮益坂|桜丘|広尾|北参道|ヒカリエ|PARCO|パルコ|MIYASHITA|ラフォーレ|ハラカド|オモカド",
+        r"オープン|OPEN|開業|出店|新店|誕生|上陸|閉店|閉業|営業終了|移転|リニューアル|1号店|旗艦店",
+    ],
+    # 「渋谷で話題の店が名古屋に出店」のような区外の出店も見出しに地名が出るので、他地域の地名で落とす
+    "exclude_label": r"オープンイノベーション|オープンハウス|オープンキャンパス|オープンソース|オープンデータ|セミナー|ウェビナー|説明会|入居者募集|分譲|マンション"
+    r"|名古屋|大阪|福岡|札幌|京都|神戸|横浜|熊本|静岡|仙台|広島|日本橋|上野|月島|池袋|(東海|関西|九州|北海道|東北|北陸|四国)初",
+    "max_age_days": 30,
+    "max_pages": 25,
+}
 LISTINGS = [
     ("hikarie", "https://www.hikarie.jp/event/", r"event/detail"),
     ("parco", "https://shibuya.parco.jp/event/", r"event/detail"),
@@ -206,11 +220,10 @@ LISTINGS = [
     ("prtimes-omotesando", PRTIMES_SEARCH + "%E8%A1%A8%E5%8F%82%E9%81%93", r"html/rd/p/"),
     ("prtimes-ebisu", PRTIMES_SEARCH + "%E6%81%B5%E6%AF%94%E5%AF%BF", r"html/rd/p/"),
     # 新規店舗・閉店
-    ("prtimes-shop", PRTIMES_SEARCH + "%E6%B8%8B%E8%B0%B7%20%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3", r"html/rd/p/", PRTIMES_SHOP_OPTS),
-    ("prtimes-shop", PRTIMES_SEARCH + "%E5%8E%9F%E5%AE%BF%20%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3", r"html/rd/p/", PRTIMES_SHOP_OPTS),
-    ("prtimes-shop", PRTIMES_SEARCH + "%E8%A1%A8%E5%8F%82%E9%81%93%20%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3", r"html/rd/p/", PRTIMES_SHOP_OPTS),
-    ("prtimes-shop", PRTIMES_SEARCH + "%E6%81%B5%E6%AF%94%E5%AF%BF%20%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3", r"html/rd/p/", PRTIMES_SHOP_OPTS),
     ("harakado", "https://www.tokyu-plaza.com/harakado/shopnews/", r"harakado/shopnews/detail/", {"label": [SHOP_WORDS]}),
+] + [
+    ("prtimes-shop", word + " オープン", None, PRTIMES_SHOP_OPTS)
+    for word in ["渋谷", "原宿", "表参道", "恵比寿", "代官山"]
 ] + [
     ("kaiten-heiten", KAITEN_SEARCH + urllib.parse.quote(word), r"kaiten-heiten\.com/[a-z0-9-]+/$", KAITEN_OPTS)
     for word in ["渋谷", "原宿", "表参道", "恵比寿", "代官山", "代々木", "千駄ヶ谷"]
@@ -268,23 +281,49 @@ def safe_detail(url):
         return {"error": str(e)}
 
 
-LABEL_DATE = re.compile(r"(20\d\d)[-.](\d{1,2})[-.](\d{1,2})")
+LABEL_DATE = re.compile(r"(20\d\d)[-.年](\d{1,2})[-.月](\d{1,2})")
+
+
+def label_date(label):
+    m = LABEL_DATE.search(label)
+    return date(*map(int, m.groups())) if m else None
 
 
 def label_ok(label, opts):
     if not all(re.search(p, label) for p in opts.get("label", [])):
         return False
+    if opts.get("exclude_label") and re.search(opts["exclude_label"], label):
+        return False
     max_age = opts.get("max_age_days")
-    m = LABEL_DATE.search(label) if max_age else None
-    if m and date(*map(int, m.groups())) < date.today() - timedelta(days=max_age):
+    d = label_date(label) if max_age else None
+    if d and d < date.today() - timedelta(days=max_age):
         return False
     return True
+
+
+def prtimes_api_rows(keyword, opts):
+    """PR TIMES の検索APIを max_age_days より古いリリースに届くまでページ送りする。
+    見出しは「タイトル 配信日時」。配信日時は「N時間前」のような相対表記のこともある"""
+    rows, oldest = [], date.today() - timedelta(days=opts.get("max_age_days", 30))
+    for page in range(1, opts.get("max_pages", 10) + 1):
+        query = urllib.parse.urlencode({"keyword": keyword, "page": page, "limit": 40})
+        data = json.loads(fetch_or_raise(f"{PRTIMES_API}?{query}"))["data"]
+        releases = data["release_list"]
+        for r in releases:
+            rows.append((urllib.parse.urljoin("https://prtimes.jp/", r["release_url"]), f'{r["title"]} {r["released_at"]}'))
+        last = label_date(releases[-1]["released_at"]) if releases else None
+        if not releases or page >= data["last_page"] or (last and last < oldest):
+            break
+    return rows
 
 
 def listing_rows(listing):
     source_id, url, pattern = listing[:3]
     opts = listing[3] if len(listing) > 3 else {}
-    rows = extract_links(fetch_or_raise(url), url, pattern)
+    if opts.get("api") == "prtimes":
+        rows = prtimes_api_rows(url, opts)
+    else:
+        rows = extract_links(fetch_or_raise(url), url, pattern)
     return [(source_id, href, label) for href, label in rows if label_ok(label, opts)]
 
 

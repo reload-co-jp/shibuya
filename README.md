@@ -61,7 +61,7 @@ URL: https://shibuya.reload.co.jp
 
 ### 新規店舗・閉店
 
-- PR TIMES「渋谷 オープン」「原宿 オープン」「表参道 オープン」「恵比寿 オープン」検索
+- PR TIMES「渋谷 オープン」「原宿 オープン」「表参道 オープン」「恵比寿 オープン」「代官山 オープン」検索（検索APIで過去30日分をたどり、見出しで絞り込む）
 - ハラカド ショップニュース: https://www.tokyu-plaza.com/harakado/shopnews/
 - 開店閉店.com（地名で検索）: https://kaiten-heiten.com/?s=渋谷
 

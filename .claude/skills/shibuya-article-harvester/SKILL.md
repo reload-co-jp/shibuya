@@ -39,7 +39,7 @@ metadata:
    - LINE CUBE SHIBUYA `https://linecubeshibuya.com/` → `event/\d+`（公演日ごとに1件。ツアーの1公演だけのものは除外してよい）
    - PR TIMES 検索（渋谷・原宿・表参道・恵比寿）→ `html/rd/p/`
    - 新規店舗・閉店:
-     - PR TIMES「<地名> オープン」検索（`prtimes-shop`）。見出しにオープン・閉店・移転・リニューアル等を含むものだけ拾う
+     - PR TIMES「<地名> オープン」検索（`prtimes-shop`、渋谷・原宿・表参道・恵比寿・代官山）。検索API `https://prtimes.jp/api/keyword_search.php/search?keyword=…&page=N&limit=40` で過去30日分（最大25ページ）をたどる。全文一致で関係ないリリースが大量に当たるので、見出しに区内の地名と開店・閉店の語の両方があり、他地域の地名（名古屋・日本橋など）やセミナー・マンション等を含まないものだけ拾う
      - ハラカド ショップニュース `https://www.tokyu-plaza.com/harakado/shopnews/`（同じ語で絞る）
      - 開店閉店.com `https://kaiten-heiten.com/?s=<地名>`（`kaiten-heiten`）。東京の【開店】【閉店】記事で、区内の地名を含み45日以内のものだけ拾う
    - 渋谷区イベントカレンダー `https://www.city.shibuya.tokyo.jp/contents/event/calendar/` は年度分を一度に載せ、相談会・教室も多いので scan には入れていない。必要に応じて手動で見る

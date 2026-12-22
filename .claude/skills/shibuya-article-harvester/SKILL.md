@@ -30,8 +30,15 @@ metadata:
    - 表参道ヒルズ `https://www.omotesandohills.com/events/` → `events/(event|topic)/`
    - 恵比寿ガーデンプレイス `https://gardenplace.jp/event/` → `event/detail`
    - MIYASHITA PARK `https://www.miyashita-park.tokyo/schedule/` → `schedule/\?p=`
+   - ハラカド `https://www.tokyu-plaza.com/harakado/event/` → `harakado/event/detail/`
+   - オモカド `https://www.tokyu-plaza.com/omokado/event/` → `omokado/event/detail/`
+   - ラフォーレ原宿 `https://www.laforet.ne.jp/pop_up_shop/` → `pop_up_shop/[a-z0-9_]+/$`
+   - 渋谷ストリーム `https://www.shibuyastream.jp/event/` → `event/eventdetail/`
+   - Bunkamura `https://www.bunkamura.co.jp/pickup/event.html` → `(orchard|theatre)/lineup/`
+   - 東京都写真美術館 `https://topmuseum.jp/current/`・`/upcoming/` → `exhibition/\d+/`
+   - LINE CUBE SHIBUYA `https://linecubeshibuya.com/` → `event/\d+`（公演日ごとに1件。ツアーの1公演だけのものは除外してよい）
    - PR TIMES 検索（渋谷・原宿・表参道・恵比寿）→ `html/rd/p/`
-   - ハラカドはJS描画のため一覧が取れない。PR TIMES・Webメディアで補完する
+   - 渋谷区イベントカレンダー `https://www.city.shibuya.tokyo.jp/contents/event/calendar/` は年度分を一度に載せ、相談会・教室も多いので scan には入れていない。必要に応じて手動で見る
 3. 候補をまとめて重複チェック（本文に入る固有名詞とURLを渡す）:
    ```bash
    python3 .claude/skills/shibuya-article-harvester/scripts/harvest.py dedup "SAKE PARK|https://www.miyashita-park.tokyo/schedule/?p=3020" ...

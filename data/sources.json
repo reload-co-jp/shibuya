@@ -9,7 +9,7 @@
   {
     "id": "shibuya-city-event",
     "name": "渋谷区 イベント",
-    "url": "https://www.city.shibuya.tokyo.jp/event/",
+    "url": "https://www.city.shibuya.tokyo.jp/contents/event/calendar/",
     "source_type": "government",
     "priority": 1
   },
@@ -72,14 +72,14 @@
   {
     "id": "harakado",
     "name": "東急プラザ原宿「ハラカド」",
-    "url": "https://harakado.tokyu-plaza.com/harakado/event/",
+    "url": "https://www.tokyu-plaza.com/harakado/event/",
     "source_type": "official",
     "priority": 2
   },
   {
     "id": "line-cube",
     "name": "LINE CUBE SHIBUYA",
-    "url": "https://linecube-shibuya.com/",
+    "url": "https://linecubeshibuya.com/",
     "source_type": "official",
     "priority": 2
   },
@@ -94,6 +94,41 @@
     "id": "spainfes",
     "name": "フィエスタ・デ・エスパーニャ",
     "url": "https://spainfes.com/",
+    "source_type": "official",
+    "priority": 2
+  },
+  {
+    "id": "omokado",
+    "name": "東急プラザ表参道 オモカド",
+    "url": "https://www.tokyu-plaza.com/omokado/event/",
+    "source_type": "official",
+    "priority": 2
+  },
+  {
+    "id": "laforet",
+    "name": "ラフォーレ原宿 POP UP SHOP",
+    "url": "https://www.laforet.ne.jp/pop_up_shop/",
+    "source_type": "official",
+    "priority": 2
+  },
+  {
+    "id": "shibuya-stream",
+    "name": "渋谷ストリーム",
+    "url": "https://www.shibuyastream.jp/event/",
+    "source_type": "official",
+    "priority": 2
+  },
+  {
+    "id": "bunkamura",
+    "name": "Bunkamura",
+    "url": "https://www.bunkamura.co.jp/pickup/event.html",
+    "source_type": "official",
+    "priority": 2
+  },
+  {
+    "id": "topmuseum",
+    "name": "東京都写真美術館",
+    "url": "https://topmuseum.jp/upcoming/",
     "source_type": "official",
     "priority": 2
   },
@@ -152,34 +187,6 @@
     "url": "https://www.enjoytokyo.jp/event/list/area1303/",
     "source_type": "event_platform",
     "priority": 4
-  },
-  {
-    "id": "jorudan",
-    "name": "ジョルダン イルミネーション特集",
-    "url": "https://sp.jorudan.co.jp/illumi/",
-    "source_type": "web_media",
-    "priority": 4
-  },
-  {
-    "id": "storm-mg",
-    "name": "風傳媒日本語版",
-    "url": "https://japan.storm.mg/",
-    "source_type": "web_media",
-    "priority": 5
-  },
-  {
-    "id": "tabelog",
-    "name": "食べログ 渋谷",
-    "url": "https://tabelog.com/tokyo/A1303/A130301/",
-    "source_type": "gourmet_site",
-    "priority": 5
-  },
-  {
-    "id": "tabelog-harajuku",
-    "name": "食べログ 原宿・表参道",
-    "url": "https://tabelog.com/tokyo/A1306/",
-    "source_type": "gourmet_site",
-    "priority": 5
   },
   {
     "id": "maisen",

@@ -114,7 +114,8 @@ def normalize_url(url):
     query = [
         (k, v)
         for k, v in urllib.parse.parse_qsl(parts.query)
-        if not k.startswith("utm_") and k not in ("fbclid", "gclid")
+        # 東急プラザの一覧は掲載期間をクエリに付けるので、同じ記事でもURLが変わる
+        if not k.startswith("utm_") and k not in ("fbclid", "gclid", "from", "publish_begin", "publish_end", "hold_calendar")
     ]
     return urllib.parse.urlunsplit(
         (parts.scheme, parts.netloc.lower(), parts.path.rstrip("/"), urllib.parse.urlencode(query), "")
@@ -182,6 +183,14 @@ LISTINGS = [
     ("omotesando-hills", "https://www.omotesandohills.com/events/", r"events/(event|topic)/"),
     ("gardenplace", "https://gardenplace.jp/event/", r"event/detail"),
     ("miyashita-park", "https://www.miyashita-park.tokyo/schedule/", r"schedule/\?p="),
+    ("harakado", "https://www.tokyu-plaza.com/harakado/event/", r"harakado/event/detail/"),
+    ("omokado", "https://www.tokyu-plaza.com/omokado/event/", r"omokado/event/detail/"),
+    ("laforet", "https://www.laforet.ne.jp/pop_up_shop/", r"pop_up_shop/[a-z0-9_]+/$"),
+    ("shibuya-stream", "https://www.shibuyastream.jp/event/", r"event/eventdetail/"),
+    ("bunkamura", "https://www.bunkamura.co.jp/pickup/event.html", r"bunkamura\.co\.jp/(orchard|theatre)/lineup/"),
+    ("topmuseum", "https://topmuseum.jp/current/", r"topmuseum\.jp/exhibition/\d+/"),
+    ("topmuseum", "https://topmuseum.jp/upcoming/", r"topmuseum\.jp/exhibition/\d+/"),
+    ("line-cube", "https://linecubeshibuya.com/", r"linecubeshibuya\.com/event/\d+"),
     ("prtimes", PRTIMES_SEARCH + "%E6%B8%8B%E8%B0%B7", r"html/rd/p/"),
     ("prtimes-harajuku", PRTIMES_SEARCH + "%E5%8E%9F%E5%AE%BF", r"html/rd/p/"),
     ("prtimes-omotesando", PRTIMES_SEARCH + "%E8%A1%A8%E5%8F%82%E9%81%93", r"html/rd/p/"),

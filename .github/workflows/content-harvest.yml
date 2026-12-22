@@ -1,6 +1,7 @@
 name: Content harvest
 
-# 巡回先(渋谷ヒカリエ・渋谷PARCO・表参道ヒルズ・恵比寿ガーデンプレイス・MIYASHITA PARK・PR TIMES)から
+# 巡回先(渋谷ヒカリエ・渋谷PARCO・表参道ヒルズ・恵比寿ガーデンプレイス・MIYASHITA PARK・ハラカド・オモカド・
+# ラフォーレ原宿・渋谷ストリーム・Bunkamura・東京都写真美術館・LINE CUBE SHIBUYA・PR TIMES)から
 # 新しい記事候補を集め、shibuya-article-harvester スキルで記事化して data/contents.json に追加する
 on:
   # 毎朝 JST 6:47 に実行(UTC 21:47)

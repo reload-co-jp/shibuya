@@ -41,11 +41,17 @@ URL: https://shibuya.reload.co.jp
 - MIYASHITA PARK スケジュール: https://www.miyashita-park.tokyo/schedule/
 - 表参道ヒルズ イベント&トピック: https://www.omotesandohills.com/events/
 - 恵比寿ガーデンプレイス イベント: https://gardenplace.jp/event/
-- 東急プラザ原宿「ハラカド」: https://harakado.tokyu-plaza.com/harakado/event/
+- 東急プラザ原宿「ハラカド」: https://www.tokyu-plaza.com/harakado/event/
+- 東急プラザ表参道「オモカド」: https://www.tokyu-plaza.com/omokado/event/
+- ラフォーレ原宿 POP UP SHOP: https://www.laforet.ne.jp/pop_up_shop/
+- 渋谷ストリーム イベント: https://www.shibuyastream.jp/event/
 
 ### イベント・公演
 
-- LINE CUBE SHIBUYA: https://linecube-shibuya.com/
+- LINE CUBE SHIBUYA: https://linecubeshibuya.com/
+- Bunkamura（オーチャードホール等）: https://www.bunkamura.co.jp/pickup/event.html
+- 東京都写真美術館: https://topmuseum.jp/upcoming/
+- 渋谷区イベントカレンダー: https://www.city.shibuya.tokyo.jp/contents/event/calendar/
 - 代々木公園のフェス（フィエスタ・デ・エスパーニャ等）・イルミネーション公式サイト
 
 ### プレスリリース・ニュース
@@ -53,16 +59,11 @@ URL: https://shibuya.reload.co.jp
 - PR TIMES「渋谷」「原宿」「表参道」「恵比寿」検索
 - Google ニュース「渋谷」「渋谷 イベント」「原宿」
 
-### 店舗情報
-
-- 食べログ 渋谷: https://tabelog.com/tokyo/A1303/A130301/
-- 食べログ 原宿・表参道: https://tabelog.com/tokyo/A1306/
-
 ### 情報源の扱い
 
 - 公式サイトを一次情報として優先する
 - 商業施設はトップページではなく、イベント・ニュース等の更新ページを優先する
-- 食べログ等は新店舗候補の発見に利用し、開店日・住所・営業時間は公式情報で再確認する
+- 新店舗はPR TIMES・Webメディアで候補を見つけ、開店日・住所・営業時間は公式情報で再確認する
 - イベントプラットフォーム・Webメディアは補完情報として利用する
 - 取得URL・取得日時・source_typeを保存する
 

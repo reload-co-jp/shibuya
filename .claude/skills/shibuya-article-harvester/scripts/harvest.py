@@ -175,8 +175,18 @@ def cmd_next_id():
 
 
 # ---- 自動巡回(scan) -------------------------------------------------------
-# 一覧ページ: (source_id, URL, 詳細URLの正規表現)。ハラカドはJS描画のため対象外
+# 一覧ページ: (source_id, URL, 詳細URLの正規表現[, オプション])。
+# オプション: label = 一覧の見出しがすべて一致すべき正規表現のリスト、
+#             max_age_days = 見出しの日付(YYYY-MM-DD / YYYY.MM.DD)がこれより古いものは捨てる
 PRTIMES_SEARCH = "https://prtimes.jp/main/action.php?run=html&page=searchkey&search_word="
+KAITEN_SEARCH = "https://kaiten-heiten.com/?s="
+SHOP_WORDS = r"オープン|OPEN|開業|出店|新店|閉店|移転|リニューアル"
+# 開店閉店.com は全国の記事が混ざるので、東京の開店・閉店記事で区内の地名を含むものに絞る
+KAITEN_OPTS = {
+    "label": [r"東京", r"【(開店|閉店)】", r"渋谷|原宿|表参道|恵比寿|代官山|代々木|千駄ヶ谷|神宮前|神南|宇田川|道玄坂|宮益坂|桜丘|広尾|北参道"],
+    "max_age_days": 45,
+}
+PRTIMES_SHOP_OPTS = {"label": [SHOP_WORDS]}
 LISTINGS = [
     ("hikarie", "https://www.hikarie.jp/event/", r"event/detail"),
     ("parco", "https://shibuya.parco.jp/event/", r"event/detail"),
@@ -195,6 +205,15 @@ LISTINGS = [
     ("prtimes-harajuku", PRTIMES_SEARCH + "%E5%8E%9F%E5%AE%BF", r"html/rd/p/"),
     ("prtimes-omotesando", PRTIMES_SEARCH + "%E8%A1%A8%E5%8F%82%E9%81%93", r"html/rd/p/"),
     ("prtimes-ebisu", PRTIMES_SEARCH + "%E6%81%B5%E6%AF%94%E5%AF%BF", r"html/rd/p/"),
+    # 新規店舗・閉店
+    ("prtimes-shop", PRTIMES_SEARCH + "%E6%B8%8B%E8%B0%B7%20%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3", r"html/rd/p/", PRTIMES_SHOP_OPTS),
+    ("prtimes-shop", PRTIMES_SEARCH + "%E5%8E%9F%E5%AE%BF%20%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3", r"html/rd/p/", PRTIMES_SHOP_OPTS),
+    ("prtimes-shop", PRTIMES_SEARCH + "%E8%A1%A8%E5%8F%82%E9%81%93%20%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3", r"html/rd/p/", PRTIMES_SHOP_OPTS),
+    ("prtimes-shop", PRTIMES_SEARCH + "%E6%81%B5%E6%AF%94%E5%AF%BF%20%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3", r"html/rd/p/", PRTIMES_SHOP_OPTS),
+    ("harakado", "https://www.tokyu-plaza.com/harakado/shopnews/", r"harakado/shopnews/detail/", {"label": [SHOP_WORDS]}),
+] + [
+    ("kaiten-heiten", KAITEN_SEARCH + urllib.parse.quote(word), r"kaiten-heiten\.com/[a-z0-9-]+/$", KAITEN_OPTS)
+    for word in ["渋谷", "原宿", "表参道", "恵比寿", "代官山", "代々木", "千駄ヶ谷"]
 ]
 ENDED_LABEL = re.compile(r"【終了】|開催終了|受付終了")
 # PR TIMES 検索結果は全国のリリースが混ざる(本社所在地やサイト共通部分でもヒットする)。
@@ -249,9 +268,24 @@ def safe_detail(url):
         return {"error": str(e)}
 
 
+LABEL_DATE = re.compile(r"(20\d\d)[-.](\d{1,2})[-.](\d{1,2})")
+
+
+def label_ok(label, opts):
+    if not all(re.search(p, label) for p in opts.get("label", [])):
+        return False
+    max_age = opts.get("max_age_days")
+    m = LABEL_DATE.search(label) if max_age else None
+    if m and date(*map(int, m.groups())) < date.today() - timedelta(days=max_age):
+        return False
+    return True
+
+
 def listing_rows(listing):
-    source_id, url, pattern = listing
-    return [(source_id, href, label) for href, label in extract_links(fetch_or_raise(url), url, pattern)]
+    source_id, url, pattern = listing[:3]
+    opts = listing[3] if len(listing) > 3 else {}
+    rows = extract_links(fetch_or_raise(url), url, pattern)
+    return [(source_id, href, label) for href, label in rows if label_ok(label, opts)]
 
 
 def cmd_scan(out_path=QUEUE):

@@ -38,6 +38,10 @@ metadata:
    - 東京都写真美術館 `https://topmuseum.jp/current/`・`/upcoming/` → `exhibition/\d+/`
    - LINE CUBE SHIBUYA `https://linecubeshibuya.com/` → `event/\d+`（公演日ごとに1件。ツアーの1公演だけのものは除外してよい）
    - PR TIMES 検索（渋谷・原宿・表参道・恵比寿）→ `html/rd/p/`
+   - 新規店舗・閉店:
+     - PR TIMES「<地名> オープン」検索（`prtimes-shop`）。見出しにオープン・閉店・移転・リニューアル等を含むものだけ拾う
+     - ハラカド ショップニュース `https://www.tokyu-plaza.com/harakado/shopnews/`（同じ語で絞る）
+     - 開店閉店.com `https://kaiten-heiten.com/?s=<地名>`（`kaiten-heiten`）。東京の【開店】【閉店】記事で、区内の地名を含み45日以内のものだけ拾う
    - 渋谷区イベントカレンダー `https://www.city.shibuya.tokyo.jp/contents/event/calendar/` は年度分を一度に載せ、相談会・教室も多いので scan には入れていない。必要に応じて手動で見る
 3. 候補をまとめて重複チェック（本文に入る固有名詞とURLを渡す）:
    ```bash
@@ -71,6 +75,13 @@ GitHub Actions（`.github/workflows/content-harvest.yml`）からは、機械的
    事実が後から出そろいそうなもの（日付未発表など）は除外せず残す。
 4. `data/contents.json` への追記後に `pnpm validate:contents` を通す。`pnpm build` はワークフロー側で実行するので不要。
 5. 確認や質問はしない。判断に迷う候補は保留にして報告に書く。
+
+## 新規店舗・閉店の扱い
+
+- 開店閉店.com は二次情報。店名・住所・開店日（閉店日）・営業時間は、店舗の公式サイト・公式SNS・運営会社のリリース・商業施設の公式ページのいずれかで確認してから記事にする。確認できなければ保留にする
+- 住所で区内か必ず確かめる。「表参道」「恵比寿」を名乗っていても港区・目黒区のこともある（Echika表参道は港区）
+- 小さなチェーン店の1店舗（コンビニ・スーパー・チェーン居酒屋など）で渋谷ならではの要素がないものは除外してよい。話題性のある新業態、旗艦店、日本初・都内初出店、長く親しまれた店の閉店は優先する
+- category は開店 `new_opening`、閉店 `closing`、改装 `renewal`。type は `news`
 
 ## スキーマ（`lib/types.ts` の `Content`）
 

@@ -161,6 +161,13 @@
     "priority": 3
   },
   {
+    "id": "prtimes-shop",
+    "name": "PR TIMES（渋谷・原宿・表参道・恵比寿 オープン）",
+    "url": "https://prtimes.jp/main/action.php?run=html&page=searchkey&search_word=%E6%B8%8B%E8%B0%B7%20%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3",
+    "source_type": "press_release",
+    "priority": 3
+  },
+  {
     "id": "google-news",
     "name": "Google ニュース「渋谷」",
     "url": "https://news.google.com/rss/search?q=%E6%B8%8B%E8%B0%B7&hl=ja&gl=JP&ceid=JP:ja",
@@ -178,6 +185,13 @@
     "id": "google-news-harajuku",
     "name": "Google ニュース「原宿」",
     "url": "https://news.google.com/rss/search?q=%E5%8E%9F%E5%AE%BF&hl=ja&gl=JP&ceid=JP:ja",
+    "source_type": "web_media",
+    "priority": 4
+  },
+  {
+    "id": "kaiten-heiten",
+    "name": "開店閉店.com",
+    "url": "https://kaiten-heiten.com/?s=%E6%B8%8B%E8%B0%B7",
     "source_type": "web_media",
     "priority": 4
   },

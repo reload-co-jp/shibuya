@@ -838,5 +838,85 @@
     "url": "https://prtimes.jp/main/html/rd/p/000000245.000077024.html",
     "reason": "既存id=149に追記",
     "date": "2026-12-20"
+  },
+  {
+    "url": "https://www.tokyu-plaza.com/harakado/event/detail/109?publish_begin=26-12-10&publish_end=26-12-25&hold_calendar=26-12-11~26-12-25",
+    "reason": "既存id=279と重複",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.tokyu-plaza.com/omokado/event/detail/48?publish_begin=26-12-07&publish_end=26-12-25&hold_calendar=26-12-16~26-12-25",
+    "reason": "既存id=283と重複",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.laforet.ne.jp/pop_up_shop/ppg_2611/",
+    "reason": "既存id=217と重複",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.laforet.ne.jp/pop_up_shop/expo2027_2610/",
+    "reason": "既存id=35と重複",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://topmuseum.jp/exhibition/5421/",
+    "reason": "既存id=21と重複",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.shibuyastream.jp/event/eventdetail/261211.html",
+    "reason": "終了済み",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.shibuyastream.jp/event/eventdetail/index_cd-000250.html",
+    "reason": "飲食店利用者向け販促",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://linecubeshibuya.com/event/18270",
+    "reason": "ツアーの1公演",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://linecubeshibuya.com/event/18264",
+    "reason": "ツアーの1公演",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000800.000025577.html",
+    "reason": "学生募集の広報",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000001718.000041720.html",
+    "reason": "商品販促",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000152.000034526.html",
+    "reason": "区外（南青山）",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000444.000007963.html",
+    "reason": "結婚式場の改装",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000014.000141234.html",
+    "reason": "愛用者限定イベント",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000138.000073409.html",
+    "reason": "広告施策",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000184.000097982.html",
+    "reason": "実施済みの事後レポート",
+    "date": "2026-12-22"
   }
 ]

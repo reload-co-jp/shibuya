@@ -918,5 +918,120 @@
     "url": "https://prtimes.jp/main/html/rd/p/000000184.000097982.html",
     "reason": "実施済みの事後レポート",
     "date": "2026-12-22"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000040.000057405.html",
+    "reason": "結婚相談所の出店",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000104.000063033.html",
+    "reason": "分譲マンションの販売",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000050.000161653.html",
+    "reason": "商品販促（スナック横丁は既存id=87）",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.tokyu-plaza.com/harakado/shopnews/detail/423?tenant_cd=030200001",
+    "reason": "終了済み",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.tokyu-plaza.com/harakado/shopnews/detail/412?tenant_cd=030200001",
+    "reason": "終了済み",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.tokyu-plaza.com/harakado/shopnews/detail/350?tenant_cd=000300002",
+    "reason": "2026年7月のオープンで古い",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/regal-shoes-shibuya-mc/",
+    "reason": "チェーン店1店舗の閉店",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/mybasket-shibuyahigashi1chome/",
+    "reason": "チェーン店1店舗の開店",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/shibuya-snackyokocho/",
+    "reason": "既存id=87と重複",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/mougen-shibuya/",
+    "reason": "公式情報が少ない個人店",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/sunticket-shibuya/",
+    "reason": "チェーン店1店舗の閉店",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/airashika-shibuyacentergai/",
+    "reason": "チェーン店1店舗の開店",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/chimney-coffee-shibuya-btb-hotel/",
+    "reason": "チェーン店1店舗の閉店",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/shibasakitei-shibuya/",
+    "reason": "公式情報がSNSのみ",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/yataiya-hakatagekijo-shibuya-2/",
+    "reason": "チェーン店1店舗の閉店",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/issekisancho-kantei-shibuya/",
+    "reason": "チェーン店1店舗の開店",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/the-bagel-club-echika-omotesando/",
+    "reason": "区外（港区北青山・Echika表参道）",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/the-note-bar-omotesando/",
+    "reason": "閉店日・事実が未確認",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/sunmarie-ebisu/",
+    "reason": "結婚相談所の出店",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/shabuyo-ebisuekihigashiguchi/",
+    "reason": "チェーン店1店舗の開店",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/shizuka-ebisu/",
+    "reason": "公式情報が少ない個人店",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/komorebi-ebisu/",
+    "reason": "公式情報が少ない個人店",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://kaiten-heiten.com/c-stand-shibuyajinnan/",
+    "reason": "チェーン店1店舗の開店",
+    "date": "2026-12-22"
   }
 ]

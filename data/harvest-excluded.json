@@ -1158,5 +1158,100 @@
     "url": "https://prtimes.jp/main/html/rd/p/000000487.000010201.html",
     "reason": "区外（港区北青山）・終了済み",
     "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.hikarie.jp/event/detail/?cd=001016",
+    "reason": "既存id=323と重複",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.hikarie.jp/event/detail/?cd=001013",
+    "reason": "既存id=306と重複",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.hikarie.jp/event/detail/?cd=001012",
+    "reason": "既存id=308と重複",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.hikarie.jp/event/detail/?cd=001011",
+    "reason": "既存id=309と重複",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.hikarie.jp/event/detail/?cd=001008",
+    "reason": "既存id=291と重複",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.shibuyastream.jp/event/eventdetail/?cd=000250",
+    "reason": "小規模販促・12/25終了",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.shibuyastream.jp/event/eventdetail/?cd=000253",
+    "reason": "既存id=336と重複",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.shibuyastream.jp/event/eventdetail/?cd=000249",
+    "reason": "既存id=337と重複",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000990.000017258.html",
+    "reason": "商品発表",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000037.000051312.html",
+    "reason": "企業プロジェクト発表",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000150.000014324.html",
+    "reason": "企業プロジェクト発表",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000974.000096544.html",
+    "reason": "区外（大阪・岸和田）",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000061.000080219.html",
+    "reason": "区外（港区北青山）",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000001016.000053012.html",
+    "reason": "区外（港区北青山）",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000174587.html",
+    "reason": "終了済み",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000864.000017486.html",
+    "reason": "チェーン店1店舗の開店",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000226.000057002.html",
+    "reason": "ふるさと納税",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000180781.html",
+    "reason": "区外・アワード",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000382.000122205.html",
+    "reason": "区外（Zepp Haneda）",
+    "date": "2026-12-23"
   }
 ]

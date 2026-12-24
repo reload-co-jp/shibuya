@@ -131,6 +131,20 @@ const ja = {
         "渋谷で開催中・開催予定の夜のイベント・ライトアップ・夜公演をまとめています。イルミネーションや夜景を楽しめる催し、夜のライブ・公演など、夜の渋谷の楽しみ方を開催日順に掲載。",
     },
   },
+  guides: {
+    label: "渋谷ガイド",
+    title: "渋谷の観光・過ごし方ガイド｜モデルコース・目的別スポット",
+    description:
+      "渋谷・原宿・表参道・恵比寿・代官山の歩き方を、モデルコースと目的別のスポット集で紹介。無料で楽しめる場所、雨の日の屋内スポット、デート、夜の過ごし方、深夜ごはんまで、営業時間と開催中のイベントつきで掲載しています。",
+    courses: "モデルコース",
+    spots: "目的から選ぶ",
+    distance: (meters: number) => `前のスポットから直線距離で約${meters}m`,
+    checked: (date: string) =>
+      `施設情報の最終確認：${date}。営業時間・料金は変わることがあり、年末年始などは異なる場合があります。お出かけ前に公式情報をご確認ください。`,
+    now: "開催中",
+    others: "ほかの渋谷ガイド",
+    byPlace: (name: string) => `${name}を紹介しているガイド`,
+  },
   season: {
     heading: "季節から探す",
     listName: (label: string) => `${label}イベント`,
@@ -255,8 +269,9 @@ const ja = {
       `渋谷エリアの${type}${count}件の基本情報と開催中・今後のイベントをまとめています。`,
     more: (type: string) => `${type}をすべて見る`,
     eventCount: (count: number) => `開催中・今後のイベント ${count}件`,
-    title: (name: string, type: string, area: string) =>
-      `${name}のイベント・最新情報｜${type}・${area}｜渋谷ライブ`,
+    // hours は営業時間を掲載している施設のみ true
+    title: (name: string, type: string, area: string, hours: boolean) =>
+      `${name}の${hours ? "営業時間・" : ""}イベント・最新情報｜${type}・${area}｜渋谷ライブ`,
     descriptionSuffix: (count: number) =>
       ` 開催中・今後のイベント${count}件を掲載。`,
     imageAlt: (name: string) => `${name}の外観`,
@@ -444,6 +459,21 @@ const en: Dictionary = {
         "Evening events, illuminations and night performances ongoing or coming up in Shibuya, listed by date.",
     },
   },
+  guides: {
+    label: "Shibuya Guides",
+    title: "Shibuya Guides: Walking Routes & Things to Do",
+    description:
+      "How to enjoy Shibuya, Harajuku, Omotesando, Ebisu and Daikanyama: walking routes and spots by purpose, from free things to do and rainy-day ideas to date spots, nightlife and late-night food, with opening hours and current events.",
+    courses: "Walking Routes",
+    spots: "Choose by Purpose",
+    distance: (meters) =>
+      `About ${meters} m from the previous stop (straight line)`,
+    checked: (date) =>
+      `Venue information last checked: ${date}. Hours and prices may change, especially around the New Year holidays, so check official information before you go.`,
+    now: "Now on",
+    others: "More Shibuya Guides",
+    byPlace: (name) => `Guides Featuring ${name}`,
+  },
   season: {
     heading: "Browse by Season",
     listName: (label) => `${label} Events`,
@@ -571,8 +601,8 @@ const en: Dictionary = {
       `Basic information and ongoing/upcoming events for ${count} places (${type}) in the Shibuya area.`,
     more: (type) => `See all: ${type}`,
     eventCount: (count) => `${count} ongoing/upcoming events`,
-    title: (name, type, area) =>
-      `${name} Events & News | ${type}, ${area} | Shibuya Live`,
+    title: (name, type, area, hours) =>
+      `${name} ${hours ? "Hours, " : ""}Events & News | ${type}, ${area} | Shibuya Live`,
     descriptionSuffix: (count) => ` ${count} ongoing and upcoming events.`,
     imageAlt: (name) => `Exterior of ${name}`,
     address: "Address",
@@ -834,6 +864,20 @@ const zh: Dictionary = {
         "汇总涩谷正在举办和即将举办的夜间活动、灯光秀和夜场演出，按日期排列。",
     },
   },
+  guides: {
+    label: "涩谷指南",
+    title: "涩谷观光・玩法指南｜推荐路线・按目的选景点",
+    description:
+      "以推荐路线和按目的分类的景点，介绍涩谷、原宿、表参道、惠比寿、代官山的玩法。涵盖免费景点、雨天室内去处、约会、夜间玩法和深夜美食，并附营业时间与正在举办的活动。",
+    courses: "推荐路线",
+    spots: "按目的选择",
+    distance: (meters) => `距上一站直线距离约${meters}米`,
+    checked: (date) =>
+      `设施信息最后确认：${date}。营业时间和价格可能变动，年末年初等时期可能不同，出行前请确认官方信息。`,
+    now: "正在举办",
+    others: "其他涩谷指南",
+    byPlace: (name) => `介绍${name}的指南`,
+  },
   season: {
     heading: "按季节查找",
     listName: (label) => `${label}活动`,
@@ -950,8 +994,8 @@ const zh: Dictionary = {
       `汇总涩谷地区${type}共${count}处的基本信息与正在举办・即将举办的活动。`,
     more: (type) => `查看全部${type}`,
     eventCount: (count) => `举办中・即将举办的活动 ${count}项`,
-    title: (name, type, area) =>
-      `${name}的活动・最新资讯｜${type}・${area}｜涩谷Live`,
+    title: (name, type, area, hours) =>
+      `${name}的${hours ? "营业时间・" : ""}活动・最新资讯｜${type}・${area}｜涩谷Live`,
     descriptionSuffix: (count) => ` 收录举办中・即将举办的活动${count}项。`,
     imageAlt: (name) => `${name}外观`,
     address: "地址",

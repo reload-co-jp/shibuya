@@ -18,6 +18,7 @@ import {
   getTodayEvents,
   getWeekendEvents,
   getContentsByCategory,
+  guides,
   localizePlace,
   places,
 } from "@/lib/data"
@@ -183,6 +184,18 @@ const Page: FC = async () => {
         </div>
       </Section>
 
+      <Section
+        eyebrow="GUIDE"
+        more={{ href: href("/guide/"), label: t.home.viewAll }}
+        title={t.guides.label}
+      >
+        <LinkList
+          links={guides.map((guide) => ({
+            name: guide.label[locale],
+            href: `/guide/${guide.id}/`,
+          }))}
+        />
+      </Section>
       <EventNavigation />
       <Section
         eyebrow="GOURMET"

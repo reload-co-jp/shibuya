@@ -12,6 +12,7 @@ import {
   getPlacesByType,
   getSeasons,
   getThemeEvents,
+  guides,
   isTranslated,
   places,
   placeTypes,
@@ -82,6 +83,12 @@ const pages = (): Page[] => [
   ...getAreaGroups().flatMap(({ area, group }) =>
     listPage(`/area/${area}/${group}/`, getAreaGroupContents(area, group))
   ),
+  // ガイドは施設ごとに開催中のイベントを表示し、毎日内容が変わる
+  { url: "/guide/", lastModified: latestUpdate(places) },
+  ...guides.map((guide) => ({
+    url: `/guide/${guide.id}/`,
+    lastModified: buildTime,
+  })),
   { url: "/place/", lastModified: latestUpdate(places) },
   ...placeTypes.map((type) => ({
     url: `/place/type/${type}/`,

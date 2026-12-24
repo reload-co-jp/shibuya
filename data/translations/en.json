@@ -638,35 +638,35 @@
       "name": "MIYASHITA PARK",
       "description": "A complex combining a commercial facility and a hotel, with Shibuya Ward's Miyashita Park on the rooftop. Food and culture events are held on the rooftop lawn plaza, and pop-up events are held inside the building.",
       "address": "6-20-10 Jingumae, Shibuya-ku, Tokyo",
-      "opening_hours": null,
+      "opening_hours": "Miyashita Park (rooftop) 8:00–23:00; shop hours vary",
       "area": "North of Shibuya Station"
     },
     "shibuya-sky": {
       "name": "SHIBUYA SKY (Shibuya Scramble Square)",
       "description": "An observation facility at the very top of Shibuya Scramble Square, about 229 m above ground. Enjoy 360° views from the rooftop observation space \"SKY STAGE,\" and special seasonal events are also held.",
       "address": "Shibuya Scramble Square, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
-      "opening_hours": null,
+      "opening_hours": "10:00–22:30 (last entry 21:20), closed Jan 1",
       "area": "Shibuya Station"
     },
     "shibuya-hikarie": {
       "name": "Shibuya Hikarie",
       "description": "A mixed-use commercial complex directly connected to Shibuya Station. In addition to ShinQs shops and restaurants, it features exhibition and event venues such as Hikarie Hall on the 9th floor, the creative space \"8/\" on the 8th floor, and d47 MUSEUM.",
       "address": "2-21-1 Shibuya, Shibuya-ku, Tokyo",
-      "opening_hours": null,
+      "opening_hours": "ShinQs Mon–Sat 11:00–21:00, Sun & holidays 11:00–20:00 / Cafes & restaurants 11:00–23:00 / 8/ 11:00–20:00",
       "area": "Shibuya Station East Exit"
     },
     "yoyogi-park": {
       "name": "Yoyogi Park",
       "description": "A metropolitan park adjacent to Harajuku and Shibuya. The event plaza and outdoor stage host international festivals and ward festivals, mainly on weekends, and winter illuminations are also held.",
       "address": "2-1 Yoyogikamizonocho, Shibuya-ku, Tokyo",
-      "opening_hours": null,
+      "opening_hours": "Always open (except the service center and facilities)",
       "area": "Yoyogi"
     },
     "ebisu-garden-place": {
       "name": "Ebisu Garden Place",
       "description": "A mixed-use complex built on the former site of the Sapporo Beer factory. It features events at Center Plaza and Clock Plaza, and is home to the Tokyo Photographic Art Museum, Ebisu Garden Cinema, The Garden Hall, and more.",
       "address": "4-20 Ebisu, Shibuya-ku, Tokyo",
-      "opening_hours": null,
+      "opening_hours": "Center Plaza 10:00–20:00 (some shops differ)",
       "area": "Ebisu"
     },
     "omotesando-hills": {
@@ -680,14 +680,14 @@
       "name": "Meiji Jingu",
       "description": "A Shinto shrine dedicated to Emperor Meiji and Empress Shoken. Surrounded by a forest of approx. 700,000 ㎡, it is one of the most visited shrines in Japan for New Year's first shrine visits (hatsumode). Festivals are held throughout the year, including the Spring and Autumn Grand Festivals.",
       "address": "1-1 Yoyogikamizonocho, Shibuya-ku, Tokyo",
-      "opening_hours": null,
+      "opening_hours": "Sunrise to sunset (gate times vary by month)",
       "area": "Yoyogi"
     },
     "topmuseum": {
       "name": "Tokyo Photographic Art Museum",
       "description": "A public museum dedicated to photography and moving images, located inside Yebisu Garden Place. In addition to special exhibitions, it also holds screenings in the 1F hall.",
       "address": "Yebisu Garden Place, 1-13-3 Mita, Meguro-ku, Tokyo",
-      "opening_hours": null,
+      "opening_hours": "10:00–18:00 (until 20:00 Thu & Fri; last entry 30 min before closing), closed Mondays (or the next weekday if Monday is a holiday)",
       "area": "Ebisu"
     },
     "line-cube-shibuya": {
@@ -708,7 +708,7 @@
       "name": "SHIBUYA109 Shibuya",
       "description": "A fashion building standing at the fork between Dogenzaka and Bunkamura Street. The event space in front of the store hosts stages for events such as the Shibuya Music Festival.",
       "address": "2-29-1 Dogenzaka, Shibuya-ku, Tokyo",
-      "opening_hours": null,
+      "opening_hours": "10:00–21:00",
       "area": "Dogenzaka"
     },
     "hachiko": {
@@ -743,7 +743,7 @@
       "name": "Laforet Harajuku",
       "description": "A fashion building at the corner of Omotesando and Meiji-dori. Besides shops of distinctive brands, exhibitions, pop-ups and limited-time stores are frequently held at Laforet Museum Harajuku on the 6th floor and event spaces on each floor.",
       "address": "1-11-6 Jingumae, Shibuya-ku, Tokyo",
-      "opening_hours": null,
+      "opening_hours": "11:00–20:00",
       "area": "Harajuku / Jingumae Crossing"
     },
     "tokyu-plaza-omokado": {
@@ -785,7 +785,7 @@
       "name": "atré Ebisu",
       "description": "A station building directly connected to JR Ebisu Station. The Main and West buildings house fashion, lifestyle and food shops and restaurants, with limited-time pop-ups and seasonal fairs.",
       "address": "1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
-      "opening_hours": null,
+      "opening_hours": "Main building shops (3–6F) 10:00–20:00 / sweets & deli (3F) 10:00–21:00 / restaurants (6F) 11:00–22:00 (1F, 3F concourse and West building vary by shop)",
       "area": "Ebisu Station"
     },
     "spotify-o-east": {

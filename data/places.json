@@ -7,14 +7,14 @@
     "address": "東京都渋谷区渋谷2-21-1",
     "latitude": 35.659,
     "longitude": 139.7035,
-    "opening_hours": null,
+    "opening_hours": "ShinQs 平日・土 11:00〜21:00、日・祝 11:00〜20:00／カフェ&レストラン 11:00〜23:00／8/ 11:00〜20:00",
     "phone": null,
     "url": "https://www.hikarie.jp/",
     "image_url": null,
     "area": "渋谷駅東口",
     "source_id": "hikarie",
     "source_url": "https://www.hikarie.jp/",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-12-25"
   },
   {
     "id": "shibuya-parco",
@@ -41,14 +41,14 @@
     "address": "東京都渋谷区渋谷2-24-12 渋谷スクランブルスクエア",
     "latitude": 35.6585,
     "longitude": 139.7022,
-    "opening_hours": null,
+    "opening_hours": "10:00〜22:30（最終入場 21:20）、元日休館",
     "phone": null,
     "url": "https://www.shibuya-scramble-square.com/sky/",
     "image_url": "/images/spots/shibuya-sky.jpg",
     "area": "渋谷駅",
     "source_id": "scramble-square",
     "source_url": "https://www.shibuya-scramble-square.com/sky/",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-12-25"
   },
   {
     "id": "miyashita-park",
@@ -58,14 +58,14 @@
     "address": "東京都渋谷区神宮前6-20-10",
     "latitude": 35.6621,
     "longitude": 139.7019,
-    "opening_hours": null,
+    "opening_hours": "宮下公園 8:00〜23:00（商業施設は店舗により異なる）",
     "phone": null,
     "url": "https://www.miyashita-park.tokyo/",
     "image_url": null,
     "area": "渋谷駅北側",
     "source_id": "miyashita-park",
     "source_url": "https://www.miyashita-park.tokyo/",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-12-25"
   },
   {
     "id": "yoyogi-park",
@@ -75,14 +75,14 @@
     "address": "東京都渋谷区代々木神園町2-1",
     "latitude": 35.6717,
     "longitude": 139.6949,
-    "opening_hours": null,
+    "opening_hours": "常時開園（サービスセンター・各施設を除く）",
     "phone": null,
     "url": "https://www.tokyo-park.or.jp/park/yoyogi/",
     "image_url": null,
     "area": "代々木",
     "source_id": "shibuya-city",
     "source_url": "https://www.tokyo-park.or.jp/park/yoyogi/",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-12-25"
   },
   {
     "id": "meiji-jingu",
@@ -92,14 +92,14 @@
     "address": "東京都渋谷区代々木神園町1-1",
     "latitude": 35.6764,
     "longitude": 139.6993,
-    "opening_hours": null,
+    "opening_hours": "日の出〜日の入り（開閉門時刻は月により異なる）",
     "phone": null,
     "url": "https://www.meijijingu.or.jp/",
     "image_url": null,
     "area": "代々木",
     "source_id": "meiji-jingu",
     "source_url": "https://www.meijijingu.or.jp/",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-12-25"
   },
   {
     "id": "omotesando-hills",
@@ -126,14 +126,14 @@
     "address": "東京都渋谷区恵比寿4-20",
     "latitude": 35.6422,
     "longitude": 139.7138,
-    "opening_hours": null,
+    "opening_hours": "センタープラザ 10:00〜20:00（一部店舗は異なる）",
     "phone": null,
     "url": "https://gardenplace.jp/",
     "image_url": null,
     "area": "恵比寿",
     "source_id": "gardenplace",
     "source_url": "https://gardenplace.jp/",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-12-25"
   },
   {
     "id": "topmuseum",
@@ -143,14 +143,14 @@
     "address": "東京都目黒区三田1-13-3 恵比寿ガーデンプレイス内",
     "latitude": 35.6413,
     "longitude": 139.7135,
-    "opening_hours": null,
+    "opening_hours": "10:00〜18:00（木・金曜は20:00まで、入館は閉館30分前まで）、月曜休館（祝休日の場合は翌平日）",
     "phone": null,
     "url": "https://topmuseum.jp/",
     "image_url": null,
     "area": "恵比寿",
     "source_id": "gardenplace",
     "source_url": "https://topmuseum.jp/",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-12-25"
   },
   {
     "id": "line-cube-shibuya",
@@ -194,14 +194,14 @@
     "address": "東京都渋谷区道玄坂2-29-1",
     "latitude": 35.6595,
     "longitude": 139.6987,
-    "opening_hours": null,
+    "opening_hours": "10:00〜21:00",
     "phone": null,
     "url": "https://www.shibuya109.jp/SHIBUYA/",
     "image_url": null,
     "area": "道玄坂",
     "source_id": "shibuya-city",
     "source_url": "https://www.shibuya109.jp/SHIBUYA/",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-12-25"
   },
   {
     "id": "hachiko",
@@ -281,14 +281,14 @@
     "address": "東京都渋谷区神宮前1-11-6",
     "latitude": 35.6689,
     "longitude": 139.7053,
-    "opening_hours": null,
+    "opening_hours": "11:00〜20:00",
     "phone": null,
     "url": "https://www.laforet.ne.jp/",
     "image_url": null,
     "area": "原宿・神宮前交差点",
     "source_id": null,
     "source_url": "https://www.laforet.ne.jp/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-25"
   },
   {
     "id": "tokyu-plaza-omokado",
@@ -383,14 +383,14 @@
     "address": "東京都渋谷区恵比寿南1-5-5",
     "latitude": 35.6465,
     "longitude": 139.71,
-    "opening_hours": null,
+    "opening_hours": "本館3〜6階ショップ 10:00〜20:00／3階スイーツ・デリ 10:00〜21:00／6階レストラン 11:00〜22:00（1階・3階コンコースと西館は店舗により異なる）",
     "phone": null,
     "url": "https://www.atre.co.jp/ebisu/",
     "image_url": null,
     "area": "恵比寿駅",
     "source_id": null,
     "source_url": "https://www.atre.co.jp/ebisu/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-25"
   },
   {
     "id": "spotify-o-east",

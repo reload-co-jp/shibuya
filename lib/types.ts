@@ -225,6 +225,16 @@ export type Source = {
 
 type Localized = Record<"ja" | "en" | "zh", string>
 
+// 時期に依存しないガイド(/guide/〇〇/)。目的別のスポット集(spot)と、stops の順に歩くコース(course)
+export type Guide = {
+  id: string
+  kind: "spot" | "course"
+  label: Localized
+  title: Localized
+  lead: Localized
+  stops: { place_id: string; note: Localized }[]
+}
+
 // 祭り年間カレンダー(/festivals/)の例年の行事。keyword を含むタイトルの開催予定記事を「次回」としてリンク
 export type Festival = {
   month: number

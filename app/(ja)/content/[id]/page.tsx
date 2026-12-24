@@ -8,6 +8,7 @@ import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad"
 import { Breadcrumbs, Crumb, JsonLd } from "@/components/elements/breadcrumbs"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
+import { ShareButtons } from "@/components/elements/share-buttons"
 import {
   AreaLabel,
   CategoryLabel,
@@ -244,6 +245,12 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             fontSize: ".95rem",
             lineHeight: 1.9,
           }}
+        />
+        <ShareButtons
+          contentId={content.id}
+          labels={t.share}
+          title={content.title}
+          url={url}
         />
         <InArticleAd />
         <ul

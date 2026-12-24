@@ -1163,3 +1163,37 @@ a {
 .event-list .event-row.event-row--plain {
   grid-template-columns: 1fr;
 }
+
+/* 記事のシェアボタン */
+.share {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 2rem 0 0;
+}
+.share__heading {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-right: 0.25rem;
+}
+.share__button {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.5;
+  padding: 0.6rem 0.9rem;
+  text-decoration: none;
+  transition:
+    background var(--ease),
+    color var(--ease);
+}
+.share__button:hover {
+  background: var(--ink);
+  color: var(--paper);
+}

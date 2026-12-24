@@ -22,6 +22,9 @@ import {
   getCategoryPlaces,
   getPlaceCategories,
   getSeasons,
+  getDistance,
+  getGuidesByPlace,
+  guides,
   getSeasonContents,
   getSeasonYear,
   getAreaGroups,
@@ -276,5 +279,27 @@ describe("data", () => {
       expect(items.length).toBeGreaterThanOrEqual(AREA_GROUP_MIN_CONTENTS)
       expect(items.every((content) => content.area === area)).toBe(true)
     }
+  })
+
+  it("ガイドの掲載スポットはすべて places に存在し、重複しない", () => {
+    expect(new Set(guides.map((guide) => guide.id)).size).toBe(guides.length)
+    for (const guide of guides) {
+      const ids = guide.stops.map((stop) => stop.place_id)
+      expect(new Set(ids).size).toBe(ids.length)
+      for (const id of ids) expect(getPlace(id)).toBeDefined()
+    }
+  })
+
+  it("getGuidesByPlace は施設を紹介するガイドのみ返す", () => {
+    const ids = getGuidesByPlace("meiji-jingu").map((guide) => guide.id)
+    expect(ids).toEqual(["harajuku-omotesando-course", "free"])
+    expect(getGuidesByPlace("unknown")).toEqual([])
+  })
+
+  it("getDistance は直線距離を100m単位で返す", () => {
+    const a = { latitude: 35.66, longitude: 139.7 } as (typeof places)[number]
+    const b = { ...a, latitude: 35.67 }
+    expect(getDistance(a, b)).toBe(1100)
+    expect(getDistance(a, { ...b, latitude: null })).toBeUndefined()
   })
 })

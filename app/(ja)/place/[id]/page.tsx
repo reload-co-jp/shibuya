@@ -12,6 +12,7 @@ import {
 import { ContentList, Section } from "@/components/elements/content"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 import {
+  getGuidesByPlace,
   getNearbyHotels,
   getNearbyPlaces,
   getPlace,
@@ -68,7 +69,13 @@ export const generateMetadata = async ({
   const place = localizePlace(original, locale)
   const title = place.genre
     ? t.gourmet.placeTitle(place.name, t.gourmetGenres[place.genre], place.area)
-    : t.place.title(place.name, t.placeTypes[place.type], place.area)
+    : t.place.title(
+        place.name,
+        t.placeTypes[place.type],
+        place.area,
+        // 神社・公園は「営業時間」と呼ばないため title に入れない
+        !!place.opening_hours && !["shrine", "park"].includes(place.type)
+      )
   const { ongoing, upcoming } = getPlaceContents(place.id)
   const count = ongoing.length + upcoming.length
   const description = `${place.description}${
@@ -109,6 +116,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   // 施設の記事があるカテゴリの一覧ページへリンク(施設→ジャンル別一覧の内部リンク)
   const categories = getPlaceCategories(place.id)
   const nearby = getNearbyPlaces(place)
+  const guides = getGuidesByPlace(place.id)
   // 周辺のスポットに出したものは除き、同じジャンル(グルメ以外は施設全体)の残りを出す
   const otherPlaces = places.filter(
     (other) =>
@@ -361,6 +369,16 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             links={categories.map((category) => ({
               name: t.categoryTitles[category],
               href: `/category/${category}/`,
+            }))}
+          />
+        </Section>
+      )}
+      {guides.length > 0 && (
+        <Section title={t.guides.byPlace(place.name)}>
+          <LinkList
+            links={guides.map((guide) => ({
+              name: guide.label[locale],
+              href: `/guide/${guide.id}/`,
             }))}
           />
         </Section>

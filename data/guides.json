@@ -1,0 +1,554 @@
+[
+  {
+    "id": "shibuya-course",
+    "kind": "course",
+    "label": {
+      "ja": "渋谷の観光コース",
+      "en": "Shibuya Walk",
+      "zh": "涩谷散步路线"
+    },
+    "title": {
+      "ja": "渋谷の観光モデルコース｜ハチ公からSHIBUYA SKYまで定番スポットを巡る",
+      "en": "Shibuya Walking Route: From Hachiko to SHIBUYA SKY",
+      "zh": "涩谷观光路线｜从八公像到SHIBUYA SKY的经典景点"
+    },
+    "lead": {
+      "ja": "はじめての渋谷向けに、駅前のハチ公像から公園通り、MIYASHITA PARKを経て、展望施設のSHIBUYA SKYで締める順路です。スポット同士が近く、買い物や食事を挟みながら歩いて回れます。",
+      "en": "A route for first-time visitors: start at the Hachiko statue, walk via Koen-dori and MIYASHITA PARK, and finish at the SHIBUYA SKY observation deck. The stops are close together, so you can shop and eat along the way.",
+      "zh": "面向初次到访者的路线：从站前八公像出发，经公园通和MIYASHITA PARK，最后登上SHIBUYA SKY。景点间距离很近，可边逛边吃。"
+    },
+    "stops": [
+      {
+        "place_id": "hachiko",
+        "note": {
+          "ja": "スタートは渋谷駅ハチ公口前。すぐ隣がスクランブル交差点で、まとめて見て回れます。",
+          "en": "Start outside Shibuya Station's Hachiko exit. The Scramble Crossing is right next to it.",
+          "zh": "从涩谷站八公口前出发，旁边就是涩谷十字路口，可一并游览。"
+        }
+      },
+      {
+        "place_id": "shibuya-109",
+        "note": {
+          "ja": "交差点を渡って道玄坂方面へ。道玄坂と文化村通りの分かれ目に建ち、街の目印にもなるファッションビルです。",
+          "en": "Cross toward Dogenzaka. This fashion building stands where Dogenzaka and Bunkamura-dori split, and is a landmark in itself.",
+          "zh": "穿过路口往道玄坂方向，位于道玄坂与文化村通分岔处的时尚大楼，也是街区地标。"
+        }
+      },
+      {
+        "place_id": "shibuya-parco",
+        "note": {
+          "ja": "公園通りへ上がり、ファッションやアートを見て回ります。館内のギャラリーやPOP UPは入れ替わりが多く、訪れるたびに内容が変わります。",
+          "en": "Head up to Koen-dori for fashion and art. The galleries and pop-ups inside change often.",
+          "zh": "前往公园通欣赏时尚与艺术。馆内画廊和快闪店更替频繁，每次到访都有新内容。"
+        }
+      },
+      {
+        "place_id": "miyashita-park",
+        "note": {
+          "ja": "屋上が区立公園になった複合施設。芝生ひろばがあり、歩き疲れたころの休憩に向きます。",
+          "en": "A complex with a public park on its roof. The lawn is a good place to rest your feet.",
+          "zh": "屋顶为区立公园的综合设施，设有草坪广场，适合走累时休息。"
+        }
+      },
+      {
+        "place_id": "shibuya-nonbei-yokocho",
+        "note": {
+          "ja": "MIYASHITA PARKのすぐ近くにある、小さな飲み屋が並ぶ横丁。昼は外観を眺め、夜は一杯立ち寄るのに向きます。",
+          "en": "An alley of tiny bars near MIYASHITA PARK. Look at the façades by day, or stop for a drink at night.",
+          "zh": "MIYASHITA PARK附近小酒馆林立的横丁。白天可欣赏外观，夜晚适合小酌。"
+        }
+      },
+      {
+        "place_id": "shibuya-hikarie",
+        "note": {
+          "ja": "駅の反対側へ。8階の「8/」では展示が開かれており、6〜8階・11階のカフェ&レストランで食事もとれます。",
+          "en": "On the other side of the station. See exhibitions at 8/ on the 8th floor, and eat at the cafes and restaurants on 6–8F and 11F.",
+          "zh": "来到车站另一侧。8楼「8/」举办展览，6〜8楼及11楼有咖啡馆和餐厅。"
+        }
+      },
+      {
+        "place_id": "shibuya-sky",
+        "note": {
+          "ja": "最後は地上約229mの展望施設へ。日没の30分ほど前に入ると、夕景と夜景の両方を見られます。人気の時間帯のため事前購入が安心です。",
+          "en": "Finish about 229 m above ground. Enter around 30 minutes before sunset to see both dusk and the night view; it is a popular slot, so buy tickets ahead.",
+          "zh": "最后登上约229米高的展望设施。日落前约30分钟入场可同时欣赏黄昏与夜景，该时段很受欢迎，建议提前购票。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "harajuku-omotesando-course",
+    "kind": "course",
+    "label": {
+      "ja": "原宿・表参道の散策コース",
+      "en": "Harajuku & Omotesando Walk",
+      "zh": "原宿・表参道散步路线"
+    },
+    "title": {
+      "ja": "原宿・表参道の散策モデルコース｜明治神宮からケヤキ並木へ",
+      "en": "Harajuku & Omotesando Walking Route: From Meiji Jingu to the Zelkova Avenue",
+      "zh": "原宿・表参道散步路线｜从明治神宫到榉树林荫道"
+    },
+    "lead": {
+      "ja": "明治神宮の杜から始めて、神宮前交差点の商業施設、表参道のケヤキ並木、青山のスイーツへと歩く順路です。明治神宮は日の入りに閉門するため、先に参拝する順番にしています。",
+      "en": "Start in the forest of Meiji Jingu, then walk past the Jingumae crossing and along Omotesando's zelkova trees to sweets in Aoyama. Meiji Jingu closes at sunset, so it comes first.",
+      "zh": "从明治神宫的森林出发，经神宫前十字路口的商业设施、表参道榉树林荫道，走到青山的甜品店。明治神宫日落闭门，因此安排在最先。"
+    },
+    "stops": [
+      {
+        "place_id": "meiji-jingu",
+        "note": {
+          "ja": "約70万㎡の杜に囲まれた神社。各入口から本殿までは徒歩約10分です。境内の参拝は無料で、御苑は維持協力金500円が必要です。",
+          "en": "A shrine in a forest of about 700,000 m². The main hall is about a 10-minute walk from each entrance. The grounds are free; the Inner Garden asks a 500 yen contribution.",
+          "zh": "被约70万㎡森林环绕的神社。从各入口到本殿步行约10分钟。境内参拜免费，御苑需缴纳500日元维护协力金。"
+        }
+      },
+      {
+        "place_id": "laforet-harajuku",
+        "note": {
+          "ja": "神宮前交差点の角に建つ原宿のファッションビル。館内各所で期間限定ストアやPOP UPが開かれます。",
+          "en": "A Harajuku fashion building at the Jingumae crossing, with limited-time stores and pop-ups throughout.",
+          "zh": "位于神宫前十字路口的原宿时尚大楼，馆内各处常设期间限定店和快闪店。"
+        }
+      },
+      {
+        "place_id": "harakado",
+        "note": {
+          "ja": "交差点の向かい側へ。カルチャー系のショップや飲食店に加え、銭湯まで入る商業施設です。",
+          "en": "Across the crossing: a complex with culture-focused shops, restaurants and even a public bath.",
+          "zh": "路口对面，除文化类店铺和餐饮外，还设有钱汤的商业设施。"
+        }
+      },
+      {
+        "place_id": "tokyu-plaza-omokado",
+        "note": {
+          "ja": "ハラカドの姉妹施設。6階の屋上テラス「おもはらの森」は、買い物の合間のひと休みに向きます。",
+          "en": "Harakado's sister building. The 6th-floor rooftop terrace, Omohara Forest, suits a break between shops.",
+          "zh": "Harakado的姐妹设施。6楼屋顶露台「おもはらの森」适合购物间隙休息。"
+        }
+      },
+      {
+        "place_id": "omotesando-hills",
+        "note": {
+          "ja": "ケヤキ並木を歩いて到着。吹き抜けの大階段を囲む館内は、建物自体も見どころです。",
+          "en": "Walk along the zelkova trees to get here. The interior, wrapped around a grand staircase atrium, is a sight in itself.",
+          "zh": "沿榉树林荫道步行到达。环绕挑空大阶梯的馆内空间本身就是看点。"
+        }
+      },
+      {
+        "place_id": "maisen-aoyama",
+        "note": {
+          "ja": "食事は表参道の裏手へ。銭湯を改装した建物で、とんかつを味わえます。",
+          "en": "For a meal, head to the back streets for tonkatsu in a converted public bathhouse.",
+          "zh": "用餐可前往表参道后街，在由钱汤改建的建筑中品尝炸猪排。"
+        }
+      },
+      {
+        "place_id": "pierre-herme-aoyama",
+        "note": {
+          "ja": "青山通り沿いのピエール・エルメ・パリ旗艦店。1階でマカロンを選び、2階で休憩して締めくくります。",
+          "en": "End at Pierre Hermé Paris' flagship on Aoyama-dori: macarons on the 1st floor, a rest on the 2nd.",
+          "zh": "最后来到青山通沿线的PIERRE HERMÉ PARIS旗舰店，1楼选购马卡龙，2楼小憩。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ebisu-daikanyama-course",
+    "kind": "course",
+    "label": {
+      "ja": "恵比寿・代官山の散策コース",
+      "en": "Ebisu & Daikanyama Walk",
+      "zh": "惠比寿・代官山散步路线"
+    },
+    "title": {
+      "ja": "恵比寿・代官山の散策モデルコース｜書店・写真美術館・横丁を巡る",
+      "en": "Ebisu & Daikanyama Walking Route: Books, Photography & a Yokocho",
+      "zh": "惠比寿・代官山散步路线｜书店・摄影美术馆・横丁"
+    },
+    "lead": {
+      "ja": "代官山の書店から恵比寿へ下り、写真美術館を見て、夜は恵比寿横丁で締める順路です。渋谷駅前より落ち着いて過ごしたい日に向きます。",
+      "en": "Start at a bookstore in Daikanyama, walk down to Ebisu for the photography museum, and end the evening in Ebisu Yokocho. Good for a slower day than central Shibuya.",
+      "zh": "从代官山的书店走到惠比寿，参观摄影美术馆，晚上以惠比寿横丁收尾。适合想比涩谷站前更悠闲度过的日子。"
+    },
+    "stops": [
+      {
+        "place_id": "daikanyama-tsutaya",
+        "note": {
+          "ja": "代官山T-SITEにある書店。本や音楽、文具、雑貨まで幅広く、棚を眺めるだけでも時間が過ぎます。",
+          "en": "A bookstore in Daikanyama T-SITE with books, music, stationery and more; easy to lose track of time.",
+          "zh": "位于代官山T-SITE的书店，涵盖书籍、音乐、文具和杂货，光看书架就能消磨时光。"
+        }
+      },
+      {
+        "place_id": "atre-ebisu",
+        "note": {
+          "ja": "恵比寿駅直結の駅ビル。食事や買い物はここで済ませておくと便利です。",
+          "en": "The station building directly connected to Ebisu Station; handy for lunch and shopping.",
+          "zh": "与惠比寿站直接相连的车站大楼，方便用餐和购物。"
+        }
+      },
+      {
+        "place_id": "ebisu-garden-place",
+        "note": {
+          "ja": "サッポロビール工場跡地の複合施設。広場ではイベントが開かれることも多く、ゆったり歩けます。",
+          "en": "A complex on the former Sapporo Beer factory site, with roomy plazas that often host events.",
+          "zh": "建于札幌啤酒工厂旧址的综合设施，广场宽敞，常举办活动。"
+        }
+      },
+      {
+        "place_id": "topmuseum",
+        "note": {
+          "ja": "ガーデンプレイス内にある写真・映像専門の美術館。月曜休館で、木・金曜は20時まで開いています。",
+          "en": "A museum of photography and moving images inside Garden Place. Closed Mondays; open until 20:00 on Thursdays and Fridays.",
+          "zh": "位于Garden Place内的摄影・影像专业美术馆。周一休馆，周四・周五开放至20点。"
+        }
+      },
+      {
+        "place_id": "ebisu-yokocho",
+        "note": {
+          "ja": "恵比寿駅東口側へ戻って夕食に。小さな居酒屋やバーが並び、はしご酒を楽しめます。",
+          "en": "Return to the east side of Ebisu Station for dinner, hopping between small izakaya and bars.",
+          "zh": "返回惠比寿站东口一侧用晚餐，小居酒屋和酒吧林立，可轮番品尝。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "free",
+    "kind": "spot",
+    "label": {
+      "ja": "無料で楽しめるスポット",
+      "en": "Free Things to Do",
+      "zh": "免费景点"
+    },
+    "title": {
+      "ja": "渋谷の無料で楽しめる観光スポット5選｜公園・神社・屋上広場",
+      "en": "5 Free Things to Do in Shibuya: Parks, Shrines & Rooftops",
+      "zh": "涩谷5处免费景点｜公园・神社・屋顶广场"
+    },
+    "lead": {
+      "ja": "渋谷・原宿で、入場料なしで立ち寄れる公園や神社、屋上広場をまとめました。各スポットで開催中の催し（有料のものを含む）も表示しています。",
+      "en": "Parks, shrines and rooftops in Shibuya and Harajuku that you can visit without an entrance fee. Current events, some of which charge admission, are shown under each spot.",
+      "zh": "汇总涩谷、原宿无需门票即可前往的公园、神社和屋顶广场。各景点下方会显示正在举办的活动（包括收费活动）。"
+    },
+    "stops": [
+      {
+        "place_id": "yoyogi-park",
+        "note": {
+          "ja": "入園無料・常時開園の都立公園（一部有料施設あり）。週末は国際フェスティバルなどのイベントも開かれます。",
+          "en": "A metropolitan park with free entry, open at all hours (some facilities charge). Festivals are often held on weekends.",
+          "zh": "免费入园、全天开放的都立公园（部分设施收费）。周末常举办国际节庆等活动。"
+        }
+      },
+      {
+        "place_id": "meiji-jingu",
+        "note": {
+          "ja": "境内の参拝は無料。都心とは思えない約70万㎡の杜を歩けます。御苑とミュージアムは有料です。",
+          "en": "The shrine grounds are free, with about 700,000 m² of forest to walk. The Inner Garden and museum charge admission.",
+          "zh": "境内参拜免费，可在约70万㎡的森林中漫步。御苑和博物馆收费。"
+        }
+      },
+      {
+        "place_id": "miyashita-park",
+        "note": {
+          "ja": "商業施設の屋上にある渋谷区立の公園。芝生ひろばで休憩できます。ボルダリングなどのスポーツ施設は有料です。",
+          "en": "A public park on top of a shopping complex, with a lawn to relax on. Sports facilities such as bouldering are paid.",
+          "zh": "位于商业设施屋顶的涩谷区立公园，可在草坪广场休息。抱石等运动设施收费。"
+        }
+      },
+      {
+        "place_id": "hachiko",
+        "note": {
+          "ja": "渋谷のシンボルになっている銅像。スクランブル交差点とあわせて、駅を出てすぐに立ち寄れます。",
+          "en": "The statue that symbolizes Shibuya. Right outside the station, together with the Scramble Crossing.",
+          "zh": "涩谷的象征性铜像，出站即到，可与十字路口一并游览。"
+        }
+      },
+      {
+        "place_id": "konno-hachimangu",
+        "note": {
+          "ja": "渋谷氏ゆかりの神社。駅前のにぎわいから離れて静かに参拝でき、9月には例大祭が行われます。",
+          "en": "A shrine linked to the Shibuya clan. A quiet visit away from the station crowds; its main festival is in September.",
+          "zh": "与涩谷氏有渊源的神社，可远离站前喧嚣安静参拜，9月举行例大祭。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rainy-day",
+    "kind": "spot",
+    "label": {
+      "ja": "雨の日の屋内スポット",
+      "en": "Rainy-Day Spots",
+      "zh": "雨天室内景点"
+    },
+    "title": {
+      "ja": "渋谷の雨の日に楽しめる屋内スポット7選｜駅直結・美術館・商業施設",
+      "en": "7 Indoor Spots in Shibuya for a Rainy Day",
+      "zh": "涩谷雨天室内景点7选｜车站直达・美术馆・商业设施"
+    },
+    "lead": {
+      "ja": "雨の日や暑さ寒さの厳しい日に使いやすい、渋谷・恵比寿・表参道の屋内スポットです。駅直結の施設を先に、見る・遊ぶ場所のある施設を中心に選びました。",
+      "en": "Indoor spots in Shibuya, Ebisu and Omotesando for rain or extreme heat and cold. Places connected directly to a station come first.",
+      "zh": "适合雨天或酷暑严寒日子的涩谷、惠比寿、表参道室内景点，优先介绍与车站直接相连的设施。"
+    },
+    "stops": [
+      {
+        "place_id": "shibuya-hikarie",
+        "note": {
+          "ja": "渋谷駅直結。ショップとレストランのほか、8階の「8/」や9階ヒカリエホールの展示・イベントも館内で完結します。",
+          "en": "Directly connected to Shibuya Station. Shops, restaurants, and exhibitions at 8/ and Hikarie Hall, all under one roof.",
+          "zh": "与涩谷站直接相连。购物、餐饮以及8楼「8/」、9楼Hikarie Hall的展览活动均可在馆内完成。"
+        }
+      },
+      {
+        "place_id": "shibuya-stream",
+        "note": {
+          "ja": "渋谷駅C2出口直結。飲食店が中心で、雨を避けて食事をとりたいときに便利です。",
+          "en": "Directly connected to exit C2 of Shibuya Station. Mostly restaurants, so it is handy for a meal out of the rain.",
+          "zh": "与涩谷站C2出口直接相连，以餐饮店为主，方便避雨用餐。"
+        }
+      },
+      {
+        "place_id": "atre-ebisu",
+        "note": {
+          "ja": "JR恵比寿駅直結の駅ビル。本館6階にレストランフロアがあります。",
+          "en": "The station building connected to JR Ebisu Station, with a restaurant floor on 6F of the main building.",
+          "zh": "与JR惠比寿站直接相连的车站大楼，本馆6楼为餐厅楼层。"
+        }
+      },
+      {
+        "place_id": "shibuya-parco",
+        "note": {
+          "ja": "ギャラリーやPOP UPスペースが多く、買い物をしなくても見て回れます。",
+          "en": "Many galleries and pop-up spaces, enjoyable even without shopping.",
+          "zh": "画廊和快闪空间众多，不购物也能逛得尽兴。"
+        }
+      },
+      {
+        "place_id": "tower-records-shibuya",
+        "note": {
+          "ja": "ビル1棟の大型CDショップ。インストアライブやPOP UPが開かれる日もあります。",
+          "en": "A large multi-floor music store that also hosts in-store shows and pop-ups.",
+          "zh": "大型CD商店，有时会举办店内演出和快闪店。"
+        }
+      },
+      {
+        "place_id": "topmuseum",
+        "note": {
+          "ja": "写真・映像専門の美術館。企画展に加え、1階ホールで映画の上映も行われます。月曜休館です。",
+          "en": "A photography and moving-image museum with exhibitions and screenings in the 1F hall. Closed Mondays.",
+          "zh": "摄影・影像专业美术馆，除企划展外，1楼大厅也放映影片。周一休馆。"
+        }
+      },
+      {
+        "place_id": "omotesando-hills",
+        "note": {
+          "ja": "表参道沿いの商業施設。吹き抜けのまわりを巡りながら、ショップやレストランを見て回れます。",
+          "en": "A shopping complex on Omotesando where you can circle the atrium past shops and restaurants.",
+          "zh": "表参道沿线的商业设施，可环绕挑空空间逛商店和餐厅。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "date",
+    "kind": "spot",
+    "label": {
+      "ja": "デートスポット",
+      "en": "Date Spots",
+      "zh": "约会景点"
+    },
+    "title": {
+      "ja": "渋谷・表参道・恵比寿のデートスポット6選｜夜景・美術館・スイーツ",
+      "en": "6 Date Spots in Shibuya, Omotesando & Ebisu",
+      "zh": "涩谷・表参道・惠比寿约会景点6选｜夜景・美术馆・甜品"
+    },
+    "lead": {
+      "ja": "夜景、美術館、書店、スイーツと、過ごし方の違うデートスポットを渋谷・表参道・恵比寿・代官山から選びました。同じエリアのスポットを組み合わせると移動が少なく済みます。",
+      "en": "Date spots with different moods across Shibuya, Omotesando, Ebisu and Daikanyama: night views, a museum, a bookstore and sweets. Combine places in the same area to keep walking short.",
+      "zh": "从涩谷、表参道、惠比寿、代官山精选风格各异的约会地点：夜景、美术馆、书店与甜品。组合同一地区的景点可减少移动。"
+    },
+    "stops": [
+      {
+        "place_id": "shibuya-sky",
+        "note": {
+          "ja": "地上約229mの屋上から360°の眺望を楽しめます。夕暮れどきは人気が高いため、早めのチケット購入がおすすめです。悪天候時は屋上が閉鎖されることがあります。",
+          "en": "360-degree views from about 229 m up. Sunset is popular, so buy tickets early. The rooftop may close in bad weather.",
+          "zh": "可在约229米高的屋顶欣赏360°景观。黄昏时段很受欢迎，建议提早购票。恶劣天气时屋顶可能关闭。"
+        }
+      },
+      {
+        "place_id": "ebisu-garden-place",
+        "note": {
+          "ja": "広場を中心にレストランや映画館、美術館が集まり、1か所でゆっくり過ごせます。",
+          "en": "Restaurants, a cinema and a museum gather around a plaza, so you can spend unhurried time in one place.",
+          "zh": "以广场为中心汇集餐厅、影院和美术馆，可在一处悠闲度过。"
+        }
+      },
+      {
+        "place_id": "topmuseum",
+        "note": {
+          "ja": "ガーデンプレイス内の写真・映像専門の美術館。木・金曜は20時まで開いており、仕事帰りにも寄れます。",
+          "en": "The photography museum inside Garden Place. Open until 20:00 on Thursdays and Fridays, so it works after work too.",
+          "zh": "Garden Place内的摄影・影像美术馆，周四・周五开放至20点，下班后也可前往。"
+        }
+      },
+      {
+        "place_id": "daikanyama-tsutaya",
+        "note": {
+          "ja": "本や音楽、雑貨を見ながら会話が続く、大人向けの書店です。",
+          "en": "A relaxed bookstore where books, music and goods keep the conversation going.",
+          "zh": "可一边翻看书籍、音乐和杂货一边聊天的书店，氛围成熟。"
+        }
+      },
+      {
+        "place_id": "omotesando-hills",
+        "note": {
+          "ja": "ケヤキ並木の散歩とあわせて立ち寄れます。冬は表参道のイルミネーションも楽しめます。",
+          "en": "Combine it with a stroll along the zelkova avenue, which is illuminated in winter.",
+          "zh": "可与榉树林荫道散步结合，冬季还能欣赏表参道灯饰。"
+        }
+      },
+      {
+        "place_id": "pierre-herme-aoyama",
+        "note": {
+          "ja": "2階の「Heaven」でデザートを味わえます。1階のマカロンは手土産にも向きます。",
+          "en": "Enjoy desserts at Heaven on the 2nd floor. Macarons from the 1st floor make a good gift.",
+          "zh": "可在2楼「Heaven」品尝甜点，1楼的马卡龙适合作为礼物。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "night",
+    "kind": "spot",
+    "label": {
+      "ja": "夜に楽しめるスポット",
+      "en": "Things to Do at Night",
+      "zh": "夜间景点"
+    },
+    "title": {
+      "ja": "渋谷の夜に楽しめるスポット6選｜夜景・横丁・ライブハウス",
+      "en": "6 Things to Do in Shibuya at Night: Views, Yokocho & Live Music",
+      "zh": "涩谷夜间景点6选｜夜景・横丁・Live House"
+    },
+    "lead": {
+      "ja": "日が暮れてから楽しめる渋谷・恵比寿のスポットをまとめました。夜景、横丁でのはしご酒、ライブ、夜カフェと、過ごし方に合わせて選べます。",
+      "en": "Places in Shibuya and Ebisu to enjoy after dark: night views, bar-hopping in alleys, live music and late coffee or cocktails.",
+      "zh": "汇总涩谷、惠比寿入夜后可享受的景点：夜景、横丁小酌、现场演出和夜间咖啡，可按喜好选择。"
+    },
+    "stops": [
+      {
+        "place_id": "shibuya-sky",
+        "note": {
+          "ja": "22:30まで営業する展望施設。最終入場は21:20なので、夕食後に向かう場合は時間に注意が必要です。",
+          "en": "An observation deck open until 22:30. Last entry is 21:20, so watch the time if you go after dinner.",
+          "zh": "营业至22:30的展望设施。最终入场为21:20，晚餐后前往请注意时间。"
+        }
+      },
+      {
+        "place_id": "shibuya-nonbei-yokocho",
+        "note": {
+          "ja": "線路沿いに小さな飲み屋が並ぶ横丁。席数の少ない店が多いため、少人数で訪れるのに向きます。",
+          "en": "An alley of tiny bars along the railway tracks. Most have few seats, so go in a small group.",
+          "zh": "铁路沿线小酒馆林立的横丁。多数店铺座位较少，适合少人数前往。"
+        }
+      },
+      {
+        "place_id": "ebisu-yokocho",
+        "note": {
+          "ja": "恵比寿駅東口から徒歩2分。居酒屋やバーが集まり、はしご酒を楽しめます。",
+          "en": "Two minutes from Ebisu Station's east exit, with izakaya and bars gathered for bar-hopping.",
+          "zh": "惠比寿站东口步行2分钟，汇集居酒屋和酒吧，适合轮番小酌。"
+        }
+      },
+      {
+        "place_id": "fuglen-tokyo",
+        "note": {
+          "ja": "昼はコーヒー、夜はカクテルバーになる店。北欧ヴィンテージ家具に囲まれて過ごせます。",
+          "en": "Coffee by day, cocktail bar by night, furnished with Scandinavian vintage pieces.",
+          "zh": "白天是咖啡店，夜晚变身鸡尾酒吧，店内摆放北欧复古家具。"
+        }
+      },
+      {
+        "place_id": "spotify-o-east",
+        "note": {
+          "ja": "道玄坂のライブハウス。周辺にもO-WESTやduo MUSIC EXCHANGEなどの会場が集まっています。",
+          "en": "A live venue on Dogenzaka, surrounded by others such as O-WEST and duo MUSIC EXCHANGE.",
+          "zh": "道玄坂的Live House，周边还聚集O-WEST、duo MUSIC EXCHANGE等场馆。"
+        }
+      },
+      {
+        "place_id": "shibuya-hikarie",
+        "note": {
+          "ja": "カフェ&レストランは23時まで。駅直結なので、帰る前の食事にも使いやすい施設です。",
+          "en": "Cafes and restaurants are open until 23:00. It is connected to the station, handy for a last meal before heading home.",
+          "zh": "咖啡馆和餐厅营业至23点，与车站直接相连，适合回家前用餐。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "late-night-food",
+    "kind": "spot",
+    "label": {
+      "ja": "深夜ごはん",
+      "en": "Late-Night Food",
+      "zh": "深夜美食"
+    },
+    "title": {
+      "ja": "渋谷・恵比寿の深夜ごはん｜24時間営業・翌5時までのラーメンと横丁",
+      "en": "Late-Night Food in Shibuya & Ebisu: 24-Hour Ramen & Yokocho",
+      "zh": "涩谷・惠比寿深夜美食｜24小时营业・营业至清晨5点的拉面与横丁"
+    },
+    "lead": {
+      "ja": "終電前後やライブの帰りに寄れる、渋谷・恵比寿の深夜営業の店をまとめました。24時間営業と翌5時まで営業のラーメン店を先に、夜の横丁もあわせて紹介します。",
+      "en": "Places to eat late in Shibuya and Ebisu, around the last train or after a show: ramen open 24 hours or until 5:00, plus night-time yokocho alleys.",
+      "zh": "汇总涩谷、惠比寿可在末班车前后或演出后前往的深夜店铺：24小时营业或营业至清晨5点的拉面店，以及夜晚的横丁。"
+    },
+    "stops": [
+      {
+        "place_id": "ichiran-shibuya",
+        "note": {
+          "ja": "24時間営業のとんこつラーメン店。仕切りのあるカウンター席で、深夜の一人ごはんにも入りやすい店です。渋谷駅ハチ公口から徒歩3分。",
+          "en": "Tonkotsu ramen open 24 hours. Partitioned counter seats make it easy to eat alone late at night. Three minutes from the Hachiko exit.",
+          "zh": "24小时营业的豚骨拉面店，隔板式吧台座位，深夜一人用餐也很自在。距涩谷站八公口步行3分钟。"
+        }
+      },
+      {
+        "place_id": "afuri-ebisu",
+        "note": {
+          "ja": "翌5時まで営業。柚子塩らーめんが看板で、飲んだ後の一杯にも向きます。スープがなくなり次第閉店します。",
+          "en": "Open until 5:00. Known for yuzu shio ramen, good after drinks. Closes early if the soup runs out.",
+          "zh": "营业至次日5点，以柚子盐拉面闻名，适合酒后来一碗。汤售完即打烊。"
+        }
+      },
+      {
+        "place_id": "afuri-shibuya-dogenzaka",
+        "note": {
+          "ja": "金・土曜は翌5時まで営業。日〜木曜は23時までなので、平日の深夜は恵比寿店か一蘭が候補になります。",
+          "en": "Open until 5:00 on Fridays and Saturdays. It closes at 23:00 from Sunday to Thursday, so try the Ebisu shop or Ichiran then.",
+          "zh": "周五・周六营业至次日5点。周日至周四营业至23点，平日深夜可选择惠比寿店或一兰。"
+        }
+      },
+      {
+        "place_id": "ebisu-yokocho",
+        "note": {
+          "ja": "恵比寿駅近くの飲食店街。営業時間は店ごとに異なるため、遅い時間は各店で確認してください。",
+          "en": "A cluster of eateries near Ebisu Station. Hours vary by shop, so check with each one late at night.",
+          "zh": "惠比寿站附近的餐饮街，营业时间因店而异，较晚时请向各店确认。"
+        }
+      },
+      {
+        "place_id": "shibuya-nonbei-yokocho",
+        "note": {
+          "ja": "渋谷駅近くの小さな飲み屋街。営業時間や席料は店によって異なります。",
+          "en": "A small cluster of bars near Shibuya Station. Hours and cover charges vary by bar.",
+          "zh": "涩谷站附近的小酒馆街，营业时间和座位费因店而异。"
+        }
+      }
+    ]
+  }
+]

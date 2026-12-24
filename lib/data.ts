@@ -1,5 +1,6 @@
 import placesJson from "@/data/places.json"
 import contentsJson from "@/data/contents.json"
+import guidesJson from "@/data/guides.json"
 import festivalsJson from "@/data/festivals.json"
 import hotelsJson from "@/data/hotels.json"
 import sourcesJson from "@/data/sources.json"
@@ -28,6 +29,7 @@ import type {
   Content,
   Festival,
   GourmetGenre,
+  Guide,
   Hotel,
   Place,
   PlaceType,
@@ -40,6 +42,7 @@ export const places = placesJson as Place[]
 export const contents = contentsJson as Content[]
 export const sources = sourcesJson as Source[]
 export const festivals = festivalsJson as Festival[]
+export const guides = guidesJson as Guide[]
 export const hotels = hotelsJson as Hotel[]
 
 // 渋谷周辺の狭い範囲なので緯度経度の差の二乗和で近似した距離
@@ -50,6 +53,32 @@ const squaredDistance = (
 ): number =>
   (other.latitude - latitude) ** 2 +
   ((other.longitude - longitude) * Math.cos((latitude * Math.PI) / 180)) ** 2
+
+// 2施設間の直線距離(m)。緯度1度を約111kmとして計算し100m単位に丸める。座標が無ければ undefined
+export const getDistance = (a: Place, b: Place): number | undefined => {
+  if (
+    a.latitude == null ||
+    a.longitude == null ||
+    b.latitude == null ||
+    b.longitude == null
+  )
+    return undefined
+  const degrees = Math.sqrt(
+    squaredDistance(a.latitude, a.longitude, {
+      latitude: b.latitude,
+      longitude: b.longitude,
+    })
+  )
+  return Math.max(100, Math.round((degrees * 111000) / 100) * 100)
+}
+
+export const getGuide = (id: string): Guide | undefined =>
+  guides.find((guide) => guide.id === id)
+
+export const getGuidesByPlace = (placeId: string): Guide[] =>
+  guides.filter((guide) =>
+    guide.stops.some((stop) => stop.place_id === placeId)
+  )
 
 export const getNearbyHotels = (
   latitude: number,

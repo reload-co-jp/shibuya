@@ -195,6 +195,12 @@ const ja = {
     official: "公式情報を見る →",
     related: "関連する渋谷の情報",
   },
+  share: {
+    heading: "この記事をシェア",
+    copy: "リンクをコピー",
+    copied: "コピーしました",
+    copyFailed: "コピーできませんでした",
+  },
   place: {
     listTitle:
       "渋谷の観光スポット・施設情報｜商業施設・ホール・公園・神社｜渋谷ライブ",
@@ -445,6 +451,12 @@ const en: Dictionary = {
     categoryLink: (category) => `All ${category} in Shibuya →`,
     official: "Official information →",
     related: "Related in Shibuya",
+  },
+  share: {
+    heading: "Share this article",
+    copy: "Copy link",
+    copied: "Copied",
+    copyFailed: "Couldn't copy",
   },
   place: {
     listTitle:
@@ -763,6 +775,12 @@ const zh: Dictionary = {
     categoryLink: (category) => `涩谷${category}信息一览 →`,
     official: "查看官方信息 →",
     related: "涩谷相关信息",
+  },
+  share: {
+    heading: "分享这篇文章",
+    copy: "复制链接",
+    copied: "已复制",
+    copyFailed: "复制失败",
   },
   place: {
     listTitle: "涩谷观光景点・设施信息｜商业设施・演出厅・公园・神社｜涩谷Live",

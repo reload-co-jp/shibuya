@@ -1,10 +1,10 @@
 import { Metadata } from "next"
 import Link from "next/link"
 import { FC, Fragment } from "react"
-import { Breadcrumbs } from "@/components/elements/breadcrumbs"
+import { Breadcrumbs, LinkList } from "@/components/elements/breadcrumbs"
 import { formatContentPeriod, Section } from "@/components/elements/content"
 import { EventNavigation } from "@/components/elements/event-hub"
-import { festivals, getNextFestivalEvent } from "@/lib/data"
+import { festivals, getNextFestivalEvent, getSeasons } from "@/lib/data"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 
 const path = "/festivals/"
@@ -90,6 +90,14 @@ const Page: FC = async () => {
             </ol>
           </Fragment>
         ))}
+      </Section>
+      <Section eyebrow="BY SEASON" title={t.season.heading}>
+        <LinkList
+          links={getSeasons().map((season) => ({
+            name: t.season.pages[season].label,
+            href: `/season/${season}/`,
+          }))}
+        />
       </Section>
       <EventNavigation current={path} />
     </>

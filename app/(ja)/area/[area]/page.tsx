@@ -1,8 +1,9 @@
 import { Metadata } from "next"
 import { FC } from "react"
-import { Breadcrumbs } from "@/components/elements/breadcrumbs"
+import { Breadcrumbs, LinkList } from "@/components/elements/breadcrumbs"
 import { ContentList, Section } from "@/components/elements/content"
 import { EventNavigation } from "@/components/elements/event-hub"
+import { areaGroupLinks } from "@/components/elements/status-sections"
 import { PlaceList } from "@/components/elements/place-list"
 import { getContentsByArea, getPlacesByArea } from "@/lib/data"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
@@ -46,6 +47,7 @@ const Page: FC<{ params: Promise<{ area: Area }> }> = async ({ params }) => {
   const name = t.areas[area]
   const contents = getContentsByArea(area)
   const places = getPlacesByArea(area)
+  const groupLinks = areaGroupLinks(locale, (page) => page.area === area)
   return (
     <>
       <Breadcrumbs
@@ -54,11 +56,17 @@ const Page: FC<{ params: Promise<{ area: Area }> }> = async ({ params }) => {
           { name, href: `/area/${area}/` },
         ]}
       />
+      {/* 一覧が長いため、ジャンル別ページへのリンクは見出し直後に置く */}
       <Section
         description={t.area.description(name, contents.length)}
         level={1}
         title={t.area.title(name)}
       >
+        {groupLinks.length > 0 && (
+          <div style={{ margin: "0 0 2rem" }}>
+            <LinkList links={groupLinks} />
+          </div>
+        )}
         <ContentList contents={contents} />
       </Section>
       {places.length > 0 && (

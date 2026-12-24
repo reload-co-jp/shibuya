@@ -2,12 +2,15 @@ import { MetadataRoute } from "next"
 import {
   contents,
   getArchiveMonths,
+  getAreaGroupContents,
+  getAreaGroups,
   getContentsByArea,
   getContentsByCategory,
   getContentsByPlace,
   getGourmetPlaces,
   getLatestContents,
   getPlacesByType,
+  getSeasons,
   getThemeEvents,
   isTranslated,
   places,
@@ -62,6 +65,10 @@ const pages = (): Page[] => [
   ...(Object.keys(THEMES) as Theme[])
     .filter((theme) => getThemeEvents(theme).length > 0)
     .map((theme) => ({ url: `/theme/${theme}/`, lastModified: buildTime })),
+  ...getSeasons().map((season) => ({
+    url: `/season/${season}/`,
+    lastModified: buildTime,
+  })),
   ...getArchiveMonths().map(({ year, month }) => ({
     url: `/events/${year}/${month}/`,
   })),
@@ -71,6 +78,9 @@ const pages = (): Page[] => [
   ...listPage("/area/", getLatestContents()),
   ...(Object.keys(AREAS) as Area[]).flatMap((area) =>
     listPage(`/area/${area}/`, getContentsByArea(area))
+  ),
+  ...getAreaGroups().flatMap(({ area, group }) =>
+    listPage(`/area/${area}/${group}/`, getAreaGroupContents(area, group))
   ),
   { url: "/place/", lastModified: latestUpdate(places) },
   ...placeTypes.map((type) => ({

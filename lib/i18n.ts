@@ -1,6 +1,7 @@
 import { locale as localeParam } from "next/root-params"
 import {
   Area,
+  AreaGroup,
   AREAS,
   CATEGORIES,
   CATEGORY_DESCRIPTIONS,
@@ -130,6 +131,47 @@ const ja = {
         "渋谷で開催中・開催予定の夜のイベント・ライトアップ・夜公演をまとめています。イルミネーションや夜景を楽しめる催し、夜のライブ・公演など、夜の渋谷の楽しみ方を開催日順に掲載。",
     },
   },
+  season: {
+    heading: "季節から探す",
+    listName: (label: string) => `${label}イベント`,
+    pages: {
+      illumination: {
+        label: "イルミネーション",
+        title: (year: number) =>
+          `渋谷のイルミネーション${year}｜表参道・恵比寿・代々木の開催期間・会場`,
+        description:
+          "渋谷・表参道・恵比寿・代々木・原宿のイルミネーションをまとめています。開催期間と会場を一覧で比べられ、終了したものは区別して掲載。点灯時間は各記事と公式情報で確認できます。",
+      },
+      christmas: {
+        label: "クリスマス",
+        title: (year: number) =>
+          `渋谷のクリスマスイベント${year}｜マーケット・ツリー・限定メニュー`,
+        description:
+          "渋谷・原宿・表参道・恵比寿のクリスマスイベントをまとめています。クリスマスツリーやマーケット、コンサート、POP UP、カフェ・レストランの限定メニューを開催期間・会場つきで掲載。",
+      },
+      "new-year": {
+        label: "年末年始・お正月",
+        title: (year: number) =>
+          `渋谷の年末年始・お正月イベント${year}｜カウントダウン・新春企画`,
+        description:
+          "渋谷・原宿・表参道・恵比寿の年末年始・お正月のイベントをまとめています。大晦日のカウントダウン、新春の催し、ニューイヤーコンサートなどを開催日・会場つきで掲載。",
+      },
+      valentine: {
+        label: "バレンタイン",
+        title: (year: number) =>
+          `渋谷のバレンタイン${year}｜チョコレート・フェア・限定スイーツ`,
+        description:
+          "渋谷・原宿・表参道・恵比寿のバレンタインの催しをまとめています。商業施設のフェアや期間限定ショップなどを開催期間・会場つきで掲載。",
+      },
+      sakura: {
+        label: "お花見・桜",
+        title: (year: number) =>
+          `渋谷のお花見・桜イベント${year}｜開催期間・会場`,
+        description:
+          "渋谷・代々木・恵比寿・代官山のお花見や桜にまつわる催しをまとめています。開催期間・会場つきで掲載し、終了したものは区別しています。",
+      },
+    },
+  },
   hub: {
     byPeriod: "期間から探す",
     byGenre: "ジャンルから探す",
@@ -257,6 +299,25 @@ const ja = {
   },
   areas: AREAS as Record<Area, string>,
   area: {
+    byGroup: (area: string) => `${area}のジャンルから探す`,
+    groups: {
+      event: "イベント",
+      popup: "ポップアップ",
+      exhibition: "展示・アート",
+      live: "ライブ・公演",
+      opening: "新店舗",
+    } as Record<AreaGroup, string>,
+    groupLabel: (area: string, group: string) => `${area}の${group}`,
+    groupTitles: {
+      event: (area: string) => `${area}のイベント情報｜開催中・開催予定`,
+      popup: (area: string) =>
+        `${area}のポップアップストア（POP UP）・期間限定ショップ`,
+      exhibition: (area: string) => `${area}の展示会・展覧会・アート情報`,
+      live: (area: string) => `${area}のライブ・コンサート・公演情報`,
+      opening: (area: string) => `${area}の新店舗・新規オープン・リニューアル`,
+    } as Record<AreaGroup, (area: string) => string>,
+    groupDescription: (area: string, group: string, count: number) =>
+      `${area}エリアの${group}情報${count}件を、日程・会場がわかる一覧で掲載。毎日更新。`,
     title: (area: string) => `${area}のイベント・新店舗・地域ニュース`,
     description: (area: string, count: number) =>
       `${area}エリアのイベント・新店舗・地域ニュースなど${count}件を公開日順に掲載。`,
@@ -381,6 +442,46 @@ const en: Dictionary = {
       title: "Shibuya at Night: Evening Events & Illuminations",
       description:
         "Evening events, illuminations and night performances ongoing or coming up in Shibuya, listed by date.",
+    },
+  },
+  season: {
+    heading: "Browse by Season",
+    listName: (label) => `${label} Events`,
+    pages: {
+      illumination: {
+        label: "Illuminations",
+        title: (year: number) =>
+          `Shibuya Illuminations ${year}: Dates & Venues`,
+        description:
+          "Winter illuminations in Shibuya, Omotesando, Ebisu, Yoyogi and Harajuku, with dates and venues. Ended displays are listed separately; check each article and the official information for lighting hours.",
+      },
+      christmas: {
+        label: "Christmas",
+        title: (year: number) =>
+          `Christmas in Shibuya ${year}: Events, Markets & Trees`,
+        description:
+          "Christmas events in Shibuya, Harajuku, Omotesando and Ebisu, with dates and venues: trees, markets, concerts, pop-ups and limited menus.",
+      },
+      "new-year": {
+        label: "New Year",
+        title: (year: number) =>
+          `New Year in Shibuya ${year}: Countdown & New Year Events`,
+        description:
+          "Year-end and New Year events in Shibuya, Harajuku, Omotesando and Ebisu, with dates and venues: New Year's Eve countdowns, New Year celebrations and concerts.",
+      },
+      valentine: {
+        label: "Valentine's Day",
+        title: (year: number) =>
+          `Valentine's Day in Shibuya ${year}: Chocolate & Fairs`,
+        description:
+          "Valentine's Day fairs, limited-time shops and other events in Shibuya, Harajuku, Omotesando and Ebisu, with dates and venues.",
+      },
+      sakura: {
+        label: "Cherry Blossoms",
+        title: (year: number) => `Cherry Blossom Events in Shibuya ${year}`,
+        description:
+          "Cherry blossom viewing and spring blossom events in Shibuya, Yoyogi, Ebisu and Daikanyama, with dates and venues.",
+      },
     },
   },
   hub: {
@@ -580,6 +681,24 @@ const en: Dictionary = {
     sendagaya: "Sendagaya",
   },
   area: {
+    byGroup: (area) => `Browse ${area} by Genre`,
+    groups: {
+      event: "Events",
+      popup: "Pop-ups",
+      exhibition: "Exhibitions",
+      live: "Live Shows",
+      opening: "New Shops",
+    },
+    groupLabel: (area, group) => `${area} ${group}`,
+    groupTitles: {
+      event: (area) => `${area} Events: Now On & Coming Up`,
+      popup: (area) => `${area} Pop-up Stores & Limited-Time Shops`,
+      exhibition: (area) => `${area} Exhibitions & Art`,
+      live: (area) => `${area} Concerts, Live Shows & Theater`,
+      opening: (area) => `New Shops & Renewals in ${area}`,
+    },
+    groupDescription: (area, group, count) =>
+      `${group} in ${area}, Tokyo: ${count} listings with dates and venues, updated daily.`,
     title: (area) => `${area} Events, New Shops & Local News`,
     description: (area, count) =>
       `${count} listings of events, new shops and local news in the ${area} area, sorted by publication date.`,
@@ -713,6 +832,44 @@ const zh: Dictionary = {
       title: "涩谷夜间活动・灯光秀信息",
       description:
         "汇总涩谷正在举办和即将举办的夜间活动、灯光秀和夜场演出，按日期排列。",
+    },
+  },
+  season: {
+    heading: "按季节查找",
+    listName: (label) => `${label}活动`,
+    pages: {
+      illumination: {
+        label: "灯饰",
+        title: (year: number) =>
+          `涩谷灯饰${year}｜表参道・惠比寿・代代木的日期与会场`,
+        description:
+          "汇总涩谷、表参道、惠比寿、代代木、原宿的冬季灯饰，介绍举办期间与会场，已结束的单独列出。亮灯时间请查看各篇文章及官方信息。",
+      },
+      christmas: {
+        label: "圣诞节",
+        title: (year: number) => `涩谷圣诞活动${year}｜集市・圣诞树・限定菜单`,
+        description:
+          "汇总涩谷、原宿、表参道、惠比寿的圣诞活动，包括圣诞树、集市、音乐会、快闪店及餐饮限定菜单，附举办期间与会场。",
+      },
+      "new-year": {
+        label: "跨年・新年",
+        title: (year: number) => `涩谷跨年・新年活动${year}｜倒计时・新春活动`,
+        description:
+          "汇总涩谷、原宿、表参道、惠比寿的跨年与新年活动，包括除夕倒计时、新春活动和新年音乐会，附举办日期与会场。",
+      },
+      valentine: {
+        label: "情人节",
+        title: (year: number) =>
+          `涩谷情人节${year}｜巧克力・主题活动・限定甜点`,
+        description:
+          "汇总涩谷、原宿、表参道、惠比寿的情人节活动，包括商业设施的主题活动和期间限定店，附举办期间与会场。",
+      },
+      sakura: {
+        label: "赏樱",
+        title: (year: number) => `涩谷赏樱・樱花活动${year}｜日期与会场`,
+        description:
+          "汇总涩谷、代代木、惠比寿、代官山的赏樱及樱花相关活动，附举办期间与会场，已结束的单独列出。",
+      },
     },
   },
   hub: {
@@ -902,6 +1059,24 @@ const zh: Dictionary = {
     sendagaya: "千驮谷",
   },
   area: {
+    byGroup: (area) => `按类别查找${area}信息`,
+    groups: {
+      event: "活动",
+      popup: "快闪店",
+      exhibition: "展览・艺术",
+      live: "现场・演出",
+      opening: "新店",
+    },
+    groupLabel: (area, group) => `${area}${group}`,
+    groupTitles: {
+      event: (area) => `${area}活动信息｜正在举办・即将举办`,
+      popup: (area) => `${area}快闪店（POP UP）・期间限定店`,
+      exhibition: (area) => `${area}展览・艺术信息`,
+      live: (area) => `${area}现场・音乐会・演出信息`,
+      opening: (area) => `${area}新店开业・重新装修信息`,
+    },
+    groupDescription: (area, group, count) =>
+      `${area}地区的${group}信息共${count}条，附日期与会场，每日更新。`,
     title: (area) => `${area}的活动・新店・地区新闻`,
     description: (area, count) =>
       `按发布日期介绍${area}地区的活动、新店及地区新闻等共${count}条信息。`,

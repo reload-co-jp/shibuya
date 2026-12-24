@@ -14,9 +14,16 @@ import {
   weekendPeriod,
 } from "./date"
 import type { Locale } from "./i18n-config"
-import { GOURMET_GENRES, PLACE_TYPES } from "./types"
+import {
+  AREA_GROUPS,
+  AREAS,
+  GOURMET_GENRES,
+  PLACE_TYPES,
+  SEASONS,
+} from "./types"
 import type {
   Area,
+  AreaGroup,
   Category,
   Content,
   Festival,
@@ -24,6 +31,7 @@ import type {
   Hotel,
   Place,
   PlaceType,
+  Season,
   Source,
   Theme,
 } from "./types"
@@ -345,13 +353,9 @@ export const getArchiveMonths = (): { year: string; month: string }[] => {
     )
 }
 
-// イベント系カテゴリページ用: 開催中(終了が近い順)・開催予定(開始が近い順)・終了(新しい順)・日付なしに分類
-export const getCategoryContentsByStatus = (
-  category: Category,
-  now = new Date()
-) => {
+// 一覧ページ用: 開催中(終了が近い順)・開催予定(開始が近い順)・終了(新しい順)・日付なしに分類
+export const groupByStatus = (items: Content[], now = new Date()) => {
   const today = jstDateString(now)
-  const items = contents.filter((content) => content.category === category)
   const dated = items.filter((content) => content.start_at)
   return {
     ongoing: dated
@@ -376,21 +380,83 @@ export const getCategoryContentsByStatus = (
   }
 }
 
-// カテゴリの記事を扱う施設(記事数の多い順)。カテゴリページの「施設から探す」用
-export const getCategoryPlaces = (
+export const getCategoryContentsByStatus = (
   category: Category,
-  minCount = 1
-): Place[] => {
-  const items = contents.filter((content) => content.category === category)
-  return places
+  now = new Date()
+) =>
+  groupByStatus(
+    contents.filter((content) => content.category === category),
+    now
+  )
+
+// 記事群が扱う施設(記事数の多い順)。一覧ページの「施設から探す」用
+export const getPlacesOf = (items: Content[]): Place[] =>
+  places
     .map((place) => ({
       place,
       count: items.filter((content) => isAboutPlace(content, place.id)).length,
     }))
-    .filter(({ count }) => count >= minCount)
+    .filter(({ count }) => count > 0)
     .sort((a, b) => b.count - a.count)
     .map(({ place }) => place)
+
+export const getCategoryPlaces = (category: Category): Place[] =>
+  getPlacesOf(contents.filter((content) => content.category === category))
+
+// 薄いページを作らないためのしきい値。終了した記事も数えるので、一度公開したURLは消えない
+export const SEASON_MIN_CONTENTS = 3
+export const AREA_GROUP_MIN_CONTENTS = 5
+
+const seasonDate = (content: Content): string =>
+  content.start_at ?? content.published_at
+
+export const getSeasonContents = (season: Season): Content[] => {
+  const { keyword, months } = SEASONS[season]
+  return sortByLatest(
+    contents.filter(
+      (content) =>
+        keyword.test(content.title + content.summary) &&
+        (months as readonly number[]).includes(
+          Number(seasonDate(content).slice(5, 7))
+        )
+    )
+  )
 }
+
+export const getSeasons = (): Season[] =>
+  (Object.keys(SEASONS) as Season[]).filter(
+    (season) => getSeasonContents(season).length >= SEASON_MIN_CONTENTS
+  )
+
+// 見出しに出す年。年をまたぐ年末年始は12月開始分を翌年として扱う
+export const getSeasonYear = (season: Season): number =>
+  Math.max(
+    ...getSeasonContents(season).map((content) => {
+      const [year, month] = seasonDate(content).split("-").map(Number)
+      return season === "new-year" && month === 12 ? year + 1 : year
+    })
+  )
+
+export const getAreaGroupContents = (area: Area, group: AreaGroup): Content[] =>
+  getContentsByArea(area).filter((content) =>
+    (AREA_GROUPS[group] as Category[]).includes(content.category)
+  )
+
+// 「渋谷」は /events/ や /category/〇〇/ と検索意図が重複するため対象外
+export const getAreaGroups = (): { area: Area; group: AreaGroup }[] =>
+  (Object.keys(AREAS) as Area[])
+    .filter((area) => area !== "shibuya")
+    .flatMap((area) =>
+      (Object.keys(AREA_GROUPS) as AreaGroup[])
+        .filter(
+          (group) =>
+            // 「イベント」がほぼPOP UPだけのエリアは /popup/ と重複するため、POP UP以外で数える
+            getAreaGroupContents(area, group).filter(
+              (content) => group !== "event" || content.category !== "popup"
+            ).length >= AREA_GROUP_MIN_CONTENTS
+        )
+        .map((group) => ({ area, group }))
+    )
 
 // 施設に関連する記事のカテゴリ(記事数の多い順)。施設ページからカテゴリページへの内部リンク用
 export const getPlaceCategories = (placeId: string): Category[] => {

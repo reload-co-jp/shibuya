@@ -21,6 +21,13 @@ import {
   getCategoryContentsByStatus,
   getCategoryPlaces,
   getPlaceCategories,
+  getSeasons,
+  getSeasonContents,
+  getSeasonYear,
+  getAreaGroups,
+  getAreaGroupContents,
+  SEASON_MIN_CONTENTS,
+  AREA_GROUP_MIN_CONTENTS,
   places,
 } from "./data"
 
@@ -235,5 +242,39 @@ describe("data", () => {
   it("getPlaceCategories は施設の記事のカテゴリを返す", () => {
     expect(getPlaceCategories("miyashita-park")).toContain("popup")
     expect(getPlaceCategories("unknown")).toEqual([])
+  })
+
+  it("getSeasonContents はキーワードと時期の両方に合う記事のみ返す", () => {
+    const ids = getSeasonContents("illumination").map((content) => content.id)
+    // 25: 表参道 ディオール イルミネーション、29: 日付なしのまとめ記事
+    expect(ids).toContain(25)
+    expect(ids).toContain(29)
+    expect(ids).not.toContain(344)
+    expect(getSeasonContents("new-year").map((c) => c.id)).toContain(344)
+  })
+
+  it("getSeasons はしきい値以上の季節のみ、年末年始は翌年表記", () => {
+    for (const season of getSeasons()) {
+      expect(getSeasonContents(season).length).toBeGreaterThanOrEqual(
+        SEASON_MIN_CONTENTS
+      )
+    }
+    expect(getSeasons()).toContain("christmas")
+    expect(getSeasonYear("new-year")).toBeGreaterThanOrEqual(2027)
+  })
+
+  it("getAreaGroups は渋谷を除き、しきい値以上の組み合わせのみ返す", () => {
+    const groups = getAreaGroups()
+    expect(groups).toContainEqual({ area: "harajuku", group: "popup" })
+    expect(groups.some(({ area }) => area === "shibuya")).toBe(false)
+    for (const { area } of groups.filter(({ group }) => group === "event"))
+      expect(
+        getAreaGroupContents(area, "event").some((c) => c.category !== "popup")
+      ).toBe(true)
+    for (const { area, group } of groups) {
+      const items = getAreaGroupContents(area, group)
+      expect(items.length).toBeGreaterThanOrEqual(AREA_GROUP_MIN_CONTENTS)
+      expect(items.every((content) => content.area === area)).toBe(true)
+    }
   })
 })

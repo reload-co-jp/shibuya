@@ -10,7 +10,10 @@ import { ContentList, Section } from "@/components/elements/content"
 import {
   getCategoryCount,
   getEventsInPeriod,
+  getSeasonContents,
+  getSeasons,
   getThemeEvents,
+  isEnded,
   localizeContent,
 } from "@/lib/data"
 import {
@@ -197,6 +200,21 @@ export const EventNavigation: FC<{ current?: string }> = async ({
               name: t.themes[theme].label,
               href: `/theme/${theme}/`,
             }))
+            .concat(
+              // 季節ページは開催中・開催予定がある時期だけ出す
+              getSeasons()
+                .filter(
+                  (season) =>
+                    `/season/${season}/` !== current &&
+                    getSeasonContents(season).some(
+                      (content) => content.start_at && !isEnded(content)
+                    )
+                )
+                .map((season) => ({
+                  name: t.season.pages[season].label,
+                  href: `/season/${season}/`,
+                }))
+            )
             .concat(
               current === "/festivals/"
                 ? []

@@ -1,16 +1,13 @@
 import { Metadata } from "next"
 import { FC } from "react"
-import {
-  Breadcrumbs,
-  Crumb,
-  JsonLd,
-  LinkList,
-} from "@/components/elements/breadcrumbs"
+import { Breadcrumbs, Crumb, LinkList } from "@/components/elements/breadcrumbs"
 import { ContentList, Section } from "@/components/elements/content"
+import { EventNavigation } from "@/components/elements/event-hub"
 import {
-  EventNavigation,
-  itemListJsonLd,
-} from "@/components/elements/event-hub"
+  areaGroupLinks,
+  PLACE_LINK_LIMIT,
+  StatusSections,
+} from "@/components/elements/status-sections"
 import {
   getCategoryContentsByStatus,
   getCategoryCount,
@@ -20,10 +17,13 @@ import {
 } from "@/lib/data"
 import { jstDateString } from "@/lib/date"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
-import { CATEGORIES, Category, EVENT_CATEGORIES } from "@/lib/types"
-
-// 「施設から探す」に出す施設数の上限
-const PLACE_LINK_LIMIT = 12
+import {
+  AREA_GROUPS,
+  AreaGroup,
+  CATEGORIES,
+  Category,
+  EVENT_CATEGORIES,
+} from "@/lib/types"
 
 export const generateStaticParams = () =>
   Object.keys(CATEGORIES).map((category) => ({ category }))
@@ -76,6 +76,13 @@ const Page: FC<{ params: Promise<{ category: Category }> }> = async ({
       href: `/place/${place.id}/`,
     }))
   const name = t.categories[category]
+  // このカテゴリを含む、最も絞り込まれたエリア×ジャンルページへのリンク(例: 原宿のポップアップ)
+  const group = (Object.keys(AREA_GROUPS) as AreaGroup[]).findLast((key) =>
+    (AREA_GROUPS[key] as Category[]).includes(category)
+  )
+  const areaLinks = group
+    ? areaGroupLinks(locale, (page) => page.group === group)
+    : []
   // イベント系カテゴリは開催中・開催予定を優先し、終了したものは区別して下部に出す。
   // 静的exportのため分類はビルド時(JST)に確定し、毎日のスケジュールビルドで更新する
   const status = isEventCategory
@@ -84,16 +91,6 @@ const Page: FC<{ params: Promise<{ category: Category }> }> = async ({
   return (
     <>
       <Breadcrumbs items={crumbs} />
-      {status && (
-        <JsonLd
-          data={itemListJsonLd(
-            [...status.ongoing, ...status.upcoming].map(
-              (content) => content.id
-            ),
-            locale
-          )}
-        />
-      )}
       <Section
         description={
           status ? (
@@ -114,33 +111,7 @@ const Page: FC<{ params: Promise<{ category: Category }> }> = async ({
         title={t.categoryTitles[category]}
       >
         {status ? (
-          <>
-            {(status.ongoing.length > 0 || status.upcoming.length === 0) && (
-              <Section id="ongoing" title={t.category.ongoing(name)}>
-                <ContentList contents={status.ongoing} />
-              </Section>
-            )}
-            {status.upcoming.length > 0 && (
-              <Section id="upcoming" title={t.category.upcoming(name)}>
-                <ContentList contents={status.upcoming} />
-              </Section>
-            )}
-            {placeLinks.length > 0 && (
-              <Section title={t.category.byPlace}>
-                <LinkList links={placeLinks} />
-              </Section>
-            )}
-            {status.undated.length > 0 && (
-              <Section title={t.category.undated(name)}>
-                <ContentList contents={status.undated} />
-              </Section>
-            )}
-            {status.ended.length > 0 && (
-              <Section id="ended" title={t.category.ended(name)}>
-                <ContentList contents={status.ended} />
-              </Section>
-            )}
-          </>
+          <StatusSections name={name} placeLinks={placeLinks} status={status} />
         ) : (
           <>
             <ContentList contents={getContentsByCategory(category)} />
@@ -152,6 +123,11 @@ const Page: FC<{ params: Promise<{ category: Category }> }> = async ({
           </>
         )}
       </Section>
+      {areaLinks.length > 0 && (
+        <Section title={t.area.listHeading}>
+          <LinkList links={areaLinks} />
+        </Section>
+      )}
       <EventNavigation />
     </>
   )

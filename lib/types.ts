@@ -94,6 +94,33 @@ export const THEMES = {
 
 export type Theme = keyof typeof THEMES
 
+// 季節・行事の検索ニーズ別ページ(例: 渋谷 イルミネーション)。
+// 日本語のタイトル・概要が keyword に一致し、開始日(日付なしは公開日)が months の記事を集める
+export const SEASONS = {
+  illumination: { keyword: /イルミネーション/, months: [10, 11, 12] },
+  christmas: { keyword: /クリスマス|Xmas/i, months: [11, 12] },
+  "new-year": {
+    keyword:
+      /年末年始|年越し|大晦日|カウントダウン|初詣|正月|新春|元日|初売り|福袋|ニューイヤー/,
+    months: [12, 1],
+  },
+  valentine: { keyword: /バレンタイン/, months: [1, 2] },
+  sakura: { keyword: /花見|夜桜|桜まつり|桜祭り/, months: [3, 4] },
+} as const
+
+export type Season = keyof typeof SEASONS
+
+// エリア×ジャンルページ(例: 原宿 ポップアップ)の区分
+export const AREA_GROUPS = {
+  event: EVENT_CATEGORIES,
+  popup: ["popup"],
+  exhibition: ["exhibition"],
+  live: ["concert", "performance", "theater"],
+  opening: ["new_opening", "renewal"],
+} satisfies Record<string, Category[]>
+
+export type AreaGroup = keyof typeof AREA_GROUPS
+
 export const PLACE_TYPES = {
   store: "店舗",
   facility: "商業施設・施設",

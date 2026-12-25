@@ -1258,5 +1258,65 @@
     "url": "https://linecubeshibuya.com/event/18259",
     "reason": "ツアーの1公演",
     "date": "2026-12-24"
+  },
+  {
+    "url": "https://www.tokyu-plaza.com/harakado/event/detail/110?publish_begin=26-12-23&publish_end=27-01-03&hold_calendar=27-01-02~27-01-03",
+    "reason": "既存id=371と重複",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://www.tokyu-plaza.com/omokado/event/detail/50?publish_begin=26-12-23&publish_end=27-01-03&hold_calendar=27-01-02~27-01-03",
+    "reason": "既存id=371と重複",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://www.omotesandohills.com/events/event/2026/010823.html",
+    "reason": "既存id=340にマージ",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://www.omotesandohills.com/events/event/2026/010828.html",
+    "reason": "既存id=340にマージ",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://www.shibuyastream.jp/event/eventdetail/?cd=000201",
+    "reason": "年末年始営業の一般告知",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://linecubeshibuya.com/event/18253",
+    "reason": "ツアーの1公演",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000816.000051586.html",
+    "reason": "大学の研究発表会（ビジネス向け）",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000463.000118288.html",
+    "reason": "商品発表",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000084.000036994.html",
+    "reason": "企業発表",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000001806.000006302.html",
+    "reason": "商品発表",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000353.000012765.html",
+    "reason": "ビジネス向けイベント",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000107.000160356.html",
+    "reason": "企業発表",
+    "date": "2026-12-25"
   }
 ]

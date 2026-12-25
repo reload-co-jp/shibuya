@@ -962,6 +962,1833 @@
       "address": "东京都涩谷区樱丘町1-1",
       "opening_hours": null,
       "area": "涩谷站南侧 / 樱丘"
+    },
+    "sabrina-hikarie": {
+      "name": "Sabrina 意面与蛤蜊浓汤",
+      "description": "休闲意大利餐厅，招牌是海鲜蔬菜意面和特制蛤蜊浓汤。位于涩谷Hikarie 6楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:30）",
+      "area": "涩谷站东口"
+    },
+    "tokinotoki-hikarie": {
+      "name": "和食时时酒 Tokinotoki",
+      "description": "以“发酵”为主题的和食店，午间供应腌渍鱼与家常小菜套餐，晚间供应串烧和日本酒。位于涩谷Hikarie 6楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 6F",
+      "opening_hours": "周一至周五 11:00〜22:30，周六 11:00〜22:30，周日及节假日 11:00〜22:00",
+      "area": "涩谷站东口"
+    },
+    "kajitsuen-liber-hikarie": {
+      "name": "果实园Liber（涩谷Hikarie）",
+      "description": "使用当季水果制作甜品的水果甜品店。位于涩谷Hikarie 6楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 餐食21:00，饮品21:30）",
+      "area": "涩谷站东口"
+    },
+    "168-dim-sum-hikarie": {
+      "name": "168点心饮茶&药膳锅",
+      "description": "供应点心师手工制作的点心和单人份药膳菌菇锅的中餐厅。位于涩谷Hikarie 6楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 餐食21:00，饮品21:30）",
+      "area": "涩谷站东口"
+    },
+    "rikyu-hikarie": {
+      "name": "炭烤牛舌 利久（涩谷Hikarie）",
+      "description": "源自仙台的牛舌专门店，将职人手工处理的牛舌以炭火烤制。位于涩谷Hikarie 6楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 6F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "涩谷站东口"
+    },
+    "misakikou-megumi-hikarie": {
+      "name": "金枪鱼批发商三浦三崎港 惠（涩谷Hikarie）",
+      "description": "金枪鱼批发商直营的回转寿司，由职人在吧台现握三浦金枪鱼和各地直送海鲜。位于涩谷Hikarie 6楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:30）",
+      "area": "涩谷站东口"
+    },
+    "sososo-kenkyushitsu-hikarie": {
+      "name": "素面 Sososo 研究室",
+      "description": "使用小豆岛手延素面“岛之光”的素面专门店，也供应创意和食。位于涩谷Hikarie 6楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:15）",
+      "area": "涩谷站东口"
+    },
+    "unagi-toku-hikarie": {
+      "name": "鳗鱼 德（涩谷Hikarie）",
+      "description": "滨松老店经营的鳗鱼餐厅，供应木桶鳗鱼茶泡饭和白烧鳗鱼。位于涩谷Hikarie 6楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "涩谷站东口"
+    },
+    "maisen-hikarie": {
+      "name": "炸猪排 Maisen（涩谷Hikarie）",
+      "description": "以“筷子就能切开的软嫩炸猪排”闻名的专门店，另有午餐限定套餐。位于涩谷Hikarie 6楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "涩谷站东口"
+    },
+    "mansaku-hikarie": {
+      "name": "宫崎料理 万作",
+      "description": "创立于宫崎的老字号乡土料理店，以宫崎鸡肉和蔬菜为主。位于涩谷Hikarie 6楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 6F",
+      "opening_hours": "周一至周六 11:00〜16:30，17:00〜22:30，周日及节假日 11:00〜16:30，17:00〜22:00",
+      "area": "涩谷站东口"
+    },
+    "komeraku-hikarie": {
+      "name": "Komeraku（涩谷Hikarie）",
+      "description": "创意高汤茶泡饭专门店，先作盖饭享用，再浇上高汤变成茶泡饭。位于涩谷Hikarie 6楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 6F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "涩谷站东口"
+    },
+    "asian-dining-primo-hikarie": {
+      "name": "Asian Dining PRIMO",
+      "description": "汇集亚洲各地料理的餐厅，菜单标有辣度参考。位于涩谷Hikarie 6楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "涩谷站东口"
+    },
+    "suragsai-hikarie": {
+      "name": "涩谷 水刺斋",
+      "description": "承袭韩国宫廷料理技艺的韩国餐厅，由当地厨师掌勺。位于涩谷Hikarie 6楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 6F",
+      "opening_hours": "11:00〜22:30（最后点餐 21:30）",
+      "area": "涩谷站东口"
+    },
+    "saryo-ise-tojiro-hikarie": {
+      "name": "茶寮伊势 藤次郎",
+      "description": "供应伊势名产料理、伊势食材创意菜和日式甜品的和食店。位于涩谷Hikarie 7楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
+      "opening_hours": "11:00〜22:30（最后点餐 餐食21:30，饮品22:00）",
+      "area": "涩谷站东口"
+    },
+    "la-bodega-hikarie": {
+      "name": "Bar Español LA BODEGA",
+      "description": "以海鲜料理为主的“海洋酒吧”风格西班牙餐吧，从午餐营业至晚餐。位于涩谷Hikarie 7楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食21:45，饮品22:15）",
+      "area": "涩谷站东口"
+    },
+    "spajiro-hikarie": {
+      "name": "Spajiro（涩谷Hikarie）",
+      "description": "供应35种以上和风与西式意面的意大利面专门店。位于涩谷Hikarie 7楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
+      "opening_hours": "11:00〜22:30（最后点餐 22:00）",
+      "area": "涩谷站东口"
+    },
+    "8th-sea-oyster-bar-hikarie": {
+      "name": "8TH SEA OYSTER Bar（涩谷Hikarie）",
+      "description": "供应经海洋深层水净化的生蚝及海鲜料理的生蚝吧。位于涩谷Hikarie 7楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "涩谷站东口"
+    },
+    "mayalus-hikarie": {
+      "name": "现代墨西哥料理 Mayalus",
+      "description": "关注玛雅文明时期流传下来的食材与烹饪法的现代墨西哥餐厅。位于涩谷Hikarie 7楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "涩谷站东口"
+    },
+    "tabisuru-kobuta-hikarie": {
+      "name": "葡萄酒食堂 旅行的小猪",
+      "description": "可轻松享用法国葡萄酒与法国菜的葡萄酒小酒馆。位于涩谷Hikarie 7楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
+      "opening_hours": "11:00〜23:00（最后点餐 21:30）",
+      "area": "涩谷站东口"
+    },
+    "disney-harvest-market-hikarie": {
+      "name": "Disney HARVEST MARKET By CAFE COMPANY",
+      "description": "以“希望传承给未来的饮食”为理念、附设礼品店的迪士尼咖啡餐厅。位于涩谷Hikarie 7楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
+      "opening_hours": "平日 11:00〜20:00（最后点餐 19:00），周六日及节假日 11:00〜21:00（最后点餐 20:00）",
+      "area": "涩谷站东口"
+    },
+    "nurukan-sato-vegekushi-hikarie": {
+      "name": "蔬菜串 创意关东煮 Nurukan佐藤",
+      "description": "可搭配日本酒享用蔬菜串和鸡白汤创意关东煮。位于涩谷Hikarie 7楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
+      "opening_hours": "周日至周四及节假日 11:00〜22:00（最后点餐 餐食21:00，饮品21:15），周五，周六 11:00〜23:00（最后点餐 餐食22:00，饮品22:15）",
+      "area": "涩谷站东口"
+    },
+    "kashiwa-hikarie": {
+      "name": "铁板烧 大阪烧 Kashiwa",
+      "description": "供应品牌鸡铁板烧和以鸡骨蔬菜高汤制作的大阪烧。位于涩谷Hikarie 7楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
+      "opening_hours": "11:00〜22:00（最后点餐 餐食21:00，饮品21:30）",
+      "area": "涩谷站东口"
+    },
+    "racler-hikarie": {
+      "name": "CHEESE KITCHEN RACLER",
+      "description": "供应拉克莱特等各国芝士料理的芝士餐厅。位于涩谷Hikarie 7楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食21:30，饮品22:00）",
+      "area": "涩谷站东口"
+    },
+    "sizzle-gazzle-hikarie": {
+      "name": "Cafe&Grill SIZZLe GAZZLe 涩谷",
+      "description": "陈列绘画与摄影作品、装潢古典的咖啡烧烤餐厅，午餐至晚餐均可使用。位于涩谷Hikarie 7楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站东口"
+    },
+    "d47-shokudo": {
+      "name": "d47食堂",
+      "description": "以定食形式供应日本各地食材与乡土料理的食堂，晚间作为酒馆营业。位于涩谷Hikarie 8楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 8F",
+      "opening_hours": "午餐 11:30〜16:00（最后点餐 餐食15:00，饮品15:30），晚餐 18:00〜21:00（最后点餐 餐食20:00，饮品20:30）",
+      "area": "涩谷站东口"
+    },
+    "the-theatre-table-hikarie": {
+      "name": "THE THEATRE TABLE",
+      "description": "位于高层、供应米兰菜的休闲意大利餐厅。位于涩谷Hikarie 11楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 11F",
+      "opening_hours": "午餐 11:00〜15:30（最后点餐 15:00），咖啡 15:30〜18:00，晚餐 周五至周日及节假日前一天 18:00〜23:00（最后点餐 22:00），其他日子 18:00〜22:30（最后点餐 餐食21:30，饮品22:00）",
+      "area": "涩谷站东口"
+    },
+    "the-theatre-coffee-hikarie": {
+      "name": "THE THEATRE COFFEE",
+      "description": "从早晨开始供应讲究烘焙的咖啡和拿铁的咖啡站。位于涩谷Hikarie 11楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 11F",
+      "opening_hours": "平日 9:00〜20:00，周六日及节假日 11:00〜20:00",
+      "area": "涩谷站东口"
+    },
+    "aux-bacchanales-hikarie": {
+      "name": "Café Aux Bacchanales（涩谷Hikarie）",
+      "description": "以传达法国大众文化为宗旨的法式咖啡馆。位于涩谷Hikarie 7楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "涩谷站东口"
+    },
+    "gelato-pique-cafe-hikarie": {
+      "name": "gelato pique cafe（涩谷Hikarie）",
+      "description": "家居服品牌“gelato pique”旗下的咖啡馆兼可丽饼店。位于涩谷Hikarie 7楼。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 7F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:30）",
+      "area": "涩谷站东口"
+    },
+    "great-burger-stand-stream": {
+      "name": "THE GREAT BURGER STAND",
+      "description": "原宿人气汉堡店的姊妹店，使用天然酵母面包和粗绞肉饼。位于涩谷Stream 1楼。",
+      "address": "东京都涩谷区涩谷3-21-3 涩谷Stream 1F",
+      "opening_hours": "11:30〜22:00（最后点餐 21:30）",
+      "area": "涩谷站南侧・涩谷川沿岸"
+    },
+    "ocean-good-table-stream": {
+      "name": "ocean good table",
+      "description": "牛排与咖啡结合的餐厅，白天供应组合拼盘和牛排三明治。位于涩谷Stream 1楼。",
+      "address": "东京都涩谷区涩谷3-21-3 涩谷Stream 1F",
+      "opening_hours": "周一至周六 11:30〜23:00（最后点餐 22:00），周日 11:30〜22:00（最后点餐 21:00）",
+      "area": "涩谷站南侧・涩谷川沿岸"
+    },
+    "sushibuya-stream": {
+      "name": "Sushibuya",
+      "description": "供应各式“江户前创意寿司”，也适合下酒。位于涩谷Stream 1楼。",
+      "address": "东京都涩谷区涩谷3-21-3 涩谷Stream 1F",
+      "opening_hours": "平日 17:00〜次日2:00（最后点餐 餐食次日1:00，饮品次日1:30），周六 12:00〜次日1:00（最后点餐 餐食24:00，饮品次日0:30），周日及节假日 12:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站南侧・涩谷川沿岸"
+    },
+    "yoichabe-stand-stream": {
+      "name": "富山×酒场 Yoichabe stand",
+      "description": "可享用富山食材乡土料理、日本酒和地方啤酒的新式酒馆。位于涩谷Stream 1楼。",
+      "address": "东京都涩谷区涩谷3-21-3 涩谷Stream 1F",
+      "opening_hours": "16:00〜24:30（最后点餐 24:00）",
+      "area": "涩谷站南侧・涩谷川沿岸"
+    },
+    "antonic-shibuya": {
+      "name": "The World Gin&Tonic〔Antonic〕（涩谷Stream）",
+      "description": "汇集世界各地金酒的金汤力专门店。位于涩谷Stream 1楼。",
+      "address": "东京都涩谷区涩谷3-21-3 涩谷Stream 1F",
+      "opening_hours": "周一至周五 17:00〜23:30（最后点餐 23:00），周六日及节假日 14:00〜23:30（最后点餐 23:00）",
+      "area": "涩谷站南侧・涩谷川沿岸"
+    },
+    "jojoen-ebisu-garden-place": {
+      "name": "叙叙苑（惠比寿花园广场大厦）",
+      "description": "发源于六本木的烤肉店，可在38楼一边赏景一边享用烤肉。位于惠比寿花园广场大厦38楼。",
+      "address": "东京都涩谷区惠比寿4-20-3 惠比寿花园广场大厦 38F",
+      "opening_hours": "平日 11:30〜16:00（最后点餐 15:00），17:00〜22:30（最后点餐 21:30），周六日及节假日 11:30〜22:30（最后点餐 21:30）",
+      "area": "惠比寿花园广场"
+    },
+    "noran-ebisu": {
+      "name": "NORAN",
+      "description": "以每日手工制作的明洞饺子为招牌，也可享用锅物和葡萄酒的韩国餐厅。位于惠比寿花园广场大厦39楼。",
+      "address": "东京都涩谷区惠比寿4-20-3 惠比寿花园广场大厦 39F",
+      "opening_hours": "周一至周五 11:30〜14:30（最后点餐 14:00），17:00〜22:30（最后点餐 餐食21:45，饮品22:00），周六日及节假日 11:30〜15:00（最后点餐 14:30），17:00〜22:00（最后点餐 21:30）",
+      "area": "惠比寿花园广场"
+    },
+    "yotsuba-milk-place-ebisu": {
+      "name": "四叶Milk Place",
+      "description": "四叶乳业的直营店，设有使用北海道乳制品的咖啡馆、面包房和商品区。位于惠比寿花园广场 中央广场地下1层。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 中央广场 B1F",
+      "opening_hours": "咖啡 周一至周四 11:30〜20:00（最后点餐 19:00），周五至周日 11:30〜21:00（最后点餐 20:00）",
+      "area": "惠比寿花园广场"
+    },
+    "unagi-yondaime-kikukawa-ebisu": {
+      "name": "鳗鱼四代目菊川（惠比寿花园广场大厦）",
+      "description": "由鳗鱼批发商经营的专门店，招牌是整条鳗鱼。位于惠比寿花园广场大厦38楼。",
+      "address": "东京都涩谷区惠比寿4-20-3 惠比寿花园广场大厦 38F",
+      "opening_hours": "11:00〜15:00（最后点餐 14:00） 17:00〜22:00（最后点餐 21:00）",
+      "area": "惠比寿花园广场"
+    },
+    "tokyo-bombay-ebisu": {
+      "name": "东京Bombay",
+      "description": "1968年创立于千叶县柏市的咖喱专门店，两大招牌是“克什米尔咖喱”和“孟买咖喱”。位于惠比寿花园广场 BRICK END 1楼。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 BRICK END 1F",
+      "opening_hours": "11:30〜22:00（最后点餐 21:30）",
+      "area": "惠比寿花园广场"
+    },
+    "hana-chibo-ebisu": {
+      "name": "华 千房",
+      "description": "大阪烧名店“千房”旗下、面向晚餐的大阪烧与铁板烧餐厅。位于惠比寿花园广场大厦38楼。",
+      "address": "东京都涩谷区惠比寿4-20-3 惠比寿花园广场大厦 38F",
+      "opening_hours": "平日 11:30〜15:00（最后点餐 14:00），17:00〜22:00（最后点餐 21:00），周六日及节假日 11:30〜22:00（最后点餐 21:00）",
+      "area": "惠比寿花园广场"
+    },
+    "konbuya-ebisu": {
+      "name": "Konbuya（惠比寿花园广场大厦）",
+      "description": "供应以罗臼昆布高汤煮制的关东煮和时令料理。位于惠比寿花园广场大厦38楼。",
+      "address": "东京都涩谷区惠比寿4-20-3 惠比寿花园广场大厦 38F",
+      "opening_hours": "平日 11:30〜14:30（最后点餐 14:00），17:30〜23:00（最后点餐 22:15），周六日及节假日 11:30〜15:30（最后点餐 15:00），17:30〜23:00（最后点餐 22:15）",
+      "area": "惠比寿花园广场"
+    },
+    "asian-dining-39-ebisu": {
+      "name": "ASIAN DINING 39",
+      "description": "2026年12月2日开业的亚洲料理自助餐厅，备有前菜和点心等。位于惠比寿花园广场大厦39楼。",
+      "address": "东京都涩谷区惠比寿4-20-3 惠比寿花园广场大厦 39F",
+      "opening_hours": "平日 11:30〜15:00（最后点餐 14:00），17:30〜22:00（最后点餐 21:00），周六日及节假日 11:00〜15:30（最后点餐 14:30），17:30〜22:00（最后点餐 21:00）",
+      "area": "惠比寿花园广场"
+    },
+    "lucis-garden-ebisu": {
+      "name": "LUCIS GARDEN 惠比寿 by TOH-TEN-KOH",
+      "description": "由“中国料理 东天红”打造的中餐厅。位于惠比寿花园广场大厦39楼。",
+      "address": "东京都涩谷区惠比寿4-20-3 惠比寿花园广场大厦 39F",
+      "opening_hours": "11:30〜15:00（最后点餐 14:00），17:00〜21:30（最后点餐 20:30）",
+      "area": "惠比寿花园广场"
+    },
+    "rotisserie-blue-ebisu": {
+      "name": "ROTISSERIE☆BLUE",
+      "description": "供应日本国产雏鸡烤鸡和法国各地乡土料理。位于惠比寿花园广场大厦39楼。",
+      "address": "东京都涩谷区惠比寿4-20-3 惠比寿花园广场大厦 39F",
+      "opening_hours": "11:00〜15:00（最后点餐 14:00），17:00〜22:00（最后点餐 21:00）",
+      "area": "惠比寿花园广场"
+    },
+    "lawrys-ebisu": {
+      "name": "Lawry's The Prime Rib 惠比寿",
+      "description": "1938年创立于洛杉矶的顶级肋排专门店。位于惠比寿花园广场地下2层。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 B2F",
+      "opening_hours": "平日 11:30〜15:00（最后点餐 14:00），17:00〜22:00（最后点餐 21:00），周六日及节假日 11:00〜15:00（最后点餐 14:00），17:00〜22:00（最后点餐 21:00）",
+      "area": "惠比寿花园广场"
+    },
+    "blue-note-place-ebisu": {
+      "name": "BLUE NOTE PLACE",
+      "description": "Blue Note Japan旗下融合美食与音乐的餐厅，在两层挑高空间供应现代美式料理并举办现场演出。位于惠比寿花园广场1楼。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 1F",
+      "opening_hours": "午餐 周六日及节假日 11:30〜14:00（最后点餐 14:00），咖啡 周六日及节假日 14:00〜15:30（最后点餐 15:00），晚餐 周一至周六 18:00〜23:00（最后点餐 21:00），周日及节假日 18:00〜22:00（最后点餐 21:00），不定期休息",
+      "area": "惠比寿花园广场"
+    },
+    "oreno-italian-terrace-ebisu": {
+      "name": "俺的意大利露台 / 俺的Bakery",
+      "description": "一楼为现烤面包房、二楼为意大利餐厅的双层店铺。位于惠比寿花园广场 入口馆1楼。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 入口馆 1F",
+      "opening_hours": "餐厅 周一至周五 11:30〜15:00（最后点餐 14:00），17:00〜22:00（最后点餐 21:00），周六 11:30〜22:00（最后点餐 21:00），周日及节假日 11:30〜21:00（最后点餐 20:30）／面包房 10:00〜20:00",
+      "area": "惠比寿花园广场"
+    },
+    "yebisu-bar-stand": {
+      "name": "YEBISU BAR STAND",
+      "description": "可轻松品尝桶装生啤惠比寿啤酒的啤酒吧。位于惠比寿花园广场 入口馆1楼。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 入口馆 1F",
+      "opening_hours": "平日 11:00〜22:30（最后点餐 22:00），周日及节假日 11:00〜22:00（最后点餐 21:30）",
+      "area": "惠比寿花园广场"
+    },
+    "yebisu-garden-cinema-and-cafe": {
+      "name": "YEBISU GARDEN CINEMA \"& CAFE\"",
+      "description": "惠比寿花园影院内附设的咖啡馆。位于惠比寿花园广场 花园露台二号馆1楼。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 花园露台二号馆 1F",
+      "opening_hours": "10:00〜19:00",
+      "area": "惠比寿花园广场"
+    },
+    "bacio-di-giulietta-ebisu": {
+      "name": "Bacio di Giulietta",
+      "description": "可轻松享用南意大利菜和披萨的小餐馆。位于惠比寿花园广场 花园露台二号馆1楼。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 花园露台二号馆 1F",
+      "opening_hours": "周一至周四 11:30〜16:00（最后点餐 15:00），17:00〜22:00（最后点餐 21:00），周五 11:30〜16:00（最后点餐 15:00），17:00〜22:30（最后点餐 21:30），周六 11:00〜22:30（最后点餐 21:30），周日及节假日 11:00〜22:00（最后点餐 21:00）",
+      "area": "惠比寿花园广场"
+    },
+    "verve-coffee-ebisu": {
+      "name": "Verve Coffee Roasters（惠比寿花园广场）",
+      "description": "来自加州圣克鲁斯的精品咖啡店。位于惠比寿花园广场 中央广场1楼。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 中央广场 1F",
+      "opening_hours": "7:00〜21:00",
+      "area": "惠比寿花园广场"
+    },
+    "bocciano-ebisu": {
+      "name": "BOCCIANO",
+      "description": "使用爱媛和濑户内食材的意大利餐厅，也供应石窑那不勒斯披萨。位于惠比寿花园广场大厦39楼。",
+      "address": "东京都涩谷区惠比寿4-20-3 惠比寿花园广场大厦 39F",
+      "opening_hours": "11:00〜16:00（最后点餐 15:00），17:00〜22:00（最后点餐 21:00）",
+      "area": "惠比寿花园广场"
+    },
+    "atelier-lala-ebisu": {
+      "name": "Atelier LaLa",
+      "description": "以“街区食堂”为理念的咖啡餐厅，含露台共92席，并附设商店。位于惠比寿花园广场 中央广场地下1层。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 中央广场 B1F",
+      "opening_hours": "午餐 11:00〜14:00（最后点餐 14:00），咖啡 14:00〜16:30（最后点餐 16:00），晚餐 18:00〜22:00（最后点餐 21:00）",
+      "area": "惠比寿花园广场"
+    },
+    "miyakoshiya-coffee-ebisu": {
+      "name": "宫越屋咖啡（惠比寿花园广场）",
+      "description": "豆种丰富的传统咖啡专门店。位于惠比寿花园广场 中央广场地下1层。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 中央广场 B1F",
+      "opening_hours": "10:00〜22:00",
+      "area": "惠比寿花园广场"
+    },
+    "the-kintan-ebisu": {
+      "name": "THE KINTAN",
+      "description": "供应熟成牛舌、和牛瘦肉、仙台牛等多种部位的牛排与蔬菜餐厅。位于惠比寿花园广场大厦38楼。",
+      "address": "东京都涩谷区惠比寿4-20-3 惠比寿花园广场大厦 38F",
+      "opening_hours": "平日 11:30〜15:00（最后点餐 14:30），17:30〜23:00（最后点餐 22:30），周六日及节假日 11:30〜15:00（最后点餐 14:30），17:00〜23:00（最后点餐 22:30）",
+      "area": "惠比寿花园广场"
+    },
+    "delicatessen-yamabuki-ebisu": {
+      "name": "熟食店 山吹",
+      "description": "长野县小诸市味噌品牌“山吹”旗下的手工汉堡肉与香肠专门店。位于惠比寿花园广场 中央广场地下2层。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 中央广场 B2F",
+      "opening_hours": "10:00〜20:00",
+      "area": "惠比寿花园广场"
+    },
+    "fukunokura-ebisu": {
+      "name": "福之藏 by 御福酒造",
+      "description": "新潟县长冈市酒厂“御福酒造”开设的日本酒与下酒菜专门店。位于惠比寿花园广场 中央广场地下2层。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 中央广场 B2F",
+      "opening_hours": "10:00〜20:00",
+      "area": "惠比寿花园广场"
+    },
+    "sushi-taka-ebisu": {
+      "name": "鮨Taka 下高井户旭鮨总本店",
+      "description": "可在吧台品尝现握江户前寿司。位于惠比寿花园广场大厦38楼。",
+      "address": "东京都涩谷区惠比寿4-20-3 惠比寿花园广场大厦 38F",
+      "opening_hours": "11:30〜15:00（最后点餐 14:30），17:00〜22:00（最后点餐 21:30）",
+      "area": "惠比寿花园广场"
+    },
+    "la-table-joel-robuchon-ebisu": {
+      "name": "LA TABLE de Joël Robuchon",
+      "description": "位于城堡餐厅一楼、可更亲近地体验现代法餐的餐厅。位于Joël Robuchon城堡餐厅1楼。",
+      "address": "东京都目黑区三田1-13-1 Joël Robuchon城堡餐厅 1F",
+      "opening_hours": "12:00〜15:00（最后点餐 13:30） 17:30〜22:00（最后点餐 20:00）",
+      "area": "惠比寿花园广场"
+    },
+    "rouge-bar-ebisu": {
+      "name": "Rouge Bar",
+      "description": "以红色为主调、点缀黑色的酒吧，周日和周一休息。位于Joël Robuchon城堡餐厅1楼。",
+      "address": "东京都目黑区三田1-13-1 Joël Robuchon城堡餐厅 1F",
+      "opening_hours": "周二至周六 17:00〜24:00（最后点餐 23:00），周日，周一休息",
+      "area": "惠比寿花园广场"
+    },
+    "fromtop-ebisu": {
+      "name": "Fromtop",
+      "description": "位于东京都写真美术馆内、供应季节芭菲和饮品的咖啡馆。",
+      "address": "东京都目黑区三田1-13-3 东京都摄影美术馆 1F",
+      "opening_hours": null,
+      "area": "惠比寿花园广场"
+    },
+    "aochochin-ebisu": {
+      "name": "青灯笼",
+      "description": "以关东煮为主的休闲日本酒吧。位于惠比寿花园广场 BRICK END 1楼。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 BRICK END 1F",
+      "opening_hours": "18:00〜24:00，仅周六日及节假日 12:00〜16:00也营业，不定期休息",
+      "area": "惠比寿花园广场"
+    },
+    "ebisuzaka-torikou": {
+      "name": "惠比寿坂 鸟幸",
+      "description": "在原木吧台享用福岛县伊达鸡烤鸡串与葡萄酒。位于惠比寿花园广场大厦38楼。",
+      "address": "东京都涩谷区惠比寿4-20-3 惠比寿花园广场大厦 38F",
+      "opening_hours": "11:30〜14:00（最后点餐 13:30），17:00〜22:30（最后点餐 21:30）",
+      "area": "惠比寿花园广场"
+    },
+    "1dl-ebisu": {
+      "name": "1dL",
+      "description": "可小杯品饮葡萄酒与日本酒的酒吧，杯装红白各5种，瓶装200种以上。位于惠比寿花园广场 BRICK END 1楼。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 BRICK END 1F",
+      "opening_hours": "15:00〜24:00，周一休息",
+      "area": "惠比寿花园广场"
+    },
+    "kaishin-no-ichigeki-ebisu": {
+      "name": "会心一击",
+      "description": "昭和复古风格的咖啡馆兼小酒吧，白天是咖啡馆，晚上可唱歌饮酒。位于惠比寿花园广场 BRICK END 1楼。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 BRICK END 1F",
+      "opening_hours": "周一至周五 11:30〜16:30，19:00〜次日2:00（最后点餐 次日1:00），周六 19:00〜次日2:00（最后点餐 次日1:00），周日 19:00〜24:00（最后点餐 23:00），不定期休息",
+      "area": "惠比寿花园广场"
+    },
+    "music-bar-berkana-ebisu": {
+      "name": "MUSIC BAR berkana",
+      "description": "可聆听爵士和City Pop黑胶唱片的音乐酒吧。位于惠比寿花园广场 BRICK END 1楼。",
+      "address": "东京都涩谷区惠比寿4-20 惠比寿花园广场 BRICK END 1F",
+      "opening_hours": "平日 17:00〜次日2:00（最后点餐 次日1:30），周六 15:00〜次日2:00（最后点餐 次日1:30），周日及节假日 15:00〜24:00（最后点餐 23:30）",
+      "area": "惠比寿花园广场"
+    },
+    "teppanyaki-ebisu-westin": {
+      "name": "铁板烧 惠比寿",
+      "description": "位于东京威斯汀酒店22楼的铁板烧店，在客人面前烤制黑毛和牛。",
+      "address": "东京都目黑区三田1-4-1 东京威斯汀酒店 22F",
+      "opening_hours": "平日 11:30〜15:00，17:30〜22:00，周六日及节假日 11:00〜15:00，17:00〜22:00",
+      "area": "惠比寿花园广场"
+    },
+    "sky-bar-escalier-westin": {
+      "name": "Sky Bar Escalier",
+      "description": "位于东京威斯汀酒店顶层、隐藏门后的酒吧。",
+      "address": "东京都目黑区三田1-4-1 东京威斯汀酒店 22F",
+      "opening_hours": "周一至周四 14:00〜23:00，周五 14:00〜次日0:30，周六及节假日前一天 12:00〜次日0:30，周日及节假日 12:00〜23:00",
+      "area": "惠比寿花园广场"
+    },
+    "ryutenmon-westin": {
+      "name": "粤菜 龙天门",
+      "description": "东京威斯汀酒店的粤菜餐厅，在黑金色调的空间供应传统料理。",
+      "address": "东京都目黑区三田1-4-1 东京威斯汀酒店 2F",
+      "opening_hours": "平日 11:30〜15:00（最后点餐 14:30），17:30〜22:00（最后点餐 21:30），周六日及节假日 11:00〜15:00（最后点餐 14:30），17:00〜22:00（最后点餐 21:30）",
+      "area": "惠比寿花园广场"
+    },
+    "mai-westin": {
+      "name": "日本料理 舞",
+      "description": "东京威斯汀酒店的日本料理餐厅，以山海时令食材表现四季。",
+      "address": "东京都目黑区三田1-4-1 东京威斯汀酒店 2F",
+      "opening_hours": "平日 11:30〜15:00（最后点餐 14:30），17:30〜22:00（最后点餐 21:30），周六日及节假日 11:30〜15:00（最后点餐 14:30），17:00〜22:00（最后点餐 21:30）",
+      "area": "惠比寿花园广场"
+    },
+    "the-terrace-westin": {
+      "name": "国际餐厅 The Terrace",
+      "description": "东京威斯汀酒店的自助餐厅，供应早、午、晚餐。",
+      "address": "东京都目黑区三田1-4-1 东京威斯汀酒店 1F",
+      "opening_hours": "早餐 6:30〜10:30，午餐 平日 11:30〜14:00，周六日及节假日 12:00〜16:00（最后点餐 15:45），晚餐 平日 18:00〜21:30（最后点餐 21:00），周六日及节假日 17:00〜22:00（最后点餐 21:30）",
+      "area": "惠比寿花园广场"
+    },
+    "the-lounge-westin": {
+      "name": "大堂酒廊 The Lounge",
+      "description": "东京威斯汀酒店的大堂酒廊，可一边欣赏庭园一边喝茶。",
+      "address": "东京都目黑区三田1-4-1 东京威斯汀酒店 1F",
+      "opening_hours": "平日 10:30〜21:00（最后点餐 20:30），周六日及节假日 11:00〜21:30（最后点餐 21:00）",
+      "area": "惠比寿花园广场"
+    },
+    "tempura-azabu-yokota-ebisu": {
+      "name": "天妇罗 麻布Yokota（惠比寿花园广场大厦）",
+      "description": "使用市场采购食材的天妇罗专门店。位于惠比寿花园广场大厦38楼。",
+      "address": "东京都涩谷区惠比寿4-20-3 惠比寿花园广场大厦 38F",
+      "opening_hours": "11:30〜15:00（最后点餐 14:30） 17:00〜23:00（最后点餐 22:00）",
+      "area": "惠比寿花园广场"
+    },
+    "the-bar-westin": {
+      "name": "行政酒吧 The Bar",
+      "description": "东京威斯汀酒店的酒吧，备有世界各地约350种威士忌。",
+      "address": "东京都目黑区三田1-4-1 东京威斯汀酒店 1F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "惠比寿花园广场"
+    },
+    "joel-robuchon-ebisu": {
+      "name": "Joël Robuchon",
+      "description": "城堡餐厅的主餐厅，在香槟金色调的空间供应现代法餐。位于Joël Robuchon城堡餐厅1楼。",
+      "address": "东京都目黑区三田1-13-1 Joël Robuchon城堡餐厅 1F",
+      "opening_hours": "午餐 仅周六日及节假日 11:30〜15:00（最后点餐 13:00），晚餐 平日 17:30〜22:00（最后点餐 20:00），周六日及节假日 18:00〜22:00（最后点餐 20:00）",
+      "area": "惠比寿花园广场"
+    },
+    "angelina-harakado": {
+      "name": "Angelina（Harakado）",
+      "description": "以蒙布朗闻名的茶沙龙，位于面向表参道的二楼，也供应午餐。位于东急Plaza原宿“Harakado”2楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 2F",
+      "opening_hours": "11:00〜21:00",
+      "area": "原宿・神宫前十字路口"
+    },
+    "howz-harakado": {
+      "name": "HOW'z",
+      "description": "以“CREATE by LOCAL”为主题、使用日本各地食材的咖啡餐厅。位于东急Plaza原宿“Harakado”3楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 3F",
+      "opening_hours": "周一至周六 11:00〜22:30，周日及节假日 11:00〜22:00",
+      "area": "原宿・神宫前十字路口"
+    },
+    "famires-harakado": {
+      "name": "FAMiRES",
+      "description": "以“新时代家庭餐厅”为理念，并与创作者合作的餐厅。位于东急Plaza原宿“Harakado”5楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 5F",
+      "opening_hours": "11:00〜23:00",
+      "area": "原宿・神宫前十字路口"
+    },
+    "izakaya-stand-jump-harakado": {
+      "name": "居酒屋Stand Jump",
+      "description": "在红灯笼居酒屋风格中加入趣味的酒馆。位于东急Plaza原宿“Harakado”5楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 5F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "shikin-hanten-harakado": {
+      "name": "紫金饭店（Harakado）",
+      "description": "1966年创业、扎根原宿的紫金饭店开设的街坊中餐馆。位于东急Plaza原宿“Harakado”5楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 5F",
+      "opening_hours": "午餐 11:00〜15:30（最后点餐 15:00），晚餐 17:30〜23:00（最后点餐 21:00）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "pretty-pork-factory-katsu-harakado": {
+      "name": "PRETTY PORK FACTORY & KATSU",
+      "description": "供应和风韩式烤五花肉和炸猪排，由东京肉涮家打造。位于东急Plaza原宿“Harakado”5楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 5F",
+      "opening_hours": "午餐 11:00〜16:00（最后点餐 14:00），晚餐 17:00〜23:00（最后点餐 20:30）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "ippudo-harakado": {
+      "name": "一风堂（Harakado）",
+      "description": "1985年创立于福冈市大名、使用细面的豚骨拉面专门店。位于东急Plaza原宿“Harakado”5楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 5F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:30）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "tokyo-meat-sakaba-harakado": {
+      "name": "TOKYO MEAT酒场（Harakado）",
+      "description": "围坐厨房吧台享用意式小碟料理的酒馆。位于东急Plaza原宿“Harakado”5楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 5F",
+      "opening_hours": "平日 11:00〜15:00（最后点餐 14:30），17:00〜23:00（最后点餐 22:30），周六日及节假日 11:00〜23:00（最后点餐 22:30）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "harajuku-kakiya-harakado": {
+      "name": "原宿牡蛎屋 TokyoSeafood",
+      "description": "常备6至10种日本国产牡蛎的和食生蚝吧。位于东急Plaza原宿“Harakado”5楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 5F",
+      "opening_hours": "平日 11:00〜15:00（最后点餐 14:30），17:00〜23:00（最后点餐 22:00），周六日及节假日 11:00〜23:00（最后点餐 22:00）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "da-pai-dang-105-harakado": {
+      "name": "da pai dang 105（Harakado）",
+      "description": "以自制生煎小笼包为招牌的台湾餐厅，也有卤肉饭和海南鸡饭。位于东急Plaza原宿“Harakado”5楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 5F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "maguro-donya-megumi-harakado": {
+      "name": "金枪鱼批发商 惠（Harakado）",
+      "description": "金枪鱼批发商开设的寿司店，由职人现握金枪鱼和时令鲜鱼。位于东急Plaza原宿“Harakado”5楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 5F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "inaba-udon-harakado": {
+      "name": "因幡乌冬（Harakado）",
+      "description": "1951年创立于福冈市的博多乌冬店，以天然食材高汤为特色。位于东急Plaza原宿“Harakado”5楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 5F",
+      "opening_hours": "11:00〜23:00",
+      "area": "原宿・神宫前十字路口"
+    },
+    "matcha-79-harakado": {
+      "name": "MATCHA×79",
+      "description": "使用京都老字号茶铺抹茶的甜品咖啡馆。位于东急Plaza原宿“Harakado”5楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 5F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:30）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "the-standard-drinks-harakado": {
+      "name": "THE STANDARD DRINKS",
+      "description": "白天即可轻松小酌的全类型饮品站。位于东急Plaza原宿“Harakado”6楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 6F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:30）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "jungnammi-terrace-harakado": {
+      "name": "JUNGNAMMI TERRACE",
+      "description": "供应韩国人气餐点和饮品的咖啡馆，一楼姊妹店出售造型酷似蔬菜的软糯面包。位于东急Plaza原宿“Harakado”6楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 6F",
+      "opening_hours": "11:00〜23:00",
+      "area": "原宿・神宫前十字路口"
+    },
+    "anayuki-harakado": {
+      "name": "新和食 Anayuki",
+      "description": "位于美食广场、可轻松享用的和食店。位于东急Plaza原宿“Harakado”6楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 6F",
+      "opening_hours": "11:00〜23:00",
+      "area": "原宿・神宫前十字路口"
+    },
+    "mexican-grill-avocado-harakado": {
+      "name": "MEXICAN GRILL AVOCADO",
+      "description": "以墨西哥菜为基础的现代墨西哥餐厅。位于东急Plaza原宿“Harakado”6楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 6F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "falafel-brothers-harakado": {
+      "name": "FALAFEL BROTHERS HARAJUKU",
+      "description": "以多种形式供应现炸法拉费的中东料理店。位于东急Plaza原宿“Harakado”6楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 6F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:30）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "the-mor-world-burger-harakado": {
+      "name": "THE MOR WORLD BURGER",
+      "description": "供应螺旋状面包制作的“脆皮汉堡”。位于东急Plaza原宿“Harakado”6楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 6F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:30）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "the-tag-harakado": {
+      "name": "the TAG by SEIKADO fruitsparlor",
+      "description": "在银座、惠比寿等地开店的水果店“青果堂”的新品牌。位于东急Plaza原宿“Harakado”6楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 6F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "giolitti-harakado": {
+      "name": "Giolitti（Harakado）",
+      "description": "拥有100多年历史的罗马冰淇淋店，2021年登陆日本。位于东急Plaza原宿“Harakado”6楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 6F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "banh-mi-sandwich-harakado": {
+      "name": "Banh mi Sandwich（Harakado）",
+      "description": "2010年开业于高田马场的越南法棍三明治专门店，使用自制软法棍。位于东急Plaza原宿“Harakado”6楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 6F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:30）",
+      "area": "原宿・神宫前十字路口"
+    },
+    "share-cafe-anique-harakado": {
+      "name": "SHARE CAFE by Anique",
+      "description": "以油炸面包和抹茶为招牌的咖啡馆。位于东急Plaza原宿“Harakado”6楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 6F",
+      "opening_hours": "11:00〜23:00",
+      "area": "原宿・神宫前十字路口"
+    },
+    "abc-canteen-harakado": {
+      "name": "ABC canteen（Harakado）",
+      "description": "供应迷你盖饭和甜品的咖啡馆，继LUMINE EST新宿、LUMINE池袋之后的第三家店。位于东急Plaza原宿“Harakado”6楼。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado” 6F",
+      "opening_hours": "11:00〜23:00",
+      "area": "原宿・神宫前十字路口"
+    },
+    "canele-et-creme-glacee-harakado": {
+      "name": "CANELE ET CREME GLACEE",
+      "description": "由甜点师宫﨑龙打造的可露丽与冰淇淋店。位于东急Plaza原宿“Harakado”。",
+      "address": "东京都涩谷区神宫前6-31-21 东急Plaza原宿“Harakado”",
+      "opening_hours": "11:00〜21:00",
+      "area": "原宿・神宫前十字路口"
+    },
+    "bills-omotesando": {
+      "name": "bills 表参道",
+      "description": "来自悉尼的全日餐厅，设有可眺望“Omohara之森”的露台座位。位于东急Plaza表参道“Omokado”7楼。",
+      "address": "东京都涩谷区神宫前4-30-3 东急Plaza表参道“Omokado” 7F",
+      "opening_hours": "8:30〜22:00（最后点餐 21:30）",
+      "area": "表参道・神宫前十字路口"
+    },
+    "locul-cafe-omokado": {
+      "name": "Locul Cafe",
+      "description": "使用新西兰烘焙商Allpress Espresso咖啡豆的咖啡馆。位于东急Plaza表参道“Omokado”5楼。",
+      "address": "东京都涩谷区神宫前4-30-3 东急Plaza表参道“Omokado” 5F",
+      "opening_hours": "11:00〜20:00（最后点餐 19:30）",
+      "area": "表参道・神宫前十字路口"
+    },
+    "chiikawa-bakery-omokado": {
+      "name": "吉伊卡哇面包店",
+      "description": "“吉伊卡哇”主题面包店，以角色脸型入口和烤炉装置为标志。位于东急Plaza表参道“Omokado”3楼。",
+      "address": "东京都涩谷区神宫前4-30-3 东急Plaza表参道“Omokado” 3F",
+      "opening_hours": "11:00〜20:00",
+      "area": "表参道・神宫前十字路口"
+    },
+    "akomeya-shokudo-tokyu-plaza-shibuya": {
+      "name": "AKOMEYA食堂（东急Plaza涩谷）",
+      "description": "以砂锅炊煮AKOMEYA TOKYO严选大米的吧台式餐厅。位于东急Plaza涩谷2楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 2F",
+      "opening_hours": "平日 11:00〜15:00（最后点餐 14:30），17:00〜21:00（最后点餐 20:30），周六日及节假日 11:00〜21:00（最后点餐 20:30）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "the-chara-cafe-shibuya": {
+      "name": "THE Chara CAFE（东急Plaza涩谷）",
+      "description": "与动画、游戏、漫画等作品合作的角色主题咖啡馆。位于东急Plaza涩谷5楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 5F",
+      "opening_hours": "11:00〜21:00（最后点餐 20:30）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "teuchisoba-takenouchi-shibuya": {
+      "name": "手打荞麦面 竹之内",
+      "description": "店内石磨研磨日本国产荞麦、由职人手打的荞麦面店。位于东急Plaza涩谷6楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 6F",
+      "opening_hours": "11:00〜22:30（最后点餐 21:30）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "osaka-kitchen-shibuya": {
+      "name": "OSAKA Kitchen。（东急Plaza涩谷）",
+      "description": "供应加入大量大和芋的松软大阪烧，以及和牛与海鲜铁板烧。位于东急Plaza涩谷6楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 6F",
+      "opening_hours": "11:00〜23:00",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "tonkatsu-itou-shibuya": {
+      "name": "炸猪排 伊Tou（东急Plaza涩谷）",
+      "description": "以酥脆外衣和特制酱汁为特色的炸猪排店，推荐搭配山葵萝卜泥的“匠味猪炸猪排”。位于东急Plaza涩谷6楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 6F",
+      "opening_hours": "（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "maruman-shibuya": {
+      "name": "鹿儿岛料理 丸万",
+      "description": "1961年创业的鹿儿岛名店首家东京分店，供应烤土鸡腿、黑猪涮锅和烧酒。位于东急Plaza涩谷6楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 6F",
+      "opening_hours": "11:00〜23:00",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "tsukiji-tamasushi-shibuya": {
+      "name": "筑地玉寿司（东急Plaza涩谷）",
+      "description": "由寿司师傅现握时令海鲜的寿司店，设有自助畅吃套餐。位于东急Plaza涩谷6楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "fujii-meien-shibuya": {
+      "name": "京都宇治 藤井茗缘",
+      "description": "可通过餐点和甜品享用宇治老字号“藤井茶园”茶叶的茶寮。位于东急Plaza涩谷6楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "parlour-ohashi-shibuya": {
+      "name": "纯洋食与甜品 Parlour大箸",
+      "description": "在复古摩登的店内供应传统日式西餐与甜品。位于东急Plaza涩谷6楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "salon-oeuf-et-moi-shibuya": {
+      "name": "Salon Oeuf et moi（东急Plaza涩谷）",
+      "description": "供应舒芙蕾蛋包饭、松饼等的鸡蛋料理专门店。位于东急Plaza涩谷6楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 6F",
+      "opening_hours": "11:00〜22:00",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "gyutanyaki-sendai-henmi-shibuya": {
+      "name": "烤牛舌 仙台边见（东急Plaza涩谷）",
+      "description": "仅以盐和胡椒调味、熟成后烤制厚切牛舌的专门店。位于东急Plaza涩谷6楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "unagi-shibuya-matsukawa": {
+      "name": "鳗鱼 涩谷松川（东急Plaza涩谷）",
+      "description": "在涩谷经营逾70年的鳗鱼割烹，每早处理日本国产活鳗。位于东急Plaza涩谷6楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "dashi-hayashi-shibuya": {
+      "name": "高汤 林",
+      "description": "讲究高汤与海鲜的和食居酒屋，午餐定食可无限享用鹿儿岛产本枯节和鸡蛋。位于东急Plaza涩谷6楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 6F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "ramen-due-italian-shibuya": {
+      "name": "拉面 Due Italian（东急Plaza涩谷）",
+      "description": "融入意式创意的拉面店，招牌是拌入奶油奶酪享用的“拉面Fromage”。位于东急Plaza涩谷6楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 6F",
+      "opening_hours": "平日 11:00〜15:00，17:00〜23:00（最后点餐 22:00），周六日及节假日 11:00〜23:00（最后点餐 22:00）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "wine-shop-nico-shibuya": {
+      "name": "WINE SHOP nico",
+      "description": "只经营日本葡萄酒的站饮酒铺，可点杯装酒和餐食。位于东急Plaza涩谷6楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 6F",
+      "opening_hours": "12:00〜22:00",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "hyoto-shibuya": {
+      "name": "涮锅 京都 瓢斗（东急Plaza涩谷）",
+      "description": "供应以特制高汤享用的京都名物“高汤涮锅”。位于东急Plaza涩谷7楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 7F",
+      "opening_hours": "午餐 平日 11:30〜14:00，周六日及节假日 11:30〜15:00，晚餐 17:00〜23:00",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "ivo-homes-pasta-shibuya": {
+      "name": "IVO Home's Pasta Trattoria 涩谷PART2",
+      "description": "以汤意面闻名的“Home's Pasta”分店。位于东急Plaza涩谷7楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 7F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "yakitori-arakiyama-shibuya": {
+      "name": "烤鸡串 荒木山",
+      "description": "可在吧台享用伊达鸡、川俣军鸡烤串并搭配葡萄酒和日本酒。位于东急Plaza涩谷7楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 7F",
+      "opening_hours": "午餐 11:00〜14:00，晚餐 平日 17:00〜23:00，周六日及节假日 17:00〜22:00",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "ce-la-vi-club-lounge": {
+      "name": "CÉ LA VI CLUB LOUNGE",
+      "description": "新加坡品牌CÉ LA VI旗下的深夜俱乐部酒廊。位于东急Plaza涩谷17楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 17F",
+      "opening_hours": "周二至周四及周日 22:00〜次日4:00，周五，周六 22:00〜次日4:30",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "bao-by-ce-la-vi": {
+      "name": "BAO by CÉ LA VI",
+      "description": "新加坡品牌CÉ LA VI旗下、以刈包命名的咖啡馆兼酒吧。位于东急Plaza涩谷17楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 17F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "ce-la-vi-restaurant-sky-bar": {
+      "name": "CÉ LA VI RESTAURANT & SKY BAR",
+      "description": "因新加坡滨海湾金沙而闻名的CÉ LA VI日本店，可欣赏景观的餐厅酒吧。位于东急Plaza涩谷18楼。",
+      "address": "东京都涩谷区道玄坂1-2-3 东急Plaza涩谷 18F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "fujiya-honten-sakura-stage": {
+      "name": "富士屋本店（涩谷Sakura Stage）",
+      "description": "一楼立饮、地下一楼为餐厅的酒馆，供应小酒馆料理和100种以上葡萄酒。位于涩谷Sakura Stage。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage",
+      "opening_hours": "17:00〜23:00（最后点餐 22:00）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "bar-perch-shibuya": {
+      "name": "Bar Perch 涩谷",
+      "description": "店名意为“栖木”的隐秘酒吧，以日本产利口酒为主。位于涩谷Sakura Stage 地下1层。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage B1F",
+      "opening_hours": "18:00〜次日1:00",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "harbs-sakura-stage": {
+      "name": "HARBS（涩谷Sakura Stage）",
+      "description": "供应手工鲜奶油蛋糕、原创烘焙咖啡与红茶的蛋糕咖啡馆。位于涩谷Sakura Stage 2楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 2F",
+      "opening_hours": "11:00〜21:00（最后点餐 20:00）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "pincho-sakura-stage": {
+      "name": "PiNCHO! 铁板西班牙串",
+      "description": "供应铁板烤制的西班牙串与西班牙葡萄酒的餐吧，也有生火腿和海鲜饭。位于涩谷Sakura Stage 1楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 1F",
+      "opening_hours": "周一至周五 11:30〜15:00（最后点餐 14:30），17:00〜23:00（最后点餐 餐食22:00，饮品22:30），周六 16:00〜23:00（最后点餐 餐食22:00，饮品22:30），周日及节假日 15:00〜22:00（最后点餐 餐食21:00，饮品21:30）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "kankoku-sakaba-kokkio-sakura-stage": {
+      "name": "韩国酒场Kokkio（涩谷Sakura Stage）",
+      "description": "擅长一只鸡锅、韩式炸鸡等鸡肉料理的韩国酒馆。位于涩谷Sakura Stage 地下1层。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage B1F",
+      "opening_hours": "11:30〜23:00（最后点餐 22:00）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "shibuya-kacchan-ramen": {
+      "name": "涩谷Kacchan拉面",
+      "description": "热汤上铺满薄切叉烧的中华拉面店，24小时营业。位于涩谷Sakura Stage 1楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 1F",
+      "opening_hours": "24小时营业",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "daikon-shibuya-sakura-stage": {
+      "name": "DAIKON（涩谷Sakura Stage）",
+      "description": "麻布十番模仿秀酒吧的姊妹店，主打娱乐表演的酒吧。位于涩谷Sakura Stage 1楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 1F",
+      "opening_hours": "19:00〜次日4:00",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "taishu-sakaba-frenchman-sakura-stage": {
+      "name": "大众酒场 Frenchman（涩谷Sakura Stage）",
+      "description": "京都BISTRO Frenchman旗下酒馆，供应法式串烧和小碟料理。位于涩谷Sakura Stage 1楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 1F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "sushi-asuka-sakura-stage": {
+      "name": "鮨 飞鸟",
+      "description": "以少量多样的时令食材呈现主厨发办江户前寿司。位于涩谷Sakura Stage 1楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 1F",
+      "opening_hours": "11:30〜15:00（最后点餐 13:30），17:00〜23:00（最后点餐 21:30）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "yakiniku-nanahachi-sakura-stage": {
+      "name": "烤肉78",
+      "description": "以经典牛肉部位为主的烤肉店，下酒小菜也很丰富。位于涩谷Sakura Stage 4楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 4F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "suigyoza-mr-lee-sakura-stage": {
+      "name": "水饺 MR.LEE",
+      "description": "招牌是手工水饺，可搭配台湾精酿啤酒和威士忌，午间还有卤肉饭。位于涩谷Sakura Stage 4楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 4F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "teppan-banana-steak-sakura-stage": {
+      "name": "铁板 BANANA STEAK",
+      "description": "在眼前铁板上烤制和牛牛排与汉堡肉，并配米饭味噌汤的定食店。位于涩谷Sakura Stage 4楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 4F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "sushi-soul-sakura-stage": {
+      "name": "SUSHI SOUL",
+      "description": "播放灵魂乐的休闲寿司店，可用葡萄酒搭配握寿司和创意小菜。位于涩谷Sakura Stage 4楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 4F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "sakaba-jaro-sakura-stage": {
+      "name": "酒场Jaro",
+      "description": "可在开放厨房观看和食厨师手艺的酒馆。位于涩谷Sakura Stage 4楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 4F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "la-esquina-shibuya": {
+      "name": "La Esquina SHIBUYA",
+      "description": "以自制玉米饼塔可为招牌的墨西哥餐馆，备有墨西哥啤酒和龙舌兰。位于涩谷Sakura Stage 4楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 4F",
+      "opening_hours": "11:30〜15:00，17:00〜23:00（最后点餐 22:00）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "prefry-tokyo-sakura-stage": {
+      "name": "Prefry Tokyo",
+      "description": "可享用日式炸鸡与日式酒饮的小酒馆风格餐厅，由厨师丸山智博监修菜单。位于涩谷Sakura Stage 4楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 4F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:30）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "chuka-kana-tenshin-sakura-stage": {
+      "name": "中华可菜点心",
+      "description": "由永福町“中华可菜饭店”五十岚可菜监修、以点心为主的中餐厅。位于涩谷Sakura Stage 4楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 4F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:30）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "stabler-shibuya": {
+      "name": "STABLER SHIBUYA",
+      "description": "服装品牌“STABLER”打造的肉类三明治店。位于涩谷Sakura Stage 4楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 4F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:30）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "ciel-pizza-shibuya": {
+      "name": "Ciel Pizza",
+      "description": "主打在日本独自演变的“披萨”、使用日本食材的餐厅。位于涩谷Sakura Stage 4楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 4F",
+      "opening_hours": "平日 11:00〜14:30，17:00〜23:00（最后点餐 22:30），周六日及节假日 11:00〜23:00（最后点餐 22:30），周二休息",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "stand-pho-you-shibuya": {
+      "name": "Stand Phở You",
+      "description": "以日本国产米制作的生米粉供应河粉与亚洲料理，主打无添加、无麸质。位于涩谷Sakura Stage 4楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 4F",
+      "opening_hours": "11:00〜15:00，17:00〜23:00（最后点餐 22:30），周一休息（逢节假日则次日周二休息）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "tipsy-tiger-shibuya": {
+      "name": "Tipsy Tiger",
+      "description": "以“香料之旅”为主题的无国界香料料理店，午间供应咖喱，晚间供应下酒菜。位于涩谷Sakura Stage 4楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 4F",
+      "opening_hours": "11:00〜15:00，17:00〜23:00（最后点餐 22:30），周一休息（逢节假日则次日周二休息）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "stereo-shibuya": {
+      "name": "Restaurant & Music Lounge STEREO",
+      "description": "位于高层、由餐厅与音乐酒廊两个空间组成。位于涩谷Sakura Stage 38楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 38F",
+      "opening_hours": "餐厅 午餐 11:30〜15:00（最后点餐 14:00），晚餐 17:30〜22:30／酒廊 咖啡 11:30〜17:30，晚餐 17:30〜23:00（最后点餐 餐食21:30，饮品22:30）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "fusou-shibuya": {
+      "name": "FUSOU",
+      "description": "由擅长熟成肉的主厨在眼前烹制的吧台式现代法餐。位于涩谷Sakura Stage 38楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 38F",
+      "opening_hours": "周二至周五 18:30〜22:30，周六 12:30〜15:30，18:30〜22:30",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "ruru-shibuya": {
+      "name": "RURU SHIBUYA",
+      "description": "以流水熔岩石等元素营造日式庭园氛围的和风现代咖啡馆。位于涩谷Sakura Stage 2楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 2F",
+      "opening_hours": "11:00〜20:30（最后点餐 20:00）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "dandadan-sakura-stage": {
+      "name": "肉汁饺子 Dandadan 涩谷Sakura Stage店",
+      "description": "以特制饺子皮手工包制的“肉汁煎饺”为招牌的饺子酒馆。位于涩谷Sakura Stage 1楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 1F",
+      "opening_hours": "11:30〜24:00",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "tachigui-sushi-kakida-sakura-stage": {
+      "name": "立食寿司Kakida",
+      "description": "以整条购入的蓝鳍金枪鱼和各地渔港鲜鱼握制的立食江户前寿司，另有可无限加点的套餐。位于涩谷Sakura Stage 4楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 4F",
+      "opening_hours": "11:00〜15:00（最后点餐 14:30），17:00〜23:00（最后点餐 22:30）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "lixiaoqi-malatang-sakura-stage": {
+      "name": "李晓七麻辣烫 涩谷Sakura Stage店",
+      "description": "可自选食材、辣度和汤底的四川风味麻辣烫专门店。位于涩谷Sakura Stage 1楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 1F",
+      "opening_hours": "11:00〜22:00（最后点餐 22:00）",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "butayama-sakura-stage": {
+      "name": "豚山 涩谷Sakura Stage店",
+      "description": "浓厚猪骨汤配上炖煮5小时的猪肉和大量蔬菜的拉面店。位于涩谷Sakura Stage 1楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 1F",
+      "opening_hours": "11:00〜次日2:00",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "shibu-pub": {
+      "name": "shibu pub",
+      "description": "附设酿酒厂的啤酒吧，也供应“可以喝的鸡肉”。位于涩谷Sakura Stage 4楼。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage 4F",
+      "opening_hours": "11:00〜23:00",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "ganso-aburado-sakura-stage": {
+      "name": "元祖油堂 涩谷Sakura Stage店",
+      "description": "使用专用面条、可用桌上调料自由调味的油拌面店。位于涩谷Sakura Stage 地下2层。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage B2F",
+      "opening_hours": "11:00〜23:00",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "machida-shoten-sakura-stage": {
+      "name": "町田商店 涩谷Sakura Stage店",
+      "description": "浓厚豚骨汤配中粗面的拉面店。位于涩谷Sakura Stage 地下1层。",
+      "address": "东京都涩谷区樱丘町1-1 涩谷Sakura Stage B1F",
+      "opening_hours": "11:00〜22:00",
+      "area": "涩谷站南侧・樱丘"
+    },
+    "shunsai-shibuya-panorama": {
+      "name": "鮨割烹 Shunsai",
+      "description": "2026年11月30日开业、位于涩谷Excel Hotel Tokyu的8席限定鮨割烹，以套餐供应寿司与单品料理。位于涩谷Mark City 25楼。",
+      "address": "东京都涩谷区道玄坂1-12-3 涩谷Mark City 25F",
+      "opening_hours": null,
+      "area": "涩谷站西口・道玄坂"
+    },
+    "bistro-a-viento-shibuya": {
+      "name": "Bistro A Viento",
+      "description": "2026年11月30日开业、位于涩谷Excel Hotel Tokyu顶层的法式小酒馆，可俯瞰涩谷街景。位于涩谷Mark City 25楼。",
+      "address": "东京都涩谷区道玄坂1-12-3 涩谷Mark City 25F",
+      "opening_hours": null,
+      "area": "涩谷站西口・道玄坂"
+    },
+    "bakery-restaurant-c-mark-city": {
+      "name": "BAKERY RESTAURANT C（涩谷Mark City）",
+      "description": "供应店内现烤面包及搭配料理的面包餐厅。位于涩谷Mark City 2楼。",
+      "address": "东京都涩谷区道玄坂1-12-3 涩谷Mark City 2F",
+      "opening_hours": "8:00〜22:00",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "goodness-shibuya": {
+      "name": "goodNess 涩谷",
+      "description": "由“Kona's Coffee”衍生的夏威夷餐厅，从早餐到晚餐供应松饼、米饭汉堡和牛排。位于涩谷Mark City 4楼。",
+      "address": "东京都涩谷区道玄坂1-12-3 涩谷Mark City 4F",
+      "opening_hours": "8:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "estacion-cafe-shibuya": {
+      "name": "酒廊“Estación Cafe”",
+      "description": "位于涩谷Excel Hotel Tokyu 5楼、挑高约8米的酒廊，店名在西班牙语中意为“车站”。位于涩谷Mark City。",
+      "address": "东京都涩谷区道玄坂1-12-3 涩谷Mark City",
+      "opening_hours": null,
+      "area": "涩谷站西口・道玄坂"
+    },
+    "sanana-mark-city": {
+      "name": "菜Na（涩谷Mark City）",
+      "description": "在京都现代风格的静谧空间享用和食与酒，也适合宴会。位于涩谷Mark City 4楼。",
+      "address": "东京都涩谷区道玄坂1-12-3 涩谷Mark City 4F",
+      "opening_hours": "午餐 11:00〜16:00，晚餐 平日 17:00〜23:00（最后点餐 22:00），周六日及节假日 16:00〜22:00（最后点餐 21:00）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "le-connaisseur-mark-city": {
+      "name": "Le Connaisseur（涩谷Mark City）",
+      "description": "可轻松享受雪茄、美酒与音乐的雪茄吧。位于涩谷Mark City 4楼。",
+      "address": "东京都涩谷区道玄坂1-12-3 涩谷Mark City 4F",
+      "opening_hours": "周二至周六 18:00〜次日4:00（最后点餐 次日3:30），周日及节假日 17:00〜23:00（最后点餐 22:30）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "ginza-lion-mark-city": {
+      "name": "银座狮子（涩谷Mark City）",
+      "description": "老字号啤酒馆分店，可享用“一次注满”的生啤与西式料理。位于涩谷Mark City 4楼。",
+      "address": "东京都涩谷区道玄坂1-12-3 涩谷Mark City 4F",
+      "opening_hours": "周一至周四 11:30〜22:00（最后点餐 21:30），周五 11:30〜22:30（最后点餐 22:00），周六 11:30〜22:00（最后点餐 21:30），周日及节假日 11:30〜21:30（最后点餐 21:00）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "menya-gojo-mark-city": {
+      "name": "面屋 五常",
+      "description": "融入江户前荞麦面酱汁的拉面店，有小鱼干海鲜浓汤和清爽汤头。位于涩谷Mark City 4楼。",
+      "address": "东京都涩谷区道玄坂1-12-3 涩谷Mark City 4F",
+      "opening_hours": "11:00〜22:30（最后点餐 21:30）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "rokujutei-mark-city": {
+      "name": "和牛柜饭 六重亭",
+      "description": "以“一汤三菜”套餐享用和牛的定食店。位于涩谷Mark City 4楼。",
+      "address": "东京都涩谷区道玄坂1-12-3 涩谷Mark City 4F",
+      "opening_hours": "11:00〜22:30（最后点餐 21:30）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "sobashiki-mark-city": {
+      "name": "石磨二八荞麦面 Sobashiki",
+      "description": "可享用石磨江户前二八荞麦面和四季食材的荞麦面店。位于涩谷Mark City 4楼。",
+      "address": "东京都涩谷区道玄坂1-12-3 涩谷Mark City 4F",
+      "opening_hours": "11:00〜22:30（最后点餐 21:30）",
+      "area": "涩谷站西口・道玄坂"
+    },
+    "shibuya-yokocho": {
+      "name": "涩谷横丁",
+      "description": "24小时营业的美食横丁，汇集北海道至冲绳各地“食市”、韩国食市、力士餐和纯咖啡&小酒吧等店铺。位于MIYASHITA PARK South 1楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK South 1F",
+      "opening_hours": "24小时营业",
+      "area": "涩谷站北侧"
+    },
+    "dadai-miyashita-park": {
+      "name": "DADAÏ THAI VIETNAMESE DIM SUM",
+      "description": "融合泰国菜、越南菜与点心的现代亚洲餐厅。位于MIYASHITA PARK North 1楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK North 1F",
+      "opening_hours": "周一至周五 11:30〜15:00，17:00〜23:00（最后点餐 餐食22:00，饮品22:30），周六 11:30〜23:00（最后点餐 餐食22:00，饮品22:30），周日及节假日 11:30〜22:00（最后点餐 餐食21:00，饮品21:30）",
+      "area": "涩谷站北侧"
+    },
+    "miyashita-cafe": {
+      "name": "MIYASHITA CAFE",
+      "description": "福冈软冰淇淋专门咖啡馆“Daimyo Softcream”的新业态。位于MIYASHITA PARK South 2楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK South 2F",
+      "opening_hours": "11:00〜21:00（最后点餐 21:00）",
+      "area": "涩谷站北侧"
+    },
+    "pain-et-espresso-machiawase": {
+      "name": "面包、浓缩咖啡与会面",
+      "description": "主打适合约会碰面的面包咖啡馆，另有鸡蛋限定料理。位于MIYASHITA PARK South 2楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK South 2F",
+      "opening_hours": "8:00〜21:00（最后点餐 20:00）",
+      "area": "涩谷站北侧"
+    },
+    "cafe-kitsune-miyashita-park": {
+      "name": "Café Kitsuné（MIYASHITA PARK）",
+      "description": "时尚品牌“Maison Kitsuné”旗下咖啡馆，供应自家烘焙咖啡。位于MIYASHITA PARK North 2楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK North 2F",
+      "opening_hours": "11:00〜21:00（最后点餐 20:30）",
+      "area": "涩谷站北侧"
+    },
+    "tenroin-cafe-shibuya": {
+      "name": "天狼院咖啡SHIBUYA",
+      "description": "天狼院书店的书籍咖啡馆，可办公学习，也举办讲座和工作坊。位于MIYASHITA PARK South 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK South 3F",
+      "opening_hours": "11:00〜21:00（最后点餐 20:30）",
+      "area": "涩谷站北侧"
+    },
+    "kinniku-shokudo-miyashita-park": {
+      "name": "肌肉食堂（MIYASHITA PARK）",
+      "description": "专门供应高蛋白、低糖、低热量料理的餐厅。位于MIYASHITA PARK South 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK South 3F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站北侧"
+    },
+    "panda-express-miyashita-park": {
+      "name": "Panda Express（MIYASHITA PARK）",
+      "description": "1983年诞生于加州的美式中餐连锁店。位于MIYASHITA PARK South 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK South 3F",
+      "opening_hours": "平日 11:00〜22:30，周六日及节假日 10:30〜22:30",
+      "area": "涩谷站北侧"
+    },
+    "maguro-market-miyashita-park": {
+      "name": "MAGURO MARKET",
+      "description": "以金枪鱼为主的夏威夷盖饭和寿司卷店。位于MIYASHITA PARK South 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK South 3F",
+      "opening_hours": "平日 11:00〜22:30，周六日及节假日10:30〜22:30（最后点餐 21:30）",
+      "area": "涩谷站北侧"
+    },
+    "new-light-miyashita-park": {
+      "name": "NEW LIGHT",
+      "description": "以柴火烤肉为招牌、供应欧洲单点料理的餐厅。位于MIYASHITA PARK North 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK North 3F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站北侧"
+    },
+    "aoyama-shanwei-miyashita-park": {
+      "name": "青山 Shanwei（MIYASHITA PARK）",
+      "description": "使用秘传香料的中国家常菜餐厅，青山人气店的新业态。位于MIYASHITA PARK North 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK North 3F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站北侧"
+    },
+    "hainan-jeefan-5-miyashita-park": {
+      "name": "海南鸡饭食堂5",
+      "description": "在麻布十番和惠比寿广受喜爱的新加坡海南鸡饭专门店。位于MIYASHITA PARK North 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK North 3F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "涩谷站北侧"
+    },
+    "ushitora-stand-miyashita-park": {
+      "name": "Ushitora STAND",
+      "description": "供应栃木“Ushitora Brewery”精酿啤酒和栃木饺子。位于MIYASHITA PARK North 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK North 3F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:30）",
+      "area": "涩谷站北侧"
+    },
+    "gran-sol-tokyo": {
+      "name": "GRAN SOL TOKYO",
+      "description": "供应西班牙圣塞巴斯蒂安知名小吃串的西班牙餐吧，首次进驻日本。位于MIYASHITA PARK North 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK North 3F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站北侧"
+    },
+    "dra-eightman-miyashita-park": {
+      "name": "DRA Eightman",
+      "description": "涩谷意式餐吧“涩DRA”的新业态，菜品融入和风元素。位于MIYASHITA PARK North 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK North 3F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "涩谷站北侧"
+    },
+    "miyashita-naru": {
+      "name": "宫下 成Ru",
+      "description": "宇田川町居酒屋“成Ru”的新业态，招牌是铁板高汤玉子烧和日本酒。位于MIYASHITA PARK North 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK North 3F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站北侧"
+    },
+    "shibuya-winery-tokyo": {
+      "name": "涩谷酒庄东京",
+      "description": "附设酿造所的葡萄酒餐吧，可享用现场酿造的葡萄酒与瘦肉料理。位于MIYASHITA PARK North 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK North 3F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷站北侧"
+    },
+    "kith-treats-miyashita-park": {
+      "name": "Kith Treats（MIYASHITA PARK）",
+      "description": "来自纽约的麦片冰淇淋吧。位于MIYASHITA PARK North 2楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK North 2F",
+      "opening_hours": "11:00〜21:00（最后点餐 20:50）",
+      "area": "涩谷站北侧"
+    },
+    "the-matcha-tokyo-miyashita-park": {
+      "name": "THE MATCHA TOKYO（MIYASHITA PARK）",
+      "description": "供应有机抹茶饮品和餐点的抹茶咖啡馆。位于MIYASHITA PARK South 2楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK South 2F",
+      "opening_hours": "11:00〜21:00（最后点餐 20:45）",
+      "area": "涩谷站北侧"
+    },
+    "vegego-miyashita-park": {
+      "name": "VEGEGO 오늘의 식단&CAFÉ",
+      "description": "以定食形式供应韩国家常菜的咖啡食堂。位于MIYASHITA PARK South 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK South 3F",
+      "opening_hours": "平日 11:00〜22:30，周六日及节假日10:30〜22:30（最后点餐 21:30）",
+      "area": "涩谷站北侧"
+    },
+    "obon-de-gohan-miyashita-park": {
+      "name": "Obon de Gohan（MIYASHITA PARK）",
+      "description": "将手工料理以托盘定食形式供应的定食咖啡馆。位于MIYASHITA PARK North 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK North 3F",
+      "opening_hours": "11:00〜23:00（最后点餐 21:45）",
+      "area": "涩谷站北侧"
+    },
+    "jbs-tokyo-miyashita-park": {
+      "name": "JB's TOKYO（MIYASHITA PARK）",
+      "description": "连面包、番茄酱和酸黄瓜都自制的smash汉堡专门店。位于MIYASHITA PARK South 2楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK South 2F",
+      "opening_hours": "11:00〜21:00（最后点餐 20:30）",
+      "area": "涩谷站北侧"
+    },
+    "pizza-slice-miyashita-park": {
+      "name": "PIZZA SLICE（MIYASHITA PARK）",
+      "description": "按片供应直径50厘米纽约风格披萨的店。位于MIYASHITA PARK South 3楼。",
+      "address": "东京都涩谷区神宫前6-20-10 MIYASHITA PARK South 3F",
+      "opening_hours": "11:00〜22:30（最后点餐 21:30）",
+      "area": "涩谷站北侧"
+    },
+    "antico-caffe-atre-ebisu": {
+      "name": "Antico Caffè Al Avis（atre惠比寿）",
+      "description": "以意大利Bar为概念的咖啡馆，供应帕尼尼和甜点。位于atre惠比寿1楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 1F",
+      "opening_hours": "7:00〜22:00（最后点餐 21:30）",
+      "area": "惠比寿站"
+    },
+    "blue-bottle-atre-ebisu": {
+      "name": "蓝瓶咖啡（atre惠比寿）",
+      "description": "按单手冲咖啡并供应季节糕点的咖啡店。位于atre惠比寿1楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 1F",
+      "opening_hours": "8:00〜21:00",
+      "area": "惠比寿站"
+    },
+    "kamukura-atre-ebisu": {
+      "name": "道顿堀神座（atre惠比寿）",
+      "description": "由法餐厨师出身的创始人研制汤头的拉面店。位于atre惠比寿2楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 2F",
+      "opening_hours": "10:00〜23:30（最后点餐 23:00）",
+      "area": "惠比寿站"
+    },
+    "sembikiya-atre-ebisu": {
+      "name": "千疋屋（atre惠比寿）",
+      "description": "销售时令水果并附设水果甜品店。位于atre惠比寿3楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 3F",
+      "opening_hours": "10:00〜21:00（水果甜品店 最后点餐 20:30）",
+      "area": "惠比寿站"
+    },
+    "harbs-atre-ebisu": {
+      "name": "HARBS（atre惠比寿）",
+      "description": "从约50种配方中推出当季蛋糕的鲜奶油蛋糕咖啡馆。位于atre惠比寿4楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 4F",
+      "opening_hours": "11:00〜20:00（最后点餐 19:00）",
+      "area": "惠比寿站"
+    },
+    "kushinobo-atre-ebisu": {
+      "name": "串之坊（atre惠比寿）",
+      "description": "每串食材各异的炸串店，设有吧台座位，适合独自用餐。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 餐食21:00，饮品21:30）",
+      "area": "惠比寿站"
+    },
+    "saikabo-atre-ebisu": {
+      "name": "妻家房（atre惠比寿）",
+      "description": "以韩国家庭传承风味为特色的韩国餐厅。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 餐食21:00，饮品21:30）",
+      "area": "惠比寿站"
+    },
+    "mango-tree-cafe-atre-ebisu": {
+      "name": "Mango Tree Cafe（atre惠比寿）",
+      "description": "曼谷“Mango Tree”的姊妹店，供应打抛饭、泰式炒河粉等。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "惠比寿站"
+    },
+    "aoba-gyutan-atre-ebisu": {
+      "name": "仙台牛舌 青叶（atre惠比寿）",
+      "description": "可搭配大和芋泥享用独家熟成牛舌。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "惠比寿站"
+    },
+    "ebisu-katsusai": {
+      "name": "惠比寿 Katsusai",
+      "description": "使用100%米糠油炸制的炸猪排专门店。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "惠比寿站"
+    },
+    "kashunan-atre-ebisu": {
+      "name": "花旬庵",
+      "description": "可享用荞麦面、时令料理与美酒的和食店。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "惠比寿站"
+    },
+    "komeraku-atre-ebisu": {
+      "name": "Komeraku（atre惠比寿）",
+      "description": "供应创意高汤茶泡饭套餐和乡土料理配乡土汤的套餐。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:30）",
+      "area": "惠比寿站"
+    },
+    "mumbai-dining-atre-ebisu": {
+      "name": "印度料理 Mumbai Dining（atre惠比寿）",
+      "description": "供应正宗咖喱与印度传统甜点“Mithai”的印度餐厅。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "惠比寿站"
+    },
+    "tsubame-grill-atre-ebisu": {
+      "name": "燕子Grill（atre惠比寿）",
+      "description": "以淋上炖牛肉的汉堡肉排为招牌的西餐厅。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "惠比寿站"
+    },
+    "awkitchen-grill-bar-atre-ebisu": {
+      "name": "AWkitchen GRILL&BAR",
+      "description": "以签约农户蔬菜制作的意面和“农园香蒜鳀鱼热蘸酱”为招牌的意大利餐厅。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 餐食21:00，饮品21:30）",
+      "area": "惠比寿站"
+    },
+    "tohoko-atre-ebisu": {
+      "name": "中华时令料理 东方红（atre惠比寿）",
+      "description": "以四川菜和粤菜为主的中餐厅，也供应药膳火锅。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:00）",
+      "area": "惠比寿站"
+    },
+    "tanto-tanto-osteria-atre-ebisu": {
+      "name": "Tanto Tanto Osteria",
+      "description": "拥有30多年历史的意大利餐厅姊妹店，提供4种面包自助。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 餐食21:00，饮品21:30）",
+      "area": "惠比寿站"
+    },
+    "ginza-lion-atre-ebisu": {
+      "name": "银座狮子（atre惠比寿）",
+      "description": "可享用生啤和西式料理的啤酒馆，以宽敞沙发座位为主。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 餐食21:15，饮品21:30）",
+      "area": "惠比寿站"
+    },
+    "kokappo-ohashi-atre-ebisu": {
+      "name": "小割烹 Ohashi（atre惠比寿）",
+      "description": "以京都石塀小路旅馆为意象的和食店。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 餐食21:00，饮品21:30）",
+      "area": "惠比寿站"
+    },
+    "sushi-kyotatsu-atre-ebisu": {
+      "name": "寿司京辰（atre惠比寿）",
+      "description": "以赤醋饭握制日本天然生蓝鳍金枪鱼、自制星鳗等的江户前寿司。位于atre惠比寿6楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 6F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:30）",
+      "area": "惠比寿站"
+    },
+    "shake-shack-atre-ebisu": {
+      "name": "Shake Shack（atre惠比寿）",
+      "description": "供应汉堡、热狗和现做甜品的汉堡餐厅。位于atre惠比寿西馆1楼。",
+      "address": "东京都涩谷区惠比寿南1-6-1 atre惠比寿西馆 1F",
+      "opening_hours": "10:00〜22:00（最后点餐 21:30）",
+      "area": "惠比寿站"
+    },
+    "sarutahiko-coffee-atre-ebisu": {
+      "name": "猿田彦咖啡（atre惠比寿）",
+      "description": "以“一杯就能带来幸福的咖啡店”为目标的精品咖啡店。位于atre惠比寿西馆1楼。",
+      "address": "东京都涩谷区惠比寿南1-6-1 atre惠比寿西馆 1F",
+      "opening_hours": "8:00〜22:00",
+      "area": "惠比寿站"
+    },
+    "pariya-atre-ebisu": {
+      "name": "PARIYA Delicatessen（atre惠比寿）",
+      "description": "1996年创业的熟食店，熟菜和便当可外带也可堂食。位于atre惠比寿西馆2楼。",
+      "address": "东京都涩谷区惠比寿南1-6-1 atre惠比寿西馆 2F",
+      "opening_hours": "10:00〜21:00（最后点餐 餐食20:00，饮品20:30）",
+      "area": "惠比寿站"
+    },
+    "kimijimaya-atre-ebisu": {
+      "name": "惠比寿 君岛屋",
+      "description": "1892年创业的“横滨君岛屋”开设的精选酒铺，附设立饮吧。位于atre惠比寿西馆4楼。",
+      "address": "东京都涩谷区惠比寿南1-6-1 atre惠比寿西馆 4F",
+      "opening_hours": "10:00〜22:00（最后点餐 餐食21:00，饮品21:30）",
+      "area": "惠比寿站"
+    },
+    "le-grenier-a-pain-atre-ebisu": {
+      "name": "Le Grenier à Pain（atre惠比寿）",
+      "description": "曾于2010年和2015年获巴黎法棍大赛冠军的面包店。位于atre惠比寿西馆4楼。",
+      "address": "东京都涩谷区惠比寿南1-6-1 atre惠比寿西馆 4F",
+      "opening_hours": "10:00〜21:00（最后点餐 21:00）",
+      "area": "惠比寿站"
+    },
+    "din-tai-fung-atre-ebisu": {
+      "name": "鼎泰丰（atre惠比寿）",
+      "description": "创立于台北、以小笼包为招牌的点心餐厅。位于atre惠比寿西馆7楼。",
+      "address": "东京都涩谷区惠比寿南1-6-1 atre惠比寿西馆 7F",
+      "opening_hours": "11:00〜22:00（最后点餐 21:15）",
+      "area": "惠比寿站"
+    },
+    "garden-white-atre-ebisu": {
+      "name": "Garden White",
+      "description": "供应店内自制意面和加州风格蔬菜香草熟食的餐厅。位于atre惠比寿西馆8楼。",
+      "address": "东京都涩谷区惠比寿南1-6-1 atre惠比寿西馆 8F",
+      "opening_hours": "11:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "惠比寿站"
+    },
+    "gelato-pique-cafe-atre-ebisu": {
+      "name": "gelato pique cafe creperie（atre惠比寿）",
+      "description": "家居服品牌以“大人的甜点”为概念开设的可丽饼店。位于atre惠比寿西馆2楼。",
+      "address": "东京都涩谷区惠比寿南1-6-1 atre惠比寿西馆 2F",
+      "opening_hours": "10:00〜21:00",
+      "area": "惠比寿站"
+    },
+    "le-bar-a-vin-52-atre-ebisu": {
+      "name": "Le Bar à Vin 52 AZABU TOKYO（atre惠比寿）",
+      "description": "由超市成城石井打造的葡萄酒吧。位于atre惠比寿西馆4楼。",
+      "address": "东京都涩谷区惠比寿南1-6-1 atre惠比寿西馆 4F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "惠比寿站"
+    },
+    "salon-bake-and-tea-atre-ebisu": {
+      "name": "SALON BAKE & TEA（atre惠比寿）",
+      "description": "可享用季节芭菲和下午茶的茶沙龙。位于atre惠比寿西馆3楼。",
+      "address": "东京都涩谷区惠比寿南1-6-1 atre惠比寿西馆 3F",
+      "opening_hours": "11:00〜20:00（最后点餐 19:00）",
+      "area": "惠比寿站"
+    },
+    "the-matcha-tokyo-atre-ebisu": {
+      "name": "THE MATCHA TOKYO（atre惠比寿）",
+      "description": "有机抹茶饮品与甜品专门店。位于atre惠比寿3楼。",
+      "address": "东京都涩谷区惠比寿南1-5-5 atre惠比寿 3F",
+      "opening_hours": "10:00〜20:00",
+      "area": "惠比寿站"
+    },
+    "bacari-atre-ebisu": {
+      "name": "Bacara（atre惠比寿）",
+      "description": "供应威尼斯料理和自然酒，吧台陈列30多种小碟与熟菜。位于atre惠比寿西馆4楼。",
+      "address": "东京都涩谷区惠比寿南1-6-1 atre惠比寿西馆 4F",
+      "opening_hours": "11:00〜23:00",
+      "area": "惠比寿站"
+    },
+    "jose-luis-shibuya": {
+      "name": "José Luis",
+      "description": "1957年创立于马德里的西班牙餐厅首家日本店。位于涩谷Scramble Square 13楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 13F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "与涩谷站直通"
+    },
+    "okonomi-tamachan-scramble-square": {
+      "name": "大阪烧 Tamachan（涩谷Scramble Square）",
+      "description": "供应“Tamachan Deluxe”、铁板内脏等铁板料理以及韩国小菜。位于涩谷Scramble Square 13楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 13F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "与涩谷站直通"
+    },
+    "teppanyaki-10-shibuya": {
+      "name": "TEPPANYAKI 10（涩谷Scramble Square）",
+      "description": "开放式厨房的铁板烧店，设有吧台与餐桌座位。位于涩谷Scramble Square 12楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 12F",
+      "opening_hours": "午餐 11:00〜15:30（最后点餐 14:30），晚餐 17:00〜23:00（最后点餐 21:00）",
+      "area": "与涩谷站直通"
+    },
+    "toriya-kou-neo-shibuya": {
+      "name": "鸟屋幸 NEO",
+      "description": "使用原创品牌鸡“匠之大山鸡”的烤鸡串店。位于涩谷Scramble Square 12楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 12F",
+      "opening_hours": "午餐 11:00〜15:30（最后点餐 14:30），晚餐 17:00〜23:00（最后点餐 22:00）",
+      "area": "与涩谷站直通"
+    },
+    "sushi-matsue-shibuya": {
+      "name": "寿司 松荣（涩谷Scramble Square）",
+      "description": "在惠比寿经营逾50年的寿司店，以从小菜开始的主厨发办套餐为主。位于涩谷Scramble Square 12楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 12F",
+      "opening_hours": "午餐 11:00〜15:00（最后点餐 14:30），晚餐 17:00〜23:00（最后点餐 21:30）",
+      "area": "与涩谷站直通"
+    },
+    "tempura-tentora-shibuya": {
+      "name": "天妇罗 天寅（涩谷Scramble Square）",
+      "description": "可用香槟搭配现炸天妇罗的餐吧风格餐厅。位于涩谷Scramble Square 13楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 13F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "与涩谷站直通"
+    },
+    "crisp-salad-works-scramble-square": {
+      "name": "CRISP SALAD WORKS（涩谷Scramble Square）",
+      "description": "可从约30种配料中自选的定制沙拉专门店。位于涩谷Scramble Square 2楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 2F",
+      "opening_hours": "10:00〜22:00",
+      "area": "与涩谷站直通"
+    },
+    "paradise-lounge-shibuya": {
+      "name": "Paradise Lounge",
+      "description": "俯瞰涩谷的音乐酒吧，空间由Tom Dixon团队设计，音乐由田中知之（FPM）选曲。位于涩谷Scramble Square 45楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 45F",
+      "opening_hours": "10:00〜22:30（最后点餐 22:00）",
+      "area": "与涩谷站直通"
+    },
+    "hanwarai-shibuya": {
+      "name": "半笑",
+      "description": "神宫前荞麦面店“玉笑”首次进驻商业设施的分店，也供应素食荞麦面。位于涩谷Scramble Square 12楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 12F",
+      "opening_hours": "午餐 11:00〜15:30（最后点餐 14:30），晚餐 17:00〜21:00（最后点餐 20:00），周一休息",
+      "area": "与涩谷站直通"
+    },
+    "din-tai-fung-scramble-square": {
+      "name": "鼎泰丰（涩谷Scramble Square）",
+      "description": "总店位于台北、以小笼包为招牌的点心餐厅。位于涩谷Scramble Square 13楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 13F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "与涩谷站直通"
+    },
+    "shabu-shabu-tsukada-shibuya": {
+      "name": "涮锅 Tsukada（涩谷Scramble Square）",
+      "description": "以“一人一锅”享用日本国产黑毛和牛与时令蔬菜的涮锅店。位于涩谷Scramble Square 12楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 12F",
+      "opening_hours": "午餐 11:00〜15:00（最后点餐 14:30），晚餐 17:00〜23:00（最后点餐 22:00）",
+      "area": "与涩谷站直通"
+    },
+    "ocha-room-ashita-itoen": {
+      "name": "ocha room ashita ITOEN",
+      "description": "伊藤园旗下茶饮甜品咖啡馆，供应店内现做蕨饼。位于涩谷Scramble Square 10楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 10F",
+      "opening_hours": "10:00〜21:00",
+      "area": "与涩谷站直通"
+    },
+    "smith-teamaker-shibuya": {
+      "name": "SMITH TEAMAKER SHIBUYA TASTING ROOM",
+      "description": "可品尝Smith Teamaker红茶、绿茶和花草茶的商店兼咖啡馆。位于涩谷Scramble Square 4楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 4F",
+      "opening_hours": "10:00〜21:00",
+      "area": "与涩谷站直通"
+    },
+    "arizuki-scramble-square": {
+      "name": "蚁月（涩谷Scramble Square）",
+      "description": "2003年创立于惠比寿的牛杂锅店，有味噌等6种口味。位于涩谷Scramble Square 13楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 13F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "与涩谷站直通"
+    },
+    "kagurazaka-saryo-scramble-square": {
+      "name": "神乐坂 茶寮（涩谷Scramble Square）",
+      "description": "神乐坂独栋咖啡馆旗下的和风咖啡馆，可透过窗户俯瞰涩谷。位于涩谷Scramble Square 14楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 14F",
+      "opening_hours": "10:00〜23:00",
+      "area": "与涩谷站直通"
+    },
+    "awkitchen-figlia-shibuya": {
+      "name": "PASTA HOUSE AWkitchen figlia（涩谷Scramble Square）",
+      "description": "供应生意面和各地生产者直送蔬菜的意面餐厅。位于涩谷Scramble Square 13楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 13F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "与涩谷站直通"
+    },
+    "la-coquina-cerveceria-shibuya": {
+      "name": "La Coquina cervecería（涩谷Scramble Square）",
+      "description": "可享用蒸、烤等时令贝类料理的休闲西班牙餐厅。位于涩谷Scramble Square 13楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 13F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:30）",
+      "area": "与涩谷站直通"
+    },
+    "kushinobo-scramble-square": {
+      "name": "串之坊（涩谷Scramble Square）",
+      "description": "1950年创业的炸串专门店，从经典到创意一应俱全。位于涩谷Scramble Square 12楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 12F",
+      "opening_hours": "午餐 11:00〜15:00（最后点餐 14:30），晚餐 17:00〜23:00（最后点餐 22:00）",
+      "area": "与涩谷站直通"
+    },
+    "rokumei-coffee-shibuya": {
+      "name": "ROKUMEI COFFEE CO.（涩谷Scramble Square）",
+      "description": "来自奈良的自家烘焙精品咖啡专门店。位于涩谷Scramble Square 2楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 2F",
+      "opening_hours": "平日 8:00〜21:00，周六日及节假日 9:00〜21:00",
+      "area": "与涩谷站直通"
+    },
+    "annas-by-landtmann-shibuya": {
+      "name": "ANNA'S by Landtmann",
+      "description": "由1873年创业的维也纳老字号“Café Landtmann”监修的咖啡馆。位于涩谷Scramble Square 6楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 6F",
+      "opening_hours": "10:00〜21:00",
+      "area": "与涩谷站直通"
+    },
+    "between-yomogi-stand-shibuya": {
+      "name": "BETWEEN by THE YOMOGI STAND",
+      "description": "供应以熊本阿苏种植的发酵艾草制作饮品的饮料站。位于涩谷Scramble Square 7楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 7F",
+      "opening_hours": "11:00〜20:00",
+      "area": "与涩谷站直通"
+    },
+    "moheji-scramble-square": {
+      "name": "MOHEJI（涩谷Scramble Square）",
+      "description": "“月岛文字烧 Moheji”开设的融入法餐元素的文字烧店。位于涩谷Scramble Square 12楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 12F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "与涩谷站直通"
+    },
+    "alain-ducasse-chocolat-shibuya": {
+      "name": "Alain Ducasse Chocolat Paris（涩谷Scramble Square）",
+      "description": "由名厨Alain Ducasse打造的巧克力与饼干店，附设咖啡座。位于涩谷Scramble Square 1楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 1F",
+      "opening_hours": "10:00〜21:00（最后点餐 20:30）",
+      "area": "与涩谷站直通"
+    },
+    "tsurutontan-scramble-square": {
+      "name": "TsuruTonTan UDON NOODLE Brasserie（涩谷Scramble Square）",
+      "description": "供应劲道乌冬面、日本料理单品和酒饮的乌冬专门店。位于涩谷Scramble Square 13楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 13F",
+      "opening_hours": "11:00〜23:00（最后点餐 22:00）",
+      "area": "与涩谷站直通"
+    },
+    "real-drip-coffee-no12-shibuya": {
+      "name": "REAL DRIP COFFEE No.12 by 上岛咖啡店",
+      "description": "运用上岛咖啡店知识与技术的咖啡馆。位于涩谷Scramble Square 5楼。",
+      "address": "东京都涩谷区涩谷2-24-12 涩谷Scramble Square 5F",
+      "opening_hours": "10:00〜21:00",
+      "area": "与涩谷站直通"
+    },
+    "ivy-place": {
+      "name": "IVY PLACE",
+      "description": "位于代官山T-SITE内的餐厅，从早餐营业至晚餐。",
+      "address": "东京都涩谷区猿乐町16-15",
+      "opening_hours": "早餐 8:00〜11:30（最后点餐 10:45），午餐 11:30〜16:00（最后点餐 15:00），晚餐 平日 18:00〜23:00（最后点餐 22:00），周六日及节假日 17:30〜23:00（最后点餐 22:00）",
+      "area": "代官山・旧山手通"
+    },
+    "smokehouse-harajuku": {
+      "name": "SMOKEHOUSE",
+      "description": "位于猫街二楼的烟熏料理餐厅。",
+      "address": "东京都涩谷区神宫前5-17-13 2F",
+      "opening_hours": "11:30〜22:00（最后点餐 21:00）",
+      "area": "原宿・猫街"
+    },
+    "hikiniku-to-come-shibuya": {
+      "name": "挽肉与米 涩谷",
+      "description": "供应现绞现烤汉堡肉与现煮米饭的专门店，需在线登记排号。",
+      "address": "东京都涩谷区道玄坂2-28-1 椎津大厦 3F",
+      "opening_hours": "11:00〜15:00，17:00〜21:00，周三休息",
+      "area": "涩谷・道玄坂"
+    },
+    "caffe-michelangelo-daikanyama": {
+      "name": "Caffè Michelangelo",
+      "description": "Hiramatsu经营的代官山咖啡馆，可在300年树龄榉树下的店内或露台小憩。",
+      "address": "东京都涩谷区猿乐町29-3",
+      "opening_hours": "平日 11:00〜22:00（最后点餐 21:15），周六日及节假日 10:30〜22:00（最后点餐 21:15），周三休息",
+      "area": "代官山・旧山手通"
+    },
+    "fuunji-shinjuku-honten": {
+      "name": "风云儿 新宿本店",
+      "description": "位于代代木2丁目的拉面与沾面店，仅15个吧台座位，汤售完即止。",
+      "address": "东京都涩谷区代代木2-14-3 北斗第一大厦 1F",
+      "opening_hours": "11:00〜15:00，17:00〜21:00（汤售完即止），全年无休",
+      "area": "代代木・新宿站南口"
+    },
+    "udon-shin-yoyogi": {
+      "name": "乌冬 慎",
+      "description": "位于代代木2丁目的乌冬面店，可从新宿站南侧步行前往。",
+      "address": "东京都涩谷区代代木2-20-16 相马大厦 1F",
+      "opening_hours": "11:00〜22:00（最后点餐 22:00）",
+      "area": "代代木・新宿站南口"
+    },
+    "reikyo-tomigaya": {
+      "name": "台湾料理 丽乡（富谷）",
+      "description": "距代代木公园站和代代木八幡站步行5分钟的台湾餐厅。",
+      "address": "东京都涩谷区富谷1-14-18 House池田 1F",
+      "opening_hours": "周二至周五 11:30〜14:00，17:00〜23:20（最后点餐 餐食22:30，饮品22:50），周六日及节假日 12:00〜14:40，17:00〜22:20，周一休息",
+      "area": "富谷・代代木公园"
+    },
+    "camelback-tomigaya": {
+      "name": "CAMELBACK sandwich&espresso",
+      "description": "位于神山町的三明治与浓缩咖啡店，CAMELBACK TOKYO旗舰店。",
+      "address": "东京都涩谷区神山町42-2",
+      "opening_hours": "8:00〜18:00",
+      "area": "神山町・奥涩谷"
+    },
+    "biocafe-shibuya": {
+      "name": "BiOcafe",
+      "description": "使用无农药、无化肥蔬菜的有机咖啡餐厅，也有纯素和无麸质餐点。",
+      "address": "东京都涩谷区宇田川町16-14 Patio I 1F",
+      "opening_hours": "午餐 11:00〜16:00（最后点餐 15:30），咖啡 15:30〜18:00，晚餐 18:00〜23:00（最后点餐 餐食22:00，饮品22:30）",
+      "area": "涩谷・宇田川町"
+    },
+    "pain-to-espresso-to-omotesando": {
+      "name": "面包与浓缩咖啡与",
+      "description": "位于表参道后街的面包咖啡馆，属于“面包与浓缩咖啡与”品牌。",
+      "address": "东京都涩谷区神宫前3-4-9",
+      "opening_hours": "8:00〜19:00（最后点餐 18:30），不定期休息",
+      "area": "表参道・神宫前"
+    },
+    "crepe-to-espresso-to-jingumae": {
+      "name": "可丽饼与浓缩咖啡与",
+      "description": "“面包与浓缩咖啡与”旗下的可丽饼店。",
+      "address": "东京都涩谷区神宫前4-13-20",
+      "opening_hours": "11:00〜18:00，不定期休息",
+      "area": "表参道・神宫前"
+    },
+    "crepe-to-espresso-to-reiwa": {
+      "name": "可丽饼与浓缩咖啡与 ～Reiwa～",
+      "description": "“可丽饼与浓缩咖啡与”位于涩谷1丁目的店铺。",
+      "address": "东京都涩谷区涩谷1-11-1 Hulic涩谷美竹通大厦",
+      "opening_hours": "11:00〜18:00，不定期休息",
+      "area": "涩谷・宫益坂"
+    },
+    "streamer-coffee-shibuya": {
+      "name": "STREAMER COFFEE COMPANY 涩谷",
+      "description": "2010年创立的STREAMER COFFEE COMPANY首店兼旗舰店。",
+      "address": "东京都涩谷区涩谷1-20-28",
+      "opening_hours": null,
+      "area": "涩谷・宫下公园周边"
+    },
+    "legato-shibuya": {
+      "name": "Cafe Legato",
+      "description": "位于道玄坂上方大楼15层、可俯瞰涩谷街景的餐厅，设220席，也供应季节下午茶。",
+      "address": "东京都涩谷区圆山町3-6 E・Space Tower 15F",
+      "opening_hours": null,
+      "area": "涩谷・圆山町"
+    },
+    "tableaux-daikanyama": {
+      "name": "TABLEAUX",
+      "description": "Global-Dining经营的代官山晚餐餐厅。",
+      "address": "东京都涩谷区猿乐町11-6",
+      "opening_hours": "17:30〜23:30（最后点餐 餐食22:30，饮品23:00），全年无休",
+      "area": "代官山"
     }
   }
 }

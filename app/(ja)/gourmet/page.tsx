@@ -2,6 +2,7 @@ import { Metadata } from "next"
 import { FC } from "react"
 import { Breadcrumbs } from "@/components/elements/breadcrumbs"
 import { Section } from "@/components/elements/content"
+import { GourmetNavigation } from "@/components/elements/gourmet"
 import { PlaceList } from "@/components/elements/place-list"
 import { getGourmetPlaces, places } from "@/lib/data"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
@@ -39,6 +40,8 @@ const Page: FC = async () => {
         level={1}
         title={t.gourmet.listHeading}
       >
+        {/* 一覧が長いため、エリア別・施設別ページへのリンクは見出し直後に置く */}
+        <GourmetNavigation />
         {GENRES.map((genre) => (
           <Section
             id={genre}

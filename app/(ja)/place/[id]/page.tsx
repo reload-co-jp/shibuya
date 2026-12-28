@@ -10,8 +10,11 @@ import {
   LinkList,
 } from "@/components/elements/breadcrumbs"
 import { ContentList, Section } from "@/components/elements/content"
+import { gourmetBuildingLink } from "@/components/elements/gourmet"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 import {
+  getGourmetBuildingOf,
+  getGourmetBuildings,
   getGuidesByPlace,
   getNearbyHotels,
   getNearbyPlaces,
@@ -24,7 +27,7 @@ import {
 } from "@/lib/data"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { SITE_URL } from "@/lib/json-ld"
-import { PlaceType } from "@/lib/types"
+import { GOURMET_BUILDINGS, PlaceType } from "@/lib/types"
 
 // 施設種別ごとのSchema.org型。汎用施設(商業施設・遊園地等)は種別から判別できないためPlace
 const SCHEMA_TYPES: Record<PlaceType, string> = {
@@ -117,6 +120,13 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const categories = getPlaceCategories(place.id)
   const nearby = getNearbyPlaces(place)
   const guides = getGuidesByPlace(place.id)
+  // 飲食店は入居施設の、施設は自身のグルメ一覧へリンク
+  const building = place.genre
+    ? getGourmetBuildingOf(original)
+    : getGourmetBuildings().find(
+        (id) => GOURMET_BUILDINGS[id].placeId === place.id
+      )
+  const buildingLink = building && gourmetBuildingLink(locale, building)
   // 周辺のスポットに出したものは除き、同じジャンル(グルメ以外は施設全体)の残りを出す
   const otherPlaces = places.filter(
     (other) =>
@@ -261,6 +271,16 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
               style={{ color: "var(--accent)" }}
             >
               {t.area.link(t.areas[area])}
+            </Link>
+          </p>
+        )}
+        {buildingLink && (
+          <p style={{ fontSize: ".85rem", margin: ".6rem 0 0" }}>
+            <Link
+              href={localePath(locale, buildingLink.href)}
+              style={{ color: "var(--accent)" }}
+            >
+              {buildingLink.name} →
             </Link>
           </p>
         )}

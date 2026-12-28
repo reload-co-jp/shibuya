@@ -2,11 +2,16 @@ import { MetadataRoute } from "next"
 import {
   contents,
   getArchiveMonths,
+  getAreaGourmetGenres,
+  getAreaGourmetPlaces,
   getAreaGroupContents,
   getAreaGroups,
+  getBuildingGourmetPlaces,
   getContentsByArea,
   getContentsByCategory,
   getContentsByPlace,
+  getGourmetAreas,
+  getGourmetBuildings,
   getGourmetPlaces,
   getLatestContents,
   getPlacesByType,
@@ -101,6 +106,18 @@ const pages = (): Page[] => [
   ...(Object.keys(GOURMET_GENRES) as GourmetGenre[]).map((genre) => ({
     url: `/gourmet/${genre}/`,
     lastModified: latestUpdate(getGourmetPlaces(genre)),
+  })),
+  ...getGourmetBuildings().map((building) => ({
+    url: `/gourmet/building/${building}/`,
+    lastModified: latestUpdate(getBuildingGourmetPlaces(building)),
+  })),
+  ...getGourmetAreas().map((area) => ({
+    url: `/area/${area}/gourmet/`,
+    lastModified: latestUpdate(getAreaGourmetPlaces(area)),
+  })),
+  ...getAreaGourmetGenres().map(({ area, genre }) => ({
+    url: `/area/${area}/gourmet/${genre}/`,
+    lastModified: latestUpdate(getAreaGourmetPlaces(area, genre)),
   })),
   ...places.map((place) => ({
     url: `/place/${place.id}/`,

@@ -4,7 +4,7 @@ import { PageAd, TransitionOverlay } from "@/components/elements/ad"
 import { LanguageSwitcher } from "@/components/elements/language-switcher"
 import { Footer, Header, Main, Nav, Title } from "@/components/elements/layout"
 import { Logo } from "@/components/elements/logo"
-import { display, heading } from "@/lib/fonts"
+import { display, heading, script } from "@/lib/fonts"
 import { getDictionary, HTML_LANG, localePath } from "@/lib/i18n"
 import { SITE_URL } from "@/lib/json-ld"
 import { getSisterSites, SISTER_SITES_HEADING } from "@/lib/sister-sites"
@@ -71,7 +71,7 @@ const RootLayout = async ({ children }: { children: React.ReactNode }) => {
   ].map((link) => ({ ...link, href: href(link.href) }))
   return (
     <html
-      className={`${heading.variable} ${display.variable}`}
+      className={`${heading.variable} ${display.variable} ${script.variable}`}
       lang={HTML_LANG[locale]}
     >
       <head>

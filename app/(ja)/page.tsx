@@ -84,18 +84,20 @@ const Page: FC = async () => {
             alt={t.home.heroAlt}
             fill
             priority
-            sizes="(min-width: 960px) 60vw, 100vw"
+            sizes="100vw"
             src="/images/hero.webp"
           />
-          <h1 className="hero__eyebrow">{t.home.heading}</h1>
-          <p className="hero__title">{t.home.hero}</p>
-          <div className="hero__actions">
-            <a className="button" href={href("/today/")}>
-              {t.nav.today} {formatShortDate(jstDateString(), true)}
-            </a>
-            <a className="button button--ghost" href={href("/weekend/")}>
-              {t.nav.weekend} →
-            </a>
+          <div className="container hero__copy">
+            <h1 className="hero__eyebrow">{t.home.heading}</h1>
+            <p className="hero__title">{t.home.hero}</p>
+            <div className="hero__actions">
+              <a className="button" href={href("/today/")}>
+                {t.nav.today} {formatShortDate(jstDateString(), true)}
+              </a>
+              <a className="button button--ghost" href={href("/weekend/")}>
+                {t.nav.weekend} →
+              </a>
+            </div>
           </div>
         </section>
         {featured && <FeatureStory content={featured} />}

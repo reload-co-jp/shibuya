@@ -1,7 +1,7 @@
 import { Metadata } from "next"
+import Image from "next/image"
 import { FC } from "react"
 import { JsonLd, LinkList } from "@/components/elements/breadcrumbs"
-import { CityScene } from "@/components/elements/city-scene"
 import Link from "next/link"
 import {
   ContentList,
@@ -80,7 +80,13 @@ const Page: FC = async () => {
       />
       <div className="lead">
         <section className="hero">
-          <CityScene label={t.home.heroAlt} />
+          <Image
+            alt={t.home.heroAlt}
+            fill
+            priority
+            sizes="100vw"
+            src="/images/hero.webp"
+          />
           <div className="container hero__copy">
             <h1 className="hero__eyebrow">{t.home.heading}</h1>
             <p className="hero__title">{t.home.hero}</p>

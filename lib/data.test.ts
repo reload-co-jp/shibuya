@@ -27,7 +27,14 @@ import {
   guides,
   getSeasonContents,
   getSeasonYear,
+  getAreaGourmetGenres,
+  getAreaGourmetPlaces,
   getAreaGroups,
+  getBuildingGourmetPlaces,
+  getGourmetAreas,
+  getGourmetBuildingOf,
+  getGourmetBuildings,
+  GOURMET_MIN_PLACES,
   getAreaGroupContents,
   SEASON_MIN_CONTENTS,
   AREA_GROUP_MIN_CONTENTS,
@@ -278,6 +285,30 @@ describe("data", () => {
       const items = getAreaGroupContents(area, group)
       expect(items.length).toBeGreaterThanOrEqual(AREA_GROUP_MIN_CONTENTS)
       expect(items.every((content) => content.area === area)).toBe(true)
+    }
+  })
+
+  it("グルメのエリア別・施設別ページはしきい値以上のみで、渋谷エリアは作らない", () => {
+    expect(getGourmetAreas()).toContain("ebisu")
+    expect(getGourmetAreas()).not.toContain("shibuya")
+    expect(getGourmetBuildings()).toContain("shibuya-hikarie")
+    for (const { area, genre } of getAreaGourmetGenres()) {
+      const items = getAreaGourmetPlaces(area, genre)
+      expect(items.length).toBeGreaterThanOrEqual(GOURMET_MIN_PLACES)
+      expect(items.every((place) => place.genre === genre)).toBe(true)
+    }
+    for (const building of getGourmetBuildings())
+      expect(getBuildingGourmetPlaces(building).length).toBeGreaterThanOrEqual(
+        GOURMET_MIN_PLACES
+      )
+  })
+
+  it("全店が同じ施設内のエリア×ジャンルは施設別ページと重複するため作らない", () => {
+    for (const { area, genre } of getAreaGourmetGenres()) {
+      const buildings = getAreaGourmetPlaces(area, genre).map(
+        getGourmetBuildingOf
+      )
+      expect(!buildings[0] || new Set(buildings).size > 1).toBe(true)
     }
   })
 

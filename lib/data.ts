@@ -18,6 +18,7 @@ import type { Locale } from "./i18n-config"
 import {
   AREA_GROUPS,
   AREAS,
+  GOURMET_BUILDINGS,
   GOURMET_GENRES,
   PLACE_TYPES,
   SEASONS,
@@ -28,6 +29,7 @@ import type {
   Category,
   Content,
   Festival,
+  GourmetBuilding,
   GourmetGenre,
   Guide,
   Hotel,
@@ -96,6 +98,88 @@ export const getNearbyHotels = (
 
 export const getGourmetPlaces = (genre: GourmetGenre): Place[] =>
   places.filter((place) => place.genre === genre)
+
+// グルメのエリア別・施設別ページの最低掲載数(薄いページを作らない)
+export const GOURMET_MIN_PLACES = 5
+
+// 店をジャンル別に分けたもの(掲載のあるジャンルのみ)
+export const groupByGenre = (items: Place[]): [GourmetGenre, Place[]][] =>
+  (Object.keys(GOURMET_GENRES) as GourmetGenre[])
+    .map((genre): [GourmetGenre, Place[]] => [
+      genre,
+      items.filter((place) => place.genre === genre),
+    ])
+    .filter(([, group]) => group.length > 0)
+
+export const getBuildingGourmetPlaces = (building: GourmetBuilding): Place[] =>
+  places.filter(
+    (place) =>
+      place.genre && GOURMET_BUILDINGS[building].address.test(place.address)
+  )
+
+export const getGourmetBuildings = (): GourmetBuilding[] =>
+  (Object.keys(GOURMET_BUILDINGS) as GourmetBuilding[]).filter(
+    (building) =>
+      getBuildingGourmetPlaces(building).length >= GOURMET_MIN_PLACES
+  )
+
+const getPlaceBuilding = (
+  place: Pick<Place, "address">
+): GourmetBuilding | undefined =>
+  (Object.keys(GOURMET_BUILDINGS) as GourmetBuilding[]).find((building) =>
+    GOURMET_BUILDINGS[building].address.test(place.address)
+  )
+
+// 店の施設別グルメページ。ページがある施設のみ
+export const getGourmetBuildingOf = (
+  place: Place
+): GourmetBuilding | undefined => {
+  const building = getPlaceBuilding(place)
+  return building && getGourmetBuildings().includes(building)
+    ? building
+    : undefined
+}
+
+// 店の area 表記(例: 表参道・神宮前交差点)にエリア名を含むもの。「原宿・表参道」は両方に入る
+export const getAreaGourmetPlaces = (
+  area: Area,
+  genre?: GourmetGenre
+): Place[] =>
+  places.filter(
+    (place) =>
+      place.genre &&
+      place.area.includes(AREAS[area]) &&
+      (!genre || place.genre === genre)
+  )
+
+// 「渋谷」は /gourmet/ と検索意図が重複するため対象外
+export const getGourmetAreas = (): Area[] =>
+  (Object.keys(AREAS) as Area[]).filter(
+    (area) =>
+      area !== "shibuya" &&
+      getAreaGourmetPlaces(area).length >= GOURMET_MIN_PLACES
+  )
+
+export const getAreaGourmetGenres = (): {
+  area: Area
+  genre: GourmetGenre
+}[] =>
+  getGourmetAreas().flatMap((area) =>
+    (Object.keys(GOURMET_GENRES) as GourmetGenre[])
+      .filter((genre) => {
+        const items = getAreaGourmetPlaces(area, genre)
+        const building = getPlaceBuilding(items[0] ?? { address: "" })
+        // 全店が同じ施設内なら施設別ページと重複するため作らない
+        return (
+          items.length >= GOURMET_MIN_PLACES &&
+          !(
+            building &&
+            items.every((place) => getPlaceBuilding(place) === building)
+          )
+        )
+      })
+      .map((genre) => ({ area, genre }))
+  )
 
 export const getPlacesByType = (type: PlaceType): Place[] =>
   places.filter((place) => place.type === type)

@@ -550,5 +550,305 @@
         }
       }
     ]
+  },
+  {
+    "id": "breakfast",
+    "kind": "spot",
+    "label": {
+      "ja": "朝ごはん・モーニング",
+      "en": "Breakfast",
+      "zh": "早餐"
+    },
+    "title": {
+      "ja": "渋谷・恵比寿・表参道の朝ごはん｜朝7時・8時から開いているカフェ",
+      "en": "Breakfast in Shibuya, Ebisu & Omotesando: Cafés Open from 7 or 8 a.m.",
+      "zh": "涩谷・惠比寿・表参道早餐｜早上7点、8点开门的咖啡馆"
+    },
+    "lead": {
+      "ja": "出勤前や観光の始まりに寄れる、朝9時より前に開くカフェ・レストランをまとめました。平日と土日祝で開店時間が違う店は、その違いも書いています。",
+      "en": "Cafés and restaurants that open before 9:00, for a bite before work or sightseeing. Where weekend opening times differ, the notes say so.",
+      "zh": "汇总早上9点前开门的咖啡馆与餐厅，适合上班前或观光开始前前往。平日与周末节假日开店时间不同的店铺也已注明。"
+    },
+    "stops": [
+      {
+        "place_id": "antico-caffe-atre-ebisu",
+        "note": {
+          "ja": "朝7時から営業。イタリアのバールがコンセプトで、パニーニと一緒にコーヒーを飲めます。アトレ恵比寿の1階です。",
+          "en": "Open from 7:00. An Italian bar-style café serving panini with coffee, on 1F of Atre Ebisu.",
+          "zh": "早上7点开门，以意大利咖啡吧为概念，可搭配帕尼尼享用咖啡。位于atre惠比寿1楼。"
+        }
+      },
+      {
+        "place_id": "verve-coffee-ebisu",
+        "note": {
+          "ja": "朝7時から営業。カリフォルニア州サンタクルーズ発のコーヒーショップで、恵比寿ガーデンプレイスの散策前に寄れます。",
+          "en": "Open from 7:00. A coffee shop from Santa Cruz, California, handy before a walk around Yebisu Garden Place.",
+          "zh": "早上7点开门，来自加州圣克鲁斯的咖啡店，适合在游览惠比寿花园广场前前往。"
+        }
+      },
+      {
+        "place_id": "goodness-shibuya",
+        "note": {
+          "ja": "朝8時から営業。パンケーキやロコモコを出すハワイアンダイニングで、渋谷マークシティの4階にあります。",
+          "en": "Open from 8:00. Hawaiian dining with pancakes and loco moco, on 4F of Shibuya Mark City.",
+          "zh": "早上8点开门的夏威夷风餐厅，提供松饼与夏威夷汉堡排饭，位于涩谷Mark City 4楼。"
+        }
+      },
+      {
+        "place_id": "bakery-restaurant-c-mark-city",
+        "note": {
+          "ja": "朝8時から営業。店内で焼くパンを目当てに行きたいベーカリーレストランです。渋谷マークシティの2階にあります。",
+          "en": "Open from 8:00. A bakery restaurant that bakes its bread in-house, on 2F of Shibuya Mark City.",
+          "zh": "早上8点开门的烘焙餐厅，面包在店内现烤，位于涩谷Mark City 2楼。"
+        }
+      },
+      {
+        "place_id": "pain-et-espresso-machiawase",
+        "note": {
+          "ja": "朝8時から営業するベーカリーカフェ。MIYASHITA PARK South 2階にあり、待ち合わせにも使えます。",
+          "en": "A bakery café open from 8:00 on South 2F of MIYASHITA PARK, also handy as a meeting spot.",
+          "zh": "早上8点开门的烘焙咖啡馆，位于MIYASHITA PARK South 2楼，也适合作为碰面地点。"
+        }
+      },
+      {
+        "place_id": "rokumei-coffee-shibuya",
+        "note": {
+          "ja": "平日は朝8時、土日祝は9時から営業。奈良発の自家焙煎コーヒー専門店で、渋谷スクランブルスクエアの2階にあります。",
+          "en": "Open from 8:00 on weekdays and 9:00 on weekends and holidays. A Nara-born coffee roaster on 2F of Shibuya Scramble Square.",
+          "zh": "平日早上8点、周末及节假日9点开门。来自奈良的自家烘焙咖啡专门店，位于涩谷Scramble Square 2楼。"
+        }
+      },
+      {
+        "place_id": "pain-to-espresso-to-omotesando",
+        "note": {
+          "ja": "朝8時から営業。表参道の裏通りにあるベーカリーカフェです。不定休のため、行く前に営業日を確認してください。",
+          "en": "Open from 8:00. A bakery café on a back street of Omotesando. Closing days are irregular, so check before you go.",
+          "zh": "早上8点开门，位于表参道后街的烘焙咖啡馆。不定期休息，前往前请确认营业日。"
+        }
+      },
+      {
+        "place_id": "bills-omotesando",
+        "note": {
+          "ja": "朝8時30分から営業。シドニー発のオールデイダイニングで、「おもはらの森」を見渡すテラス席があります。",
+          "en": "Open from 8:30. All-day dining from Sydney, with terrace seats overlooking the Omohara Forest rooftop.",
+          "zh": "早上8点30分开门，来自悉尼的全日餐厅，设有可眺望“Omohara之森”的露台座位。"
+        }
+      },
+      {
+        "place_id": "ivy-place",
+        "note": {
+          "ja": "朝食は8時から11時30分まで（L.O. 10時45分）。代官山T-SITE内のレストランです。",
+          "en": "Breakfast runs from 8:00 to 11:30 (last order 10:45). The restaurant is inside Daikanyama T-SITE.",
+          "zh": "早餐时间为8点至11点30分（最后点餐10点45分），位于代官山T-SITE内的餐厅。"
+        }
+      },
+      {
+        "place_id": "the-terrace-westin",
+        "note": {
+          "ja": "朝食は6時30分から10時30分まで。ウェスティンホテル東京1階のブッフェレストランです。",
+          "en": "Breakfast is served from 6:30 to 10:30 at this buffet restaurant on 1F of The Westin Tokyo.",
+          "zh": "早餐时间为6点30分至10点30分，位于东京威斯汀酒店1楼的自助餐厅。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "view-restaurant",
+    "kind": "spot",
+    "label": {
+      "ja": "眺めのいいレストラン",
+      "en": "Restaurants with a View",
+      "zh": "景观餐厅"
+    },
+    "title": {
+      "ja": "渋谷・恵比寿の眺めのいいレストラン・カフェ・バー｜高層階で食事",
+      "en": "Shibuya & Ebisu Restaurants, Cafés and Bars with a View",
+      "zh": "涩谷・惠比寿景观餐厅・咖啡馆・酒吧｜在高层用餐"
+    },
+    "lead": {
+      "ja": "渋谷の街を見下ろせる高層階のレストランやバーを、階数つきでまとめました。記念日の食事から、お茶だけの休憩まで使い分けられます。",
+      "en": "High-floor restaurants, cafés and bars overlooking the city, with floor numbers: from anniversary dinners to a simple tea break.",
+      "zh": "汇总可俯瞰涩谷街景的高层餐厅、咖啡馆与酒吧，并注明楼层。从纪念日用餐到喝茶小憩皆可选择。"
+    },
+    "stops": [
+      {
+        "place_id": "paradise-lounge-shibuya",
+        "note": {
+          "ja": "渋谷スクランブルスクエア45階のミュージックバー。渋谷を見下ろしながら過ごせます。",
+          "en": "A music bar on 45F of Shibuya Scramble Square, looking down over Shibuya.",
+          "zh": "位于涩谷Scramble Square 45楼的音乐酒吧，可俯瞰涩谷。"
+        }
+      },
+      {
+        "place_id": "ce-la-vi-restaurant-sky-bar",
+        "note": {
+          "ja": "東急プラザ渋谷18階のレストラン&バー。シンガポールのマリーナベイ・サンズで知られる店の日本店です。",
+          "en": "A restaurant and bar on 18F of Tokyu Plaza Shibuya, the Japan branch of the venue known from Marina Bay Sands in Singapore.",
+          "zh": "位于东急Plaza涩谷18楼的餐厅兼酒吧，是以新加坡滨海湾金沙闻名的店铺的日本店。"
+        }
+      },
+      {
+        "place_id": "kagurazaka-saryo-scramble-square",
+        "note": {
+          "ja": "渋谷スクランブルスクエア14階の和カフェ。渋谷を一望できる窓があり、食事をしなくてもお茶で立ち寄れます。",
+          "en": "A Japanese-style café on 14F of Shibuya Scramble Square, with windows overlooking Shibuya. Good for just tea.",
+          "zh": "位于涩谷Scramble Square 14楼的和风咖啡馆，窗外可一览涩谷，只喝茶也合适。"
+        }
+      },
+      {
+        "place_id": "bistro-a-viento-shibuya",
+        "note": {
+          "ja": "渋谷エクセルホテル東急の最上階、25階のフレンチビストロ。2026年11月30日に開業しました。",
+          "en": "A French bistro on the top floor (25F) of the Shibuya Excel Hotel Tokyu, opened on November 30, 2026.",
+          "zh": "位于涩谷卓越大酒店东急顶层25楼的法式小馆，2026年11月30日开业。"
+        }
+      },
+      {
+        "place_id": "legato-shibuya",
+        "note": {
+          "ja": "道玄坂を上った先、ビル15階のレストラン。季節のアフタヌーンティーもあります。",
+          "en": "A restaurant on 15F of a building at the top of Dogenzaka, which also serves a seasonal afternoon tea.",
+          "zh": "位于道玄坂上方大楼15楼的餐厅，也提供季节性下午茶。"
+        }
+      },
+      {
+        "place_id": "jojoen-ebisu-garden-place",
+        "note": {
+          "ja": "恵比寿ガーデンプレイスタワー38階の焼肉店。景観とともに焼肉を楽しめます。",
+          "en": "A yakiniku restaurant on 38F of Yebisu Garden Place Tower, where the view comes with the meal.",
+          "zh": "位于惠比寿花园广场大厦38楼的烤肉店，可一边欣赏景观一边用餐。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "korean-food",
+    "kind": "spot",
+    "label": {
+      "ja": "韓国料理",
+      "en": "Korean Food",
+      "zh": "韩国料理"
+    },
+    "title": {
+      "ja": "渋谷・恵比寿・原宿の韓国料理｜タッカンマリ・定食・餃子の店",
+      "en": "Korean Food in Shibuya, Ebisu & Harajuku: Dakhanmari, Set Meals & Dumplings",
+      "zh": "涩谷・惠比寿・原宿韩国料理｜一只鸡・定食・饺子店"
+    },
+    "lead": {
+      "ja": "渋谷・恵比寿・原宿の商業施設に入る韓国料理の店を、看板料理の違いで選べるようにまとめました。駅の近くや雨の日の食事にも使えます。",
+      "en": "Korean restaurants and cafés inside buildings in Shibuya, Ebisu and Harajuku, sorted out by what each does best. Useful on rainy days too.",
+      "zh": "汇总涩谷、惠比寿、原宿商业设施内的韩国料理店，可按招牌菜选择，雨天用餐也方便。"
+    },
+    "stops": [
+      {
+        "place_id": "suragsai-hikarie",
+        "note": {
+          "ja": "韓国の宮廷料理の流れをくむ店。渋谷ヒカリエの6階にあります。",
+          "en": "Draws on Korean royal-court cooking. On 6F of Shibuya Hikarie.",
+          "zh": "承袭韩国宫廷料理风格的餐厅，位于涩谷Hikarie 6楼。"
+        }
+      },
+      {
+        "place_id": "kankoku-sakaba-kokkio-sakura-stage",
+        "note": {
+          "ja": "タッカンマリ鍋やヤンニョムチキンなど鶏料理が得意な韓国酒場。渋谷サクラステージの地下1階にあります。",
+          "en": "A Korean tavern strong in chicken: dakhanmari hot pot and yangnyeom chicken. On B1F of Shibuya Sakura Stage.",
+          "zh": "擅长一只鸡火锅、甜辣炸鸡等鸡肉料理的韩国酒场，位于涩谷Sakura Stage地下1楼。"
+        }
+      },
+      {
+        "place_id": "vegego-miyashita-park",
+        "note": {
+          "ja": "韓国の家庭料理を定食スタイルで出すカフェ食堂。MIYASHITA PARK South 3階にあります。",
+          "en": "A café diner serving Korean home cooking as set meals. On South 3F of MIYASHITA PARK.",
+          "zh": "以定食形式提供韩国家常菜的咖啡食堂，位于MIYASHITA PARK South 3楼。"
+        }
+      },
+      {
+        "place_id": "saikabo-atre-ebisu",
+        "note": {
+          "ja": "韓国の家庭に伝わる味を掲げる店。アトレ恵比寿の6階にあります。",
+          "en": "Devoted to Korean family recipes. On 6F of Atre Ebisu.",
+          "zh": "以韩国家传风味为特色的餐厅，位于atre惠比寿6楼。"
+        }
+      },
+      {
+        "place_id": "noran-ebisu",
+        "note": {
+          "ja": "毎日手作りする明洞餃子が看板。鍋料理とワインも楽しめます。恵比寿ガーデンプレイスタワーの39階にあります。",
+          "en": "Known for Myeongdong dumplings made daily, with hot pots and wine. On 39F of Yebisu Garden Place Tower.",
+          "zh": "招牌是每日手工制作的明洞饺子，也可享用锅物和葡萄酒，位于惠比寿花园广场大厦39楼。"
+        }
+      },
+      {
+        "place_id": "jungnammi-terrace-harakado",
+        "note": {
+          "ja": "韓国の人気メニューやドリンクを出すカフェ。原宿の「ハラカド」6階にあります。",
+          "en": "A café with popular Korean dishes and drinks, on 6F of Harakado in Harajuku.",
+          "zh": "提供韩国人气餐点与饮品的咖啡馆，位于原宿“Harakado”6楼。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "solo-dining",
+    "kind": "spot",
+    "label": {
+      "ja": "ひとりごはん",
+      "en": "Solo Dining",
+      "zh": "一人用餐"
+    },
+    "title": {
+      "ja": "渋谷・恵比寿のひとりごはん｜カウンター席のある店・一人鍋",
+      "en": "Solo Dining in Shibuya & Ebisu: Counter Seats & One-Person Hot Pot",
+      "zh": "涩谷・惠比寿一人用餐｜有吧台座位的店・一人一锅"
+    },
+    "lead": {
+      "ja": "一人で食事をしやすい、カウンター席のある店や一人一鍋の店をまとめました。ラーメン、寿司、ごはん、串揚げ、しゃぶしゃぶから選べます。",
+      "en": "Places that suit eating alone, with counter seats or individual hot pots: ramen, sushi, rice meals, kushiage and shabu-shabu.",
+      "zh": "汇总适合一人用餐的店铺，设有吧台座位或提供一人一锅：拉面、寿司、米饭套餐、炸串与涮涮锅。"
+    },
+    "stops": [
+      {
+        "place_id": "ichiran-shibuya",
+        "note": {
+          "ja": "仕切りで区切られたカウンター21席のとんこつラーメン店。24時間営業です。",
+          "en": "Tonkotsu ramen at 21 partitioned counter seats, open 24 hours.",
+          "zh": "设有21个隔板式吧台座位的豚骨拉面店，24小时营业。"
+        }
+      },
+      {
+        "place_id": "misakikou-megumi-hikarie",
+        "note": {
+          "ja": "まぐろ問屋直営の廻転寿司。職人がカウンターで握ります。渋谷ヒカリエの6階にあります。",
+          "en": "Conveyor-belt sushi run by a tuna wholesaler, with chefs at the counter. On 6F of Shibuya Hikarie.",
+          "zh": "金枪鱼批发商直营的回转寿司，由师傅在吧台现握，位于涩谷Hikarie 6楼。"
+        }
+      },
+      {
+        "place_id": "akomeya-shokudo-tokyu-plaza-shibuya",
+        "note": {
+          "ja": "土鍋で炊き上げたごはんを出す、カウンタースタイルの食事処。東急プラザ渋谷の2階にあります。平日は15時から17時まで閉まります。",
+          "en": "A counter-style eatery serving rice cooked in clay pots, on 2F of Tokyu Plaza Shibuya. Closed from 15:00 to 17:00 on weekdays.",
+          "zh": "吧台式餐馆，提供砂锅炊煮的米饭，位于东急Plaza涩谷2楼。平日15点至17点休息。"
+        }
+      },
+      {
+        "place_id": "shabu-shabu-tsukada-shibuya",
+        "note": {
+          "ja": "国産黒毛和牛と野菜を「一人一鍋」で楽しむしゃぶしゃぶ店。渋谷スクランブルスクエアの12階にあります。",
+          "en": "Shabu-shabu with a pot per person, using Japanese black wagyu and vegetables. On 12F of Shibuya Scramble Square.",
+          "zh": "“一人一锅”享用国产黑毛和牛与蔬菜的涮涮锅店，位于涩谷Scramble Square 12楼。"
+        }
+      },
+      {
+        "place_id": "kushinobo-atre-ebisu",
+        "note": {
+          "ja": "1本ずつ素材を変えて揚げる串揚げの店。カウンター席があり1人でも入りやすく、アトレ恵比寿の6階にあります。",
+          "en": "Kushiage with a different ingredient on each skewer. Counter seats make it easy to go alone. On 6F of Atre Ebisu.",
+          "zh": "每串食材各不相同的炸串店，设有吧台座位，一人也方便，位于atre惠比寿6楼。"
+        }
+      }
+    ]
   }
 ]

@@ -12,7 +12,9 @@ export const PlaceList: FC<{
   places: Place[]
   // ジャンル見出し(h2)の下に置く場合はh3
   headingLevel?: 2 | 3
-}> = async ({ places, headingLevel = 2 }) => {
+  // 住所・営業時間も出す
+  showDetails?: boolean
+}> = async ({ places, headingLevel = 2, showDetails = false }) => {
   const { locale, t } = await getDictionary()
   const Heading = headingLevel === 2 ? "h2" : "h3"
   return (
@@ -73,6 +75,23 @@ export const PlaceList: FC<{
                 >
                   {place.description}
                 </p>
+                {showDetails && (
+                  <p
+                    style={{
+                      color: "var(--muted)",
+                      fontSize: ".78rem",
+                      margin: ".5rem 0 0",
+                    }}
+                  >
+                    {t.place.address}: {place.address}
+                    {place.opening_hours && (
+                      <>
+                        <br />
+                        {t.place.hours}: {place.opening_hours}
+                      </>
+                    )}
+                  </p>
+                )}
                 {count > 0 && (
                   <p
                     style={{

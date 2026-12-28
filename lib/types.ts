@@ -150,6 +150,108 @@ export const GOURMET_GENRES = {
 
 export type GourmetGenre = keyof typeof GOURMET_GENRES
 
+// 商業施設・ホテル別のグルメページ(/gourmet/building/〇〇/)。日本語の住所が address に一致する店を集める。
+// placeId は施設ページがある場合のみ
+export const GOURMET_BUILDINGS = {
+  "shibuya-hikarie": {
+    name: { ja: "渋谷ヒカリエ", en: "Shibuya Hikarie", zh: "涩谷Hikarie" },
+    address: /渋谷ヒカリエ/,
+    placeId: "shibuya-hikarie",
+  },
+  "shibuya-scramble-square": {
+    name: {
+      ja: "渋谷スクランブルスクエア",
+      en: "Shibuya Scramble Square",
+      zh: "涩谷Scramble Square",
+    },
+    address: /渋谷スクランブルスクエア/,
+    placeId: "shibuya-sky",
+  },
+  "shibuya-sakura-stage": {
+    name: {
+      ja: "渋谷サクラステージ",
+      en: "Shibuya Sakura Stage",
+      zh: "涩谷Sakura Stage",
+    },
+    address: /渋谷サクラステージ/,
+    placeId: "shibuya-sakura-stage",
+  },
+  "tokyu-plaza-shibuya": {
+    name: {
+      ja: "東急プラザ渋谷",
+      en: "Tokyu Plaza Shibuya",
+      zh: "东急Plaza涩谷",
+    },
+    address: /東急プラザ渋谷/,
+    placeId: null,
+  },
+  "shibuya-mark-city": {
+    name: {
+      ja: "渋谷マークシティ",
+      en: "Shibuya Mark City",
+      zh: "涩谷Mark City",
+    },
+    address: /渋谷マークシティ/,
+    placeId: null,
+  },
+  "miyashita-park": {
+    name: {
+      ja: "MIYASHITA PARK",
+      en: "MIYASHITA PARK",
+      zh: "MIYASHITA PARK",
+    },
+    address: /MIYASHITA PARK/,
+    placeId: "miyashita-park",
+  },
+  "shibuya-stream": {
+    name: { ja: "渋谷ストリーム", en: "Shibuya Stream", zh: "涩谷Stream" },
+    address: /渋谷ストリーム/,
+    placeId: "shibuya-stream",
+  },
+  harakado: {
+    name: {
+      ja: "東急プラザ原宿「ハラカド」",
+      en: "Tokyu Plaza Harajuku “Harakado”",
+      zh: "东急Plaza原宿“Harakado”",
+    },
+    address: /ハラカド/,
+    placeId: "harakado",
+  },
+  "ebisu-garden-place": {
+    name: {
+      ja: "恵比寿ガーデンプレイス",
+      en: "Ebisu Garden Place",
+      zh: "惠比寿花园广场",
+    },
+    // 敷地内のシャトーレストランと写真美術館は住所に施設名が入らない
+    address: /恵比寿ガーデンプレイス|シャトーレストラン|東京都写真美術館/,
+    placeId: "ebisu-garden-place",
+  },
+  "atre-ebisu": {
+    name: { ja: "アトレ恵比寿", en: "Atre Ebisu", zh: "atre惠比寿" },
+    address: /アトレ恵比寿/,
+    placeId: "atre-ebisu",
+  },
+  "westin-tokyo": {
+    name: {
+      ja: "ウェスティンホテル東京",
+      en: "The Westin Tokyo",
+      zh: "东京威斯汀酒店",
+    },
+    address: /ウェスティンホテル東京/,
+    placeId: null,
+  },
+} satisfies Record<
+  string,
+  {
+    name: Record<"ja" | "en" | "zh", string>
+    address: RegExp
+    placeId: string | null
+  }
+>
+
+export type GourmetBuilding = keyof typeof GOURMET_BUILDINGS
+
 export type Place = {
   id: string
   name: string

@@ -3,6 +3,7 @@ import { FC } from "react"
 import { Breadcrumbs, LinkList } from "@/components/elements/breadcrumbs"
 import { ContentList, Section } from "@/components/elements/content"
 import { EventNavigation } from "@/components/elements/event-hub"
+import { gourmetAreaLinks } from "@/components/elements/gourmet"
 import { areaGroupLinks } from "@/components/elements/status-sections"
 import { PlaceList } from "@/components/elements/place-list"
 import { getContentsByArea, getPlacesByArea } from "@/lib/data"
@@ -47,7 +48,12 @@ const Page: FC<{ params: Promise<{ area: Area }> }> = async ({ params }) => {
   const name = t.areas[area]
   const contents = getContentsByArea(area)
   const places = getPlacesByArea(area)
-  const groupLinks = areaGroupLinks(locale, (page) => page.area === area)
+  const groupLinks = [
+    ...areaGroupLinks(locale, (page) => page.area === area),
+    ...gourmetAreaLinks(locale).filter(
+      ({ href }) => href === `/area/${area}/gourmet/`
+    ),
+  ]
   return (
     <>
       <Breadcrumbs

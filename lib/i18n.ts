@@ -311,6 +311,26 @@ const ja = {
     placeTitle: (name: string, genre: string, area: string) =>
       `${name}｜渋谷の${genre}の人気店（${area}）｜渋谷ライブ`,
     sameGenre: (genre: string) => `渋谷のほかの${genre}の人気店`,
+    byArea: "エリアから探す",
+    byBuilding: "施設から探す",
+    genreSeparator: "、",
+    areaLabel: (area: string) => `${area}グルメ`,
+    areaTitle: (area: string) => `${area}グルメ・レストラン・カフェ一覧`,
+    areaDescription: (area: string, count: number, genres: string) =>
+      `${area}エリアの飲食店・食品店${count}件をジャンル別に掲載。${genres}の店を、住所・営業時間つきで比べられます。`,
+    areaGenreLabel: (area: string, genre: string) => `${area}の${genre}`,
+    areaGenreTitle: (area: string, genre: string) =>
+      `${area}の${genre}の人気店`,
+    areaGenreDescription: (area: string, genre: string, count: number) =>
+      `${area}エリアの${genre}の店${count}件を、特徴・住所・営業時間つきで紹介しています。`,
+    buildingLabel: (building: string) => `${building}のグルメ`,
+    buildingTitle: (building: string) =>
+      `${building}のレストラン・カフェ・グルメ一覧`,
+    buildingDescription: (building: string, count: number, genres: string) =>
+      `${building}で食事やカフェに使える店${count}件をジャンル別に掲載。${genres}の店を、階数・営業時間つきで比べられます。`,
+    buildingPlace: (building: string) => `${building}のイベント・施設情報 →`,
+    checked: (date: string) =>
+      `店舗情報の最終確認：${date}。営業時間は変わることがあり、年末年始などは異なる場合があります。お出かけ前に公式情報をご確認ください。`,
   },
   areas: AREAS as Record<Area, string>,
   area: {
@@ -700,6 +720,24 @@ const en: Dictionary = {
     placeTitle: (name, genre, area) =>
       `${name} | Popular ${genre} in Shibuya (${area}) | Shibuya Live`,
     sameGenre: (genre) => `More ${genre} in Shibuya`,
+    byArea: "Browse by Area",
+    byBuilding: "Browse by Building",
+    genreSeparator: "; ",
+    areaLabel: (area) => `${area} Food`,
+    areaTitle: (area) => `Where to Eat in ${area}: Restaurants & Cafés`,
+    areaDescription: (area, count, genres) =>
+      `${count} restaurants, cafés and food shops in ${area} by genre (${genres}), with addresses and opening hours.`,
+    areaGenreLabel: (area, genre) => `${genre} in ${area}`,
+    areaGenreTitle: (area, genre) => `Popular ${genre} in ${area}`,
+    areaGenreDescription: (area, genre, count) =>
+      `${count} ${genre} spots in ${area}, with what they are known for, addresses and opening hours.`,
+    buildingLabel: (building) => `Food at ${building}`,
+    buildingTitle: (building) => `${building} Restaurants & Cafés`,
+    buildingDescription: (building, count, genres) =>
+      `${count} places to eat and drink at ${building} by genre (${genres}), with floors and opening hours.`,
+    buildingPlace: (building) => `Events and information for ${building} →`,
+    checked: (date) =>
+      `Shop information last checked: ${date}. Hours may change, especially around the New Year holidays, so check official information before you go.`,
   },
   areas: {
     shibuya: "Shibuya",
@@ -1092,6 +1130,24 @@ const zh: Dictionary = {
     placeTitle: (name, genre, area) =>
       `${name}｜涩谷${genre}人气店（${area}）｜涩谷Live`,
     sameGenre: (genre) => `涩谷的其他${genre}人气店`,
+    byArea: "按地区查找",
+    byBuilding: "按设施查找",
+    genreSeparator: "、",
+    areaLabel: (area) => `${area}美食`,
+    areaTitle: (area) => `${area}美食・餐厅・咖啡馆一览`,
+    areaDescription: (area, count, genres) =>
+      `按类别介绍${area}地区的餐饮店与食品店共${count}家，包括${genres}，附地址与营业时间。`,
+    areaGenreLabel: (area, genre) => `${area}的${genre}`,
+    areaGenreTitle: (area, genre) => `${area}的${genre}人气店`,
+    areaGenreDescription: (area, genre, count) =>
+      `介绍${area}地区的${genre}店铺共${count}家，附特色、地址与营业时间。`,
+    buildingLabel: (building) => `${building}美食`,
+    buildingTitle: (building) => `${building}餐厅・咖啡馆・美食一览`,
+    buildingDescription: (building, count, genres) =>
+      `按类别介绍${building}内可用餐或喝咖啡的店铺共${count}家，包括${genres}，附楼层与营业时间。`,
+    buildingPlace: (building) => `查看${building}的活动与设施信息 →`,
+    checked: (date) =>
+      `店铺信息最后确认：${date}。营业时间可能变更，年末年初等时期可能有所不同，出行前请查看官方信息。`,
   },
   areas: {
     shibuya: "涩谷",

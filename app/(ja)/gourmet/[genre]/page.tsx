@@ -1,8 +1,9 @@
 import { Metadata } from "next"
 import Link from "next/link"
 import { FC } from "react"
-import { Breadcrumbs } from "@/components/elements/breadcrumbs"
+import { Breadcrumbs, LinkList } from "@/components/elements/breadcrumbs"
 import { Section } from "@/components/elements/content"
+import { areaGourmetGenreLinks } from "@/components/elements/gourmet"
 import { PlaceList } from "@/components/elements/place-list"
 import { getGourmetPlaces } from "@/lib/data"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
@@ -48,6 +49,10 @@ const Page: FC<{ params: Promise<{ genre: GourmetGenre }> }> = async ({
   const { locale, t } = await getDictionary()
   const name = t.gourmetGenres[genre]
   const items = getGourmetPlaces(genre)
+  const areaLinks = areaGourmetGenreLinks(
+    locale,
+    (page) => page.genre === genre
+  )
   return (
     <>
       <Breadcrumbs
@@ -61,6 +66,11 @@ const Page: FC<{ params: Promise<{ genre: GourmetGenre }> }> = async ({
         level={1}
         title={t.gourmet.genreTitle(name)}
       >
+        {areaLinks.length > 0 && (
+          <div style={{ margin: "0 0 2rem" }}>
+            <LinkList links={areaLinks} />
+          </div>
+        )}
         <PlaceList places={items} />
       </Section>
       <nav aria-label={t.nav.gourmet} style={{ margin: "0 0 2rem" }}>

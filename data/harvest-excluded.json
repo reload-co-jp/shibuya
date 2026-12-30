@@ -1383,5 +1383,35 @@
     "url": "https://kaiten-heiten.com/rakutenshoken-shibuya/",
     "reason": "来街者向けでない・開店日未確認",
     "date": "2026-12-27"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000467.000015757.html",
+    "reason": "終了済み",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000001188.000006324.html",
+    "reason": "宿泊施設・来街者向けでない",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000275.000019564.html",
+    "reason": "1周年告知のみ",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000196161.html",
+    "reason": "終了済み",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000190020.html",
+    "reason": "配信番組・渋谷固有のイベントなし",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://prtimes.jp/main/html/rd/p/000000597.000024137.html",
+    "reason": "貸しスペース・来街者向けでない",
+    "date": "2026-12-30"
   }
 ]

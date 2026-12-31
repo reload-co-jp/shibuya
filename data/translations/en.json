@@ -630,9 +630,9 @@
     "shibuya-parco": {
       "name": "Shibuya PARCO",
       "description": "A hub for fashion and culture located on Koen-dori Street. Art, music, and pop-up events are held daily at PARCO MUSEUM TOKYO, PBOX STND, the POP UP space, and more.",
-      "body": "The original Shibuya PARCO opened in 1973 and helped turn Koen-dori into a center of youth culture. Rebuilt and reopened in November 2019, it brings fashion, art, games and characters, theater and food together in one building.\n\nNintendo TOKYO and Pokémon Center Shibuya sit side by side on the 6th floor and draw many overseas visitors. The upper floors house PARCO Theater, and the outdoor stairs and rooftop plaza are good places to rest with a city view.",
+      "body": "The original Shibuya PARCO opened in 1973 and helped turn Koen-dori into a center of youth culture. Rebuilt and reopened in November 2019, it brings fashion, art, games and characters, theater and food together in one building.\n\nNintendo TOKYO and Pokémon Center Shibuya sit side by side on the 6th floor. The upper floors house PARCO Theater, and the outdoor stairs and rooftop plaza are good places to rest with a city view.",
       "address": "15-1 Udagawa-cho, Shibuya-ku, Tokyo",
-      "access": "About 5 minutes on foot from Shibuya Station Hachiko Exit",
+      "access": "5 minutes on foot from Shibuya Station",
       "opening_hours": null,
       "area": "Koen-dori Street"
     },
@@ -693,7 +693,7 @@
     "meiji-jingu": {
       "name": "Meiji Jingu",
       "description": "A Shinto shrine dedicated to Emperor Meiji and Empress Shoken. Surrounded by a forest of approx. 700,000 ㎡, it is one of the most visited shrines in Japan for New Year's first shrine visits (hatsumode). Festivals are held throughout the year, including the Spring and Autumn Grand Festivals.",
-      "body": "Founded in 1920. The surrounding forest is not natural: about 100,000 trees donated from across Japan were planted to create an “eternal forest,” which a century later has grown remarkably deep for central Tokyo.\n\nThe gravel approach from the great torii at the Harajuku entrance takes about 10 minutes on foot. The grounds also hold the Inner Garden, known for its irises, the Meiji Jingu Museum, lawns and cafés. New Year is very crowded, while early weekday mornings are quiet.",
+      "body": "Founded in 1920. The surrounding forest is not natural: about 100,000 trees donated from across Japan were planted to create an “eternal forest,” which a century later has grown remarkably deep for central Tokyo.\n\nThe gravel approach from the great torii at the Harajuku entrance takes about 10 minutes on foot. The grounds also hold the Inner Garden, known for its irises, the Meiji Jingu Museum, lawns and cafés. New Year is very crowded.",
       "address": "1-1 Yoyogikamizonocho, Shibuya-ku, Tokyo",
       "access": "The Harajuku entrance is close to Harajuku (JR) and Meiji-jingumae (Tokyo Metro) stations; the main shrine is about 10 minutes on foot from any entrance, including Yoyogi and Sangubashi",
       "opening_hours": "Sunrise to sunset (gate times vary by month)",
@@ -729,7 +729,7 @@
     "shibuya-109": {
       "name": "SHIBUYA109 Shibuya",
       "description": "A fashion building standing at the fork between Dogenzaka and Bunkamura Street. The event space in front of the store hosts stages for events such as the Shibuya Music Festival.",
-      "body": "Opened in 1979, it became known across Japan in the 1990s as the home of gyaru fashion. Its cylindrical tower is a Shibuya landmark, and the name plays on “to-kyu,” which can be read as 10 and 9.\n\nInside are youth-oriented brands, mainly womenswear, plus frequent idol, anime and K-pop pop-ups. Sales periods and weekend afternoons get crowded; go right after opening for a relaxed visit.",
+      "body": "Opened in 1979, it became known across Japan in the 1990s as the home of gyaru fashion. Its cylindrical tower is a Shibuya landmark, and the name plays on “to-kyu,” which can be read as 10 and 9.\n\nInside are youth-oriented brands, mainly womenswear, plus frequent idol, anime and K-pop pop-ups.",
       "address": "2-29-1 Dogenzaka, Shibuya-ku, Tokyo",
       "access": "About 3 minutes on foot from Shibuya Station Hachiko Exit",
       "opening_hours": "10:00–21:00",
@@ -738,7 +738,7 @@
     "hachiko": {
       "name": "Hachiko Statue",
       "description": "A bronze statue in front of Shibuya Station's Hachiko Exit. A classic meeting spot and, along with the Scramble Crossing, a symbol of Shibuya.",
-      "body": "The statue honors Hachi, the Akita dog who kept waiting at Shibuya Station for his late owner, Professor Hidesaburo Ueno. The first statue was unveiled in 1934 while Hachi was still alive but was melted down during the war. The current one was made in 1948 by Takeshi Ando, son of the original sculptor Teru Ando.\n\nThere is often a line for photos; early morning is quieter. A memorial ceremony is held every April 8. Station redevelopment continues, so nearby walkways and the plaza may change.",
+      "body": "The statue honors Hachi, the Akita dog who kept waiting at Shibuya Station for his late owner, Professor Hidesaburo Ueno. The first statue was unveiled in 1934 while Hachi was still alive but was melted down during the war. The current one was made in 1948 by Takeshi Ando, son of the original sculptor Teru Ando.\n\nThere is often a line for photos. A memorial ceremony is held in front of the statue every April 8, when it is draped with a wreath. Station redevelopment continues, so nearby walkways and the plaza may change.",
       "address": "2-1 Dogenzaka, Shibuya-ku, Tokyo (in front of Shibuya Station)",
       "access": "Right outside Shibuya Station Hachiko Exit",
       "opening_hours": null,
@@ -799,7 +799,7 @@
       "description": "A large music store in Jinnan, Shibuya. In-store live shows and pop-ups are held at the B1 live space \"CUTUP STUDIO\" and event spaces on the upper floors.",
       "body": "The store opened in Udagawacho in 1981 and moved to its current building in 1995. Filling an entire building, it is one of the largest CD shops in the world, recognizable by its yellow exterior and “NO MUSIC, NO LIFE.” sign.\n\nFloors are divided by genre, from J-pop and K-pop to rock, jazz and classical, with a section for vinyl. Handwritten staff notes make it easy to discover something new.",
       "address": "1-22-14 Jinnan, Shibuya-ku, Tokyo",
-      "access": "About 5 minutes on foot from Shibuya Station Hachiko Exit",
+      "access": "About 460 meters from Shibuya Station",
       "opening_hours": null,
       "area": "Shibuya / Jinnan"
     },
@@ -835,7 +835,7 @@
       "description": "A live music venue on Dogenzaka, Shibuya. Together with nearby O-WEST, O-nest, O-Crest and duo MUSIC EXCHANGE, it also serves as a venue for circuit events.",
       "body": "It opened in February 1991 as ON AIR, a live house for 1,000 people, and took its present form when rebuilt in December 2003. It now holds about 1,300 and shares the building with the 250-capacity O-Crest.\n\nThe bill ranges from up-and-coming bands to idols and overseas acts, and there are all-night club events. Smoking is limited to designated areas, and ID is required to buy alcohol.",
       "address": "2-14-8 Dogenzaka, Shibuya-ku, Tokyo",
-      "access": "About 8 minutes on foot from Shibuya Station Hachiko Exit toward Dogenzaka",
+      "access": "About 10 minutes on foot from Shibuya Station Hachiko Exit",
       "opening_hours": null,
       "area": "Shibuya / Dogenzaka"
     },
@@ -2911,7 +2911,7 @@
     "yoyogi-hachimangu": {
       "name": "Yoyogi Hachimangu",
       "description": "A shrine to Emperor Ojin said to date from 1212, known for warding off misfortune and bringing good luck. It is about 5 minutes on foot from Yoyogi-Hachiman and Yoyogi-koen stations.",
-      "body": "Tradition says the shrine began when Arai Geki Tomoaki, a retainer in the service of the second Kamakura shogun Minamoto no Yoriie, received a revelation from Hachiman while praying for his late lord, and enshrined a branch of Tsurugaoka Hachimangu. It moved to its present hill in the Edo period.\n\nThe wooded grounds include a reconstructed pit dwelling based on Jomon remains found here. The subsidiary Shusse Inari shrine is also popular, and the September festival brings portable shrines and stalls.",
+      "body": "Tradition says the shrine began when Arai Geki Tomoaki, a retainer in the service of the second Kamakura shogun Minamoto no Yoriie, received a revelation from Hachiman while praying for his late lord, and enshrined a branch of Tsurugaoka Hachimangu. It moved to its present hill in the Edo period.\n\nThe wooded grounds include a reconstructed pit dwelling based on Jomon remains found here. The subsidiary Shusse Inari shrine holds a Hatsuuma festival, and the main festival in September brings portable shrines and stalls.",
       "address": "5-1-1 Yoyogi, Shibuya-ku, Tokyo",
       "access": "5 minutes on foot from Yoyogi-Hachiman Station (Odakyu Line) and Yoyogi-koen Station (Chiyoda Line)",
       "opening_hours": null,
@@ -2920,7 +2920,7 @@
     "togo-jinja": {
       "name": "Togo Jinja",
       "description": "A Harajuku shrine dedicated to Togo Heihachiro, revered as a god of victory and sincerity. Visitors pray for success in contests, exams and love.",
-      "body": "Togo Heihachiro was the admiral who led the Combined Fleet at the Battle of Tsushima in the Russo-Japanese War. After his death in 1934, calls from across Japan led to the shrine’s founding in 1940. The main hall burned in the war and was rebuilt in 1964.\n\nThough just behind busy Takeshita Street, it has a pond with carp and plenty of trees. The “kachi-mamori” charm, decorated with naval signal flags, is popular for exams and matches.",
+      "body": "Togo Heihachiro was the admiral who led the Combined Fleet at the Battle of Tsushima in the Russo-Japanese War. After his death in 1934, calls from across Japan led to the shrine’s founding in 1940. The main hall burned in the war and was rebuilt in 1964.\n\nThough just behind busy Takeshita Street, it has a pond and plenty of trees. The “kachi-mamori” charm, decorated with naval signal flags, is popular for exams and matches.",
       "address": "1-5-3 Jingumae, Shibuya-ku, Tokyo",
       "access": "3 minutes on foot from JR Harajuku Station Takeshita Exit; 5 minutes from Meiji-jingumae Station Exit 5",
       "opening_hours": "Apr–Oct 6:00–17:00, Nov–Mar 6:30–17:00 (opens at midnight on Jan 1; closes at 18:00 Jan 1–3)",
@@ -2947,7 +2947,7 @@
     "kitaya-park": {
       "name": "Shibuya Kitaya Park",
       "description": "A city-run park in Jinnan, renovated in April 2021 as Shibuya City’s first Park-PFI project. It has a café on site, and the plaza hosts music events and markets.",
-      "body": "A small park of about 960 square meters in Jinnan, a district of clothing shops between Koen-dori and Fire Street. It is divided into areas such as an event plaza, a covered space beside the café and stepped seating.\n\nThe two-story building in the park houses Blue Bottle Coffee Shibuya Cafe, handy for a break while shopping. Food trucks and weekend music and fashion events are frequent.",
+      "body": "A small park of about 960 square meters in Jinnan, a district of clothing shops between Koen-dori and Fire Street. It is divided into areas such as an event plaza, a covered space beside the café and stepped seating.\n\nThe park is home to Blue Bottle Coffee Shibuya Cafe, handy for a break while shopping. Food trucks and weekend music and fashion events are frequent.",
       "address": "1-7-3 Jinnan, Shibuya-ku, Tokyo",
       "access": "7 minutes on foot from Shibuya Station; 11 minutes from Harajuku Station; 1 minute from the Shibuya Kuyakusho-mae stop (Hachiko Bus)",
       "opening_hours": null,
@@ -2965,7 +2965,7 @@
     "new-national-theatre": {
       "name": "New National Theatre, Tokyo",
       "description": "Japan’s national theater for opera, ballet, dance and drama. It has three venues (Opera Palace, Playhouse and The Pit) and connects directly to Hatsudai Station.",
-      "body": "The theater opened in 1997. The largest venue, the Opera Palace, seats about 1,800 within wooden walls and has deep backstage areas for quick scene changes. Opera, ballet and drama each have an artistic director who plans the season.\n\nThe building by Takahiko Yanagisawa, with its water features, grand stairs and open lobby, is worth seeing in itself. Next door, Tokyo Opera City has a concert hall, art gallery and restaurants.",
+      "body": "The theater opened in 1997. The largest venue, the Opera Palace, seats about 1,800 in a wood-lined auditorium. Its four-stage layout adds spaces as large as the main stage behind it and on both sides. Opera, ballet and drama each have an artistic director who plans the season.\n\nThe building was designed by Takahiko Yanagisawa. Next door, Tokyo Opera City has a concert hall, art gallery and restaurants.",
       "address": "1-1-1 Honmachi, Shibuya-ku, Tokyo",
       "access": "Directly connected to Hatsudai Station Central Exit (Keio New Line, through service with the Toei Shinjuku Line)",
       "opening_hours": null,
@@ -2974,7 +2974,7 @@
     "national-noh-theatre": {
       "name": "National Noh Theatre",
       "description": "A national theater in Sendagaya dedicated to nohgaku, staging Noh and Kyogen performances.",
-      "body": "Opened in 1983. The cypress stage keeps the traditional form, with its roof, bridgeway and painted pine, as if an outdoor stage had been placed inside the hall.\n\nPersonal subtitle screens at the seats show the text and explanations, which makes it welcoming for first-timers and overseas visitors. Alongside regular and introductory performances, an exhibition room displays Noh masks and costumes.",
+      "body": "Opened in 1983. The building was designed by Hiroshi Oe. The stage is made of cypress, reportedly from Kiso for the floor and from Taiwan for the pillars and other parts.\n\nPersonal subtitle screens at the seats show the text and explanations, which makes it welcoming for first-timers and overseas visitors. Alongside regular and introductory performances, an exhibition room displays Noh masks and costumes.",
       "address": "4-18-1 Sendagaya, Shibuya-ku, Tokyo",
       "access": "5 minutes on foot from JR Sendagaya Station and Kokuritsu-kyogijo Station Exit A4 (Oedo Line); 7 minutes from Kita-sando Station Exit 1 (Fukutoshin Line)",
       "opening_hours": null,
@@ -2994,7 +2994,7 @@
       "description": "An arthouse cinema on the 3rd floor of KINOHAUS in Maruyamacho. The live hall EUROLIVE is on the 2nd floor.",
       "body": "Opened in 1982, it is one of the cinemas that built Japan’s arthouse scene. It is also a distributor that introduced directors such as Abbas Kiarostami and Leos Carax to Japan. It moved to the current building in 2006.\n\nThe program includes debut films by Japanese directors, national film festivals and series planned by film students that are hard to see elsewhere. It is just up the slope from the intersection in front of Bunkamura.",
       "address": "KINOHAUS 3F, 1-5 Maruyamacho, Shibuya-ku, Tokyo",
-      "access": "About 8 minutes on foot from Shibuya Station Hachiko Exit via Bunkamura-dori",
+      "access": "From Shibuya Station Hachiko Exit, follow Bunkamura-dori, turn left at the intersection in front of Bunkamura and continue about 60 meters",
       "opening_hours": null,
       "area": "Shibuya / Maruyamacho"
     },
@@ -3010,7 +3010,7 @@
     "human-trust-cinema-shibuya": {
       "name": "Human Trust Cinema Shibuya",
       "description": "A Theatres Cinema Group movie theater on the 7th and 8th floors of the cocoti building on Meiji-dori, about 7 minutes on foot from Shibuya Station.",
-      "body": "The program ranges from talked-about independent films to new Asian and European releases and revivals. It has three screens and is known for series such as “Mitaiken Zone,” a showcase of genre films.\n\nShops and restaurants share the building, and MIYASHITA PARK is close by. It suits anyone who wants arthouse titles in a comfortable setting near the station.",
+      "body": "The program ranges from talked-about independent films to new Asian and European releases and revivals. It has three screens and is known for series such as “Mitaiken Zone,” a showcase of genre films.\n\nShops and restaurants share the building, and MIYASHITA PARK is close by. It suits anyone who wants arthouse titles near the station.",
       "address": "cocoti Bldg. 7F & 8F, 1-23-16 Shibuya, Shibuya-ku, Tokyo",
       "access": "7 minutes on foot from Shibuya Station along Meiji-dori toward Harajuku, near the Miyashita Koen intersection",
       "opening_hours": null,
@@ -3030,7 +3030,7 @@
       "description": "A live music venue in Maruyamacho. O-EAST and O-Crest are across the street and O-nest is in the same building, and together they host multi-venue circuit events.",
       "body": "Opened in 1993 in the building facing O-EAST, this venue holds about 600. The audience is close to the stage, and many shows are headline sets by rising bands, idols and singer-songwriters.\n\nO-nest is in the same building, and on multi-venue event days you can move between them. The hilly area is full of clubs, and restaurants in Dogenzaka and Shinsen are within walking distance after the show.",
       "address": "2F, 2-3 Maruyamacho, Shibuya-ku, Tokyo",
-      "access": "About 8 minutes on foot from Shibuya Station Hachiko Exit toward Dogenzaka",
+      "access": "About 10 minutes on foot from Shibuya Station Hachiko Exit",
       "opening_hours": null,
       "area": "Shibuya / Maruyamacho"
     },
@@ -3046,9 +3046,9 @@
     "veats-shibuya": {
       "name": "Veats Shibuya",
       "description": "A basement live and café space in Udagawacho with a capacity of up to 600, hosting solo concerts and artist events.",
-      "body": "A live venue of the Victor Entertainment group that opened in Udagawacho in 2019. With large video equipment, it is used for concerts as well as talk shows, screenings and fan events.\n\nThere are 300 coin lockers (300 yen) and a cloakroom that takes 45-liter bags. The venue is entirely non-smoking. It is just past Center-gai from the Scramble Crossing, with plenty of places to eat nearby.",
+      "body": "A live venue of the Victor Entertainment group that opened in Udagawacho in 2019. With large video equipment, it is used for concerts as well as talk shows, screenings and fan events.\n\nThere are 300 coin lockers (300 yen) and a cloakroom that takes 45-liter bags. The venue is entirely non-smoking. There is no parking for cars or bicycles, so come by public transport.",
       "address": "Grand Tokyo Shibuya Bldg. B1 & B2, 33-1 Udagawacho, Shibuya-ku, Tokyo",
-      "access": "About 5 minutes on foot from Shibuya Station Hachiko Exit",
+      "access": "Nearest station: Shibuya. On floors B1–B2 of a building in Udagawacho",
       "opening_hours": null,
       "area": "Shibuya / Udagawacho"
     },
@@ -3082,7 +3082,7 @@
     "shibuya-owada": {
       "name": "Shibuya Cultural Center Owada",
       "description": "A city-run cultural complex opened in November 2010. It houses Sakura Hall, Densho Hall, a planetarium, the hands-on science center Hachilab, a library and a gallery.",
-      "body": "It stands on the site of Owada Elementary School, which closed in 1997, and has a room on the school’s history on the 2nd floor. Beside the library entrance is the Carl Zeiss projector once used at the Goto Planetarium, which closed in 2001.\n\nHachilab on the 3rd floor is a hands-on science center built around looking, touching and thinking, easy for families to drop into. The 735-seat Sakura Hall hosts classical and jazz concerts, while Densho Hall presents rakugo and traditional arts.",
+      "body": "It stands on the site of Owada Elementary School, which closed in 1997, and has a room on the school’s history on the 2nd floor. Beside the library entrance is the Carl Zeiss projector once used at the Goto Planetarium, which closed in 2001.\n\nHachilab on the 3rd floor is a hands-on science center built around looking, touching and thinking, easy for families to drop into. The building also has the 735-seat Sakura Hall and Densho Hall, which host concerts and other performances.",
       "address": "23-21 Sakuragaokacho, Shibuya-ku, Tokyo",
       "access": "5 minutes on foot from Shibuya Station",
       "opening_hours": null,
@@ -3109,7 +3109,7 @@
     "forestgate-daikanyama": {
       "name": "Forestgate Daikanyama",
       "description": "A complex about 1 minute on foot from Daikan-yama Station, made up of the MAIN and TENOHA buildings with shops and restaurants.",
-      "body": "Opened in October 2023. Kengo Kuma designed the MAIN building, a stack of boxes softened with greenery that holds rental homes, shared offices and shops. Many tenants suit daily life, including food shops, cafés and homeware.\n\nThe TENOHA building is a timber structure themed on circular living and used for a café and events. Right in front of the station, it is a handy stop before or after walking to Kyu-Yamate-dori.",
+      "body": "Opened in October 2023. Kengo Kuma designed the MAIN building, a stack of boxes softened with greenery that holds rental homes, shared offices and shops. Tenants include a supermarket, cafés and an eyewear shop.\n\nThe TENOHA building is a timber structure themed on circular living and used for a café and events. Right in front of the station, it is a handy stop before or after walking to Kyu-Yamate-dori.",
       "address": "20-23 Daikanyamacho, Shibuya-ku, Tokyo",
       "access": "1 minute on foot from Daikan-yama Station Central Exit (Tokyu Toyoko Line)",
       "opening_hours": null,
@@ -3118,7 +3118,7 @@
     "gyre-omotesando": {
       "name": "GYRE",
       "description": "A shopping complex on Omotesando whose twisting, stacked floors were designed by the Dutch architects MVRDV. It has shops, restaurants and art exhibitions.",
-      "body": "Opened in 2007, its name means “whirl,” and since the start it has used the phrase “SHOP & THINK” to encourage reflection on society through shopping. The entrance greenery is by botanist Patrick Blanc, known for vertical gardens, and uses more than 50 plant species.\n\nGYRE GALLERY on the 3rd floor often shows contemporary art free of charge. GYRE.FOOD on the 4th floor is a dining area with striking earthen interiors, and the terraces overlook Omotesando.",
+      "body": "Opened in 2007, its name means “whirl,” and since the start it has used the phrase “SHOP & THINK” to encourage reflection on society through shopping. The entrance greenery is by botanist Patrick Blanc, known for vertical gardens, and uses more than 50 plant species.\n\nGYRE GALLERY on the 3rd floor hosts a range of exhibitions. The 4th floor is GYRE.FOOD, a dining floor themed on circularity that is due to reopen after a renewal in spring 2027.",
       "address": "5-10-1 Jingumae, Shibuya-ku, Tokyo",
       "access": "4 minutes on foot from Omotesando Station Exit A1; 3 minutes from Meiji-jingumae Station Exit 4",
       "opening_hours": "Shops 11:00–20:00, restaurants 11:00–24:00 (varies by shop); irregular closing days",
@@ -3145,7 +3145,7 @@
     "tokyo-metropolitan-gymnasium": {
       "name": "Tokyo Metropolitan Gymnasium",
       "description": "A metropolitan sports center by Sendagaya Station. The main arena hosts tournaments and events, and the indoor pools and training room are open to individuals.",
-      "body": "First completed in 1956 on the former estate of Tokugawa Iemasa, 17th head of the Tokugawa clan, it hosted gymnastics and water polo at the 1964 Olympics. The present building by Fumihiko Maki dates from 1990, and its great metal roof is often likened to a helmet or a flying saucer.\n\nThe main arena, for more than 9,000 people, has staged international table tennis, volleyball and figure skating. The 50 m and 25 m pools and training room can be used on the day, so it is a place to exercise as well as to watch.",
+      "body": "First completed in 1956 on the former estate of Tokugawa Iemasa, 17th head of the Tokugawa clan, it hosted gymnastics and water polo at the 1964 Olympics. The present building by Fumihiko Maki dates from 1990.\n\nThe main arena, for more than 9,000 people, was part of the table tennis venue for the Tokyo 2020 Olympics and Paralympics. The 50 m and 25 m pools and training room can be used on the day, so it is a place to exercise as well as to watch.",
       "address": "1-17-1 Sendagaya, Shibuya-ku, Tokyo",
       "access": "Right outside JR Sendagaya Station and Kokuritsu-kyogijo Station Exit A4 (Oedo Line)",
       "opening_hours": "Individual-use facilities: weekdays 9:00–23:00, Sat 9:00–22:00, Sun & holidays 9:00–21:00 (last entry 1 hour before closing)",
@@ -3181,9 +3181,9 @@
     "takeshita-street": {
       "name": "Takeshita Street",
       "description": "A shopping street running from Harajuku Station’s Takeshita Exit to Meiji-dori, lined with fashion, accessory and sweets shops that draw visitors from Japan and abroad.",
-      "body": "Shops selling crepes, vintage clothes, accessories, cosmetics and character goods pack this 350-meter slope. Young people began gathering here in the late 1970s, celebrity-run shops boomed at the end of the 1980s, and the street has mirrored each era’s trends since.\n\nBesides Harajuku’s famous crepes, Korean snacks and photogenic sweets are popular. Weekend afternoons can be packed solid, so go on a weekday morning to browse. Visitors are asked to keep left when it is crowded.",
+      "body": "Shops selling crepes, vintage clothes, accessories, cosmetics and character goods pack this 350-meter slope. Young people began gathering here in the late 1970s, celebrity-run shops boomed at the end of the 1980s, and the street has mirrored each era’s trends since.\n\nBesides Harajuku’s famous crepes, Korean snacks and photogenic sweets are popular. The street gets very crowded, and the shopkeepers’ association asks visitors to keep left. It is pedestrian-only from 11:00 to 18:00.",
       "address": "1-chome Jingumae, Shibuya-ku, Tokyo",
-      "access": "Right outside JR Harajuku Station Takeshita Exit; about 3 minutes on foot from Meiji-jingumae Station",
+      "access": "Right outside JR Harajuku Station Takeshita Exit",
       "opening_hours": "Always open to walk through (pedestrian-only 11:00–18:00); shop hours vary",
       "area": "Harajuku"
     },
@@ -3199,7 +3199,7 @@
     "pokemon-center-shibuya": {
       "name": "Pokémon Center Shibuya",
       "description": "The official Pokémon shop on the 6th floor of Shibuya PARCO. Besides merchandise, visitors can order items such as T-shirts with their own designs at the Pokémon Design Lab.",
-      "body": "It opened with the relaunch of Shibuya PARCO in November 2019. A life-size Mewtwo sleeping in a capsule greets visitors at the entrance. Compared with other Pokémon Centers, it carries more exclusive goods with a cool, black-based design.\n\nThe range covers plush toys, stationery, sweets and trading cards, and many customers come from overseas. Expect a wait on holidays and release days. Nintendo TOKYO and other game and character shops share the floor.",
+      "body": "It opened with the relaunch of Shibuya PARCO in November 2019. A life-size Mewtwo greets visitors at the entrance. The interior is based on black, and store-exclusive goods with graffiti-style art were released for the opening.\n\nThe range covers plush toys, stationery, sweets and trading cards. Sales procedures for items such as new card releases are announced in advance on the official website. Nintendo TOKYO and other game and character shops share the floor.",
       "address": "Shibuya PARCO 6F, 15-1 Udagawacho, Shibuya-ku, Tokyo",
       "access": "5 minutes on foot from Shibuya Station, on the 6th floor of Shibuya PARCO",
       "opening_hours": "10:00–21:00",
@@ -3208,7 +3208,7 @@
     "nintendo-tokyo": {
       "name": "Nintendo TOKYO",
       "description": "Nintendo’s official directly operated store on the 6th floor of Shibuya PARCO. It opens on the same days as the building, and numbered tickets may be issued when busy.",
-      "body": "It opened in November 2019 as the first store in Japan run directly by Nintendo. Alongside consoles and software, goods are arranged by series such as Mario, The Legend of Zelda, Animal Crossing and Splatoon, many of them sold only at official stores.\n\nCharacter statues and demo stations make it fun even without buying. Numbered tickets are handed out on the 1st floor of PARCO before opening, and by the Mario statue at the 6F outdoor staircase entrance afterwards.",
+      "body": "It opened in November 2019 as the first store in Japan run directly by Nintendo. Alongside consoles and software, goods are arranged by series such as Mario, The Legend of Zelda, Animal Crossing and Splatoon, many of them sold only at official stores.\n\nCharacter statues and demo stations make it fun even without buying. On days expected to be busy, entry is by numbered ticket, handed out on the 1st floor of PARCO before opening, and by the Mario statue at the 6F outdoor staircase entrance afterwards.",
       "address": "Shibuya PARCO 6F, 15-1 Udagawacho, Shibuya-ku, Tokyo",
       "access": "5 minutes on foot from Shibuya Station, on the 6th floor of Shibuya PARCO",
       "opening_hours": null,
@@ -3217,7 +3217,7 @@
     "kiddy-land-harajuku": {
       "name": "KIDDY LAND Harajuku",
       "description": "A character goods and toy store on Omotesando. Its floors are filled with popular character sections, and it hosts limited-time pop-ups.",
-      "body": "It began as a bookstore in 1950 and grew into a toy shop visited by families from the nearby U.S. military housing. Having changed along with Harajuku, it now stocks new character trends early.\n\nSections and specialty shops for Snoopy, Chiikawa, Rilakkuma, Miffy, Disney and more run from the basement to the 4th floor. Tax-free shopping is available, and many travelers come for souvenirs. Pop-up dates are listed on the official website.",
+      "body": "It began as a bookstore in 1950 and grew into a toy shop visited by families from the nearby U.S. military housing. Having changed along with Harajuku, it now stocks new character trends early.\n\nSections and specialty shops for Snoopy, Rilakkuma, Hello Kitty and more run from the basement to the 4th floor. Pop-up dates are listed on the official website.",
       "address": "6-1-9 Jingumae, Shibuya-ku, Tokyo",
       "access": "About 3 minutes on foot from Meiji-jingumae Station Exit 4; about 7 minutes from JR Harajuku Station",
       "opening_hours": "11:00–20:00 (subject to change)",
@@ -3226,7 +3226,7 @@
     "mandarake-shibuya": {
       "name": "Mandarake Shibuya",
       "description": "A secondhand specialist on basement level 2 of Shibuya BEAM, dealing in manga, doujinshi, toys and more. It also buys items.",
-      "body": "This is the Shibuya base of Mandarake, which started in Nakano Broadway. A long staircase leads down to a wide floor of shelves holding complete manga sets, out-of-print books, doujinshi, figures, cards and cosplay outfits.\n\nPrices vary with condition and rarity, so hunting for finds is half the fun. Many customers come from overseas. Allow plenty of time if you want to go through the shelves by genre.",
+      "body": "Mandarake, which started in Nakano Broadway, opened this Shibuya store in 1994. Stairs lead down to the B2 floor, which holds complete manga sets, out-of-print books, doujinshi, toys, cards and cosplay items.\n\nRare and offbeat titles make hunting for finds half the fun. Allow plenty of time if you want to go through the shelves by genre.",
       "address": "Shibuya BEAM B2F, 31-2 Udagawacho, Shibuya-ku, Tokyo",
       "access": "5 minutes on foot from JR Shibuya Station Hachiko Exit",
       "opening_hours": "12:00–20:00, open daily",
@@ -3244,7 +3244,7 @@
     "shibuya-loft": {
       "name": "Shibuya LOFT",
       "description": "A lifestyle goods store in Udagawacho selling stationery, cosmetics, kitchenware and more, with limited-time character and cosmetics pop-ups.",
-      "body": "The first LOFT store, opened in 1987 as a specialty annex of the Seibu department store. It has stayed open since Seibu Shibuya closed at the end of September 2026.\n\nFloors are divided into stationery, cosmetics, kitchen and daily goods, bags and character items. Diaries and calendars take over in autumn and winter, and there are seasonal fairs for Christmas and Valentine’s Day.",
+      "body": "The first LOFT store, opened in 1987 as a specialty annex of the Seibu department store. It has stayed open since Seibu Shibuya closed at the end of September 2026.\n\nSeven floors, from B1 to 6F, carry about 80,000 kinds of products, with sections for stationery, cosmetics, kitchenware and more. Tax-free shopping is available.",
       "address": "18-2 Udagawacho, Shibuya-ku, Tokyo",
       "access": "5 minutes on foot from Shibuya Station Exit A3; 10 minutes from JR Shibuya Station Hachiko Exit",
       "opening_hours": "11:00–21:00",

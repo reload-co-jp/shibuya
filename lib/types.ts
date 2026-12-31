@@ -256,8 +256,12 @@ export type Place = {
   id: string
   name: string
   type: PlaceType
+  // 一覧・meta にも使う短い紹介文
   description: string
+  // 詳細ページ本文(空行で段落分け)
+  body?: string | null
   address: string
+  access?: string | null
   latitude: number | null
   longitude: number | null
   opening_hours: string | null

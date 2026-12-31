@@ -12,6 +12,7 @@ import {
   getLatestContents,
   getOngoingContentsByCategory,
   getPlace,
+  localizePlace,
   getNearbyPlaces,
   getPlaceArea,
   getContentsByPlace,
@@ -184,6 +185,16 @@ describe("data", () => {
     expect(
       harajuku.every((place) => getPlaceArea(place.id) === "harajuku")
     ).toBe(true)
+  })
+
+  it("施設の本文・アクセスは en / zh にも翻訳がある", () => {
+    for (const place of places.filter(({ body }) => body)) {
+      for (const locale of ["en", "zh"] as const) {
+        const localized = localizePlace(place, locale)
+        expect(localized.body, `${locale} ${place.id}`).not.toBe(place.body)
+        expect(localized.access, `${locale} ${place.id}`).not.toBe(place.access)
+      }
+    }
   })
 
   it("記事の place_id はすべて places に存在する", () => {

@@ -140,8 +140,10 @@ places
 - id
 - name
 - type
-- description
+- description（一覧・meta にも使う短い紹介文）
+- body（詳細ページの本文。空行で段落分け。任意）
 - address
+- access（最寄り駅からの行き方。任意）
 - latitude
 - longitude
 - opening_hours

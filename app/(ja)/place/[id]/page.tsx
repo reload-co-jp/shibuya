@@ -234,6 +234,19 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         >
           {place.description}
         </p>
+        {place.body?.split("\n\n").map((paragraph) => (
+          <p
+            key={paragraph}
+            style={{
+              color: "var(--ink-soft)",
+              fontSize: ".95rem",
+              lineHeight: 1.9,
+              margin: "1rem 0 0",
+            }}
+          >
+            {paragraph}
+          </p>
+        ))}
         <ul
           style={{
             background: "var(--surface)",
@@ -246,6 +259,9 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           }}
         >
           <InfoRow label={t.place.address} value={place.address} />
+          {place.access && (
+            <InfoRow label={t.place.access} value={place.access} />
+          )}
           {place.opening_hours && (
             <InfoRow label={t.place.hours} value={place.opening_hours} />
           )}

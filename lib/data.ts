@@ -202,7 +202,16 @@ type Translation = {
   contents: Record<string, Pick<Content, "title" | "summary" | "body">>
   places: Record<
     string,
-    Pick<Place, "name" | "description" | "address" | "opening_hours" | "area">
+    Pick<
+      Place,
+      | "name"
+      | "description"
+      | "body"
+      | "address"
+      | "access"
+      | "opening_hours"
+      | "area"
+    >
   >
 }
 

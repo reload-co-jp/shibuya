@@ -165,7 +165,7 @@ export const GOURMET_BUILDINGS = {
       zh: "涩谷Scramble Square",
     },
     address: /渋谷スクランブルスクエア/,
-    placeId: "shibuya-sky",
+    placeId: "shibuya-scramble-square",
   },
   "shibuya-sakura-stage": {
     name: {
@@ -183,7 +183,7 @@ export const GOURMET_BUILDINGS = {
       zh: "东急Plaza涩谷",
     },
     address: /東急プラザ渋谷/,
-    placeId: null,
+    placeId: "tokyu-plaza-shibuya",
   },
   "shibuya-mark-city": {
     name: {
@@ -192,7 +192,7 @@ export const GOURMET_BUILDINGS = {
       zh: "涩谷Mark City",
     },
     address: /渋谷マークシティ/,
-    placeId: null,
+    placeId: "shibuya-mark-city",
   },
   "miyashita-park": {
     name: {
@@ -256,8 +256,12 @@ export type Place = {
   id: string
   name: string
   type: PlaceType
+  // 一覧・meta にも使う短い紹介文
   description: string
+  // 詳細ページ本文(空行で段落分け)
+  body?: string | null
   address: string
+  access?: string | null
   latitude: number | null
   longitude: number | null
   opening_hours: string | null

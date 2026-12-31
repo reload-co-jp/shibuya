@@ -120,7 +120,9 @@ const main = async () => {
       fields: pick(place, [
         "name",
         "description",
+        "body",
         "address",
+        "access",
         "opening_hours",
         "area",
       ]),

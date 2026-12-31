@@ -756,6 +756,7 @@
     "fuglen-tokyo": {
       "name": "FUGLEN TOKYO",
       "description": "The Tokyo branch of a coffee shop originally from Oslo, Norway. It operates as a coffee shop during the day and a cocktail bar at night, and is also known for its space furnished with vintage Nordic furniture.",
+      "body": "It opened in 2012 as Fuglen’s first shop outside Norway. In 2014 the company began roasting its own coffee in Shibuya, buying seasonal beans from farms around the world. The name means “the bird” in Norwegian.",
       "address": "1-16-11 Tomigaya, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Yoyogi"
@@ -763,6 +764,7 @@
     "maisen-aoyama": {
       "name": "Tonkatsu Maisen Aoyama Main Store",
       "description": "The flagship store of the tonkatsu restaurant Maisen, housed in a renovated public bathhouse. It serves Kurobuta (black pork) tonkatsu and seasonal set meals.",
+      "body": "Maisen began in 1965 as a small counter-only shop in the basement of a building in Hibiya. The Aoyama main building was completed in 1978 on the site of founder Chiyoko Koide’s home.\n\nIn 1983 it took over the building of the neighbouring public bath, Jingu-yu, which was closing, and turned it into a dining room now called the Seiyokan. The high coffered ceiling and the separate entrances for the men’s and women’s baths survive.\n\nThere are counter seats and private rooms, and takeaway is available.",
       "address": "4-8-5 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00), closed January 1 and 2",
       "area": "Omotesando"
@@ -842,6 +844,7 @@
     "afuri-ebisu": {
       "name": "AFURI Ebisu",
       "description": "AFURI's first Tokyo shop, opened in 2003. Known for its light, clear \"yuzu shio ramen\" made with natural water from Mt. Afuri in the Tanzawa mountains and a chicken-and-seafood broth. Cashless only.",
+      "body": "The soup is simmered slowly from whole domestic chicken, seafood and aromatic vegetables. Thin noodles are topped with individually grilled chashu and a soft-boiled egg. A fully plant-based vegan ramen is also available.",
       "address": "117 Bldg. 1F, 1-1-7 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–5:00 next day (closes when soup runs out), open every day",
       "area": "Ebisu"
@@ -849,13 +852,16 @@
     "ichiran-shibuya": {
       "name": "Ichiran Shibuya",
       "description": "The Shibuya branch of Ichiran, a tonkotsu ramen specialist. You customize your bowl and eat at a 21-seat \"flavor concentration counter\" divided into booths. A 3-minute walk from the Hachiko Exit of Shibuya Station.",
+      "body": "Extra noodles (kaedama) can be ordered from your seat. Tableware for children is provided.",
       "address": "Iwamoto Bldg. B1F, 1-22-7 Jinnan, Shibuya-ku, Tokyo",
+      "access": "3 min walk from the Hachiko Exit of JR Shibuya Station",
       "opening_hours": "Open 24 hours",
       "area": "Shibuya / Jinnan"
     },
     "kyushu-jangara-harajuku": {
       "name": "Kyushu Jangara Harajuku",
       "description": "A Kyushu-style tonkotsu ramen shop in Harajuku since 1986, which celebrated its 40th anniversary in June 2026. Its sister restaurant \"Vegan Bistro Jangara\" is on the 2nd floor of the same building.",
+      "body": "The flagship shop opened less than two years after Kyushu Jangara started in Sotokanda, Tokyo. Besides the original Kyushu Jangara, there are the rich tonkotsu “Bonshan”, introduced in 1988, a miso version and the spicy “Karabon”. Vegan ramen is also served.",
       "address": "1F, 1-13-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Harajuku / Omotesando"
@@ -863,6 +869,7 @@
     "sushi-no-midori-shibuya": {
       "name": "Umegaoka Sushi no Midori Shibuya",
       "description": "The Shibuya branch of a sushi restaurant from Umegaoka, Setagaya. Located on the 4th floor of Shibuya Mark City, it is known for reasonably priced sushi and often has a line. Seating is managed with tickets sent to your smartphone.",
+      "body": "It takes care not only with the fish but with the rice, vinegar, salt, soy sauce, wasabi and nori, aiming to serve quality sushi at reasonable prices.\n\nQueue tickets can be taken through the shop’s LINE account within about 1 km of the restaurant. It has 62 seats.",
       "address": "Shibuya Mark City East 4F, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–21:00 (L.O. 20:30), closed January 1",
       "area": "Shibuya Station West / Dogenzaka"
@@ -870,20 +877,25 @@
     "gonpachi-shibuya": {
       "name": "Gonpachi Shibuya",
       "description": "The Shibuya branch of the Japanese restaurant Gonpachi, on the 14th floor of E-Space Tower, a 3-minute walk from Shinsen Station.",
+      "body": "Soba is made from domestic buckwheat stone-milled every morning, alongside skewers grilled over binchotan charcoal and tempura. Gonpachi’s Nishi-Azabu restaurant is known for hosting a dinner between the leaders of Japan and the US and as the model for a scene in Kill Bill.\n\nThe restaurant looks out over Shibuya and has private rooms. Payment is cashless only.",
       "address": "E-Space Tower 14F, 3-6 Maruyamacho, Shibuya-ku, Tokyo",
+      "access": "3 min walk from Shinsen Station and 5 min from Shibuya Station (Keio Inokashira Line); 8 min from JR Shibuya Station",
       "opening_hours": null,
       "area": "Shibuya / Maruyamacho"
     },
     "jojoen-shibuya": {
       "name": "Jojoen Shibuya",
       "description": "The Shibuya branch of the upscale yakiniku restaurant Jojoen, opened in 2003 and renovated in 2018. Located on the 8th floor of a building in Udagawacho, with table seats and private rooms.",
+      "body": "Private rooms take up to about 20 people and suit welcome and farewell parties.\n\nA service charge is added to the bill, and there is a fee for private rooms.",
       "address": "Sun Louis Bldg. 8F, 26-2 Udagawacho, Shibuya-ku, Tokyo",
+      "access": "3 min walk from Shibuya Station (JR, private railways and subway)",
       "opening_hours": null,
       "area": "Shibuya / Udagawacho"
     },
     "yakiniku-toraji-honten": {
       "name": "Yakiniku Toraji Main Branch",
       "description": "The main branch of Yakiniku Toraji, founded in Ebisu in 1995. It occupies the 1st and 2nd floors of a building a 5-minute walk from the West Exit of Ebisu Station.",
+      "body": "It began in December 1995 as a small restaurant converted from a back-street beer bar and was rebuilt in 2018 along with its building. Specialities are thick-cut salted tongue and thick-cut skirt steak.\n\nThe first floor has an open kitchen and counter recalling the early days; the second has private seating with sunken kotatsu and tables. It has 58 seats.",
       "address": "Yamane 2 Bldg. 1F/2F, 2-2-4 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Ebisu"
@@ -891,6 +903,7 @@
     "pierre-herme-aoyama": {
       "name": "Pierre Hermé Paris Aoyama",
       "description": "Pierre Hermé Paris's flagship boutique in Japan, opened in 2005. The 1st floor is a pâtisserie with macarons, chocolates and cakes; the 2nd floor is \"Heaven,\" where you can enjoy haute pâtisserie.",
+      "body": "The second floor is a salon de thé serving items such as a parfait of “Ispahan”, the combination of rose, lychee and raspberry.",
       "address": "La Porte Aoyama 1F/2F, 5-51-8 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Omotesando / Aoyama-dori"
@@ -898,6 +911,7 @@
     "blue-bottle-shibuya": {
       "name": "Blue Bottle Coffee Shibuya Cafe",
       "description": "A Blue Bottle Coffee cafe opened in 2021 inside Shibuya's Kitaya Park. A convenient stop while strolling Koen-dori and the Jinnan area.",
+      "body": "There are 10 seats on the first floor and 33 on the second, with benches outside. Wi-Fi is available.",
       "address": "Inside Kitaya Park, 1-7-3 Jinnan, Shibuya-ku, Tokyo",
       "opening_hours": "8:00–20:00",
       "area": "Shibuya / Jinnan"
@@ -905,6 +919,7 @@
     "ebisu-yokocho": {
       "name": "Ebisu Yokocho",
       "description": "A food alley a 2-minute walk from the East Exit of Ebisu Station. Small izakaya and bars line the passage, busy with people hopping from one to the next.",
+      "body": "A covered arcade of eateries marked by a rainbow neon sign and red lanterns. It brings together everything from yakitori, oden and seafood taverns to a mushroom specialist and a wine bar.",
       "address": "1-7-4 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Ebisu Station East"
@@ -912,6 +927,7 @@
     "shibuya-nonbei-yokocho": {
       "name": "Shibuya Nonbei Yokocho",
       "description": "An alley of tiny bars and drinking spots squeezed together along the railway tracks near Shibuya Station. Retaining a Showa-era atmosphere, it is popular with visitors from Japan and abroad.",
+      "body": "The alley came into being around 1950, when food stalls from the Dogenzaka area were brought together. Izakaya serving yakitori, oden and home-style dishes stand alongside bars.",
       "address": "1-25 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Shibuya Station East / Miyashita Park"
@@ -919,13 +935,16 @@
     "monsoon-cafe-daikanyama": {
       "name": "Monsoon Cafe Daikanyama",
       "description": "An Asian ethnic restaurant run by Global Dining, serving dishes from across Asia. A terrace beer fair is held in summer. About a 10-minute walk from Daikanyama Station.",
+      "body": "The interior evokes a Southeast Asian resort, with a high-ceilinged atrium dining room and terrace seating. The third floor is a party space that can be hired privately.",
       "address": "15-4 Hachiyamacho, Shibuya-ku, Tokyo",
+      "access": "10 min walk from Daikanyama Station",
       "opening_hours": null,
       "area": "Daikanyama / Hachiyamacho"
     },
     "carvaan-tokyo": {
       "name": "CARVAAN TOKYO",
       "description": "A restaurant on the 12th floor of Shibuya Scramble Square serving exotic Mediterranean dishes from Arabia, Egypt, Morocco and beyond.",
+      "body": "Pair the food with the restaurant’s own craft beer or wines imported directly from the Black Sea, the Mediterranean and Arab countries. The interior is decorated in Arabian style. Services for children are limited to lunchtime.",
       "address": "Shibuya Scramble Square 12F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Directly connected to Shibuya Station"
@@ -933,6 +952,7 @@
     "tsubame-grill-shibuya-mark-city": {
       "name": "Tsubame Grill Shibuya Mark City",
       "description": "The Shibuya branch of the long-established Western-style restaurant Tsubame Grill, famous for its hamburg steak baked wrapped in aluminum foil. Reopened after renovation on January 2, 2026.",
+      "body": "The speciality is the Tsubame-style hamburg steak, topped with beef stew and wrapped in foil to cook. The restaurant prepares its food without preservatives or artificial seasonings.",
       "address": "Shibuya Mark City Restaurant Avenue 4F, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Shibuya Station West / Dogenzaka"
@@ -940,13 +960,16 @@
     "wako-metro-plaza-shibuya": {
       "name": "Tonkatsu Wako Metro Plaza Shibuya",
       "description": "A Shibuya branch of the tonkatsu specialist Wako, with 55 seats on the 1st floor of the Shibuya Subway Building by the East Exit of Shibuya Station. Reopened after renovation on August 1, 2024.",
+      "body": "A lunch menu runs from 11:00 to 16:00 on weekdays. All seats are non-smoking and takeaway is available. Table reservations are not accepted.",
       "address": "Shibuya Subway Bldg. 1F, 1-16-14 Shibuya, Shibuya-ku, Tokyo",
+      "access": "Shibuya Station (JR, subway, Tokyu Toyoko Line, Keio Inokashira Line)",
       "opening_hours": "11:00–21:30 (L.O. 21:00)",
       "area": "Shibuya Station East"
     },
     "kitchen-march-hikarie": {
       "name": "Kitchen MARCH",
       "description": "A Western-style restaurant on the 7th floor of Shibuya Hikarie. Classic mains such as handmade hamburg steak come with a variety of deli dishes, which are all-you-can-eat at dinner.",
+      "body": "There are 16 regular mains, including hamburger steak, cabbage rolls, curry, cutlets, stew and gratin. The same mains are served day and night, with unlimited bread or rice at lunch and unlimited deli dishes at dinner. The hamburger steak is 100% pork with crunchy pig’s-ear cartilage.\n\nLunch runs until 17:00. The room has gingham tablecloths and brick-style walls, with some semi-private seating.",
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Shibuya Station East"
@@ -954,6 +977,7 @@
     "afuri-shibuya-dogenzaka": {
       "name": "AFURI Shibuya Dogenzaka",
       "description": "AFURI's Shibuya shop, known for its yuzu shio ramen. On the 1st floor of ReRaiMa Shibuya Dogenzaka, open until 5:00 a.m. on Fridays and Saturdays. Cashless only.",
+      "body": "The yuzu shio ramen combines a clear golden broth with the aroma of yuzu. There are also soy-sauce versions and a bowl that sets fresh chilli heat against yuzu acidity.",
       "address": "ReRaiMa Shibuya Dogenzaka 1F, 1-19-12 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "Sun–Thu 11:00–23:00, Fri–Sat 11:00–5:00 next day (closes when soup runs out), open every day",
       "area": "Shibuya / Dogenzaka"
@@ -961,13 +985,16 @@
     "ramen-nagi-butao-shibuya": {
       "name": "Ramen Nagi BUTAO Shibuya",
       "description": "The Shibuya shop of \"BUTAO,\" the tonkotsu ramen brand of Nagi Spirits, known for its niboshi (dried sardine) ramen. An 8-minute walk from the East Exit of Shibuya Station.",
+      "body": "Nagi runs ramen shops in Japan and abroad known for dried-sardine broth, with staff visiting fishing areas around the country to source it. BUTAO is its tonkotsu ramen brand.",
       "address": "Caminito 1F, 1-3-1 Higashi, Shibuya-ku, Tokyo",
+      "access": "8 min walk from the East Exit of Shibuya Station",
       "opening_hours": "Mon–Sat 10:00–22:30, Sun 10:00–20:00",
       "area": "Shibuya / Higashi"
     },
     "moukotanmen-nakamoto-shibuya": {
       "name": "Mouko Tanmen Nakamoto Shibuya",
       "description": "The Shibuya shop of Nakamoto, known for its spicy miso \"Mouko Tanmen.\" Located on B2 of TOHO Cinemas Shibuya.",
+      "body": "Besides ramen there are tsukemen, rice dishes and sides.\n\nThere are 14 counter seats, four tables for two and one table for six.",
       "address": "TOHO Cinemas Shibuya B2, 2-6-17 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–22:30",
       "area": "Shibuya / Dogenzaka"
@@ -975,6 +1002,7 @@
     "afuri-harajuku": {
       "name": "AFURI Harajuku",
       "description": "AFURI's Harajuku shop, known for its yuzu shio ramen, on the 1st floor of Grande Foresta Harajuku near Harajuku Station. Cashless only.",
+      "body": "Toppings include grilled chashu, a soft-boiled egg, mizuna, bamboo shoots and nori. There is also a vegan ramen made only from plant-based ingredients.",
       "address": "Grande Foresta Harajuku 1F, 3-63-1 Sendagaya, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–23:00 (closes when soup runs out), open every day",
       "area": "Harajuku"
@@ -982,6 +1010,7 @@
     "afuri-karakurenai-harajuku": {
       "name": "Yakuzen Ramen Karakurenai Harajuku",
       "description": "AFURI's specialty shop for \"spicy, savory and sour\" ramen. Besides the signature Karakurenai ramen, it offers its spiciest bowl made with Bhut Jolokia.",
+      "body": "Clear chicken broth is seasoned with white soy sauce and layered with several chilli powders, fresh chilli purée, chilli oil and spicy miso. The acidity comes from freshly squeezed Kochi yuzu. You can choose the heat level, and tsukemen is also served.",
       "address": "Onden Bldg. 1F, 4-29-9 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (closes when soup runs out), open every day",
       "area": "Harajuku / Jingumae"
@@ -989,6 +1018,7 @@
     "ippudo-harajuku-takeshita": {
       "name": "IPPUDO Harajuku Takeshita-dori",
       "description": "A Harajuku shop of IPPUDO, the Hakata tonkotsu ramen chain, on B1 of FPG links TAKESHITADORI on Takeshita Street.",
+      "body": "Shiromaru Motoaji is the original bowl, pairing smooth tonkotsu soup with thin noodles. Akamaru Shinaji adds depth with aromatic oil and a special spicy miso. There is also the numbing, spicy Karaka-men and plant-based ramen.\n\nForeign-language menus and children’s chairs are available.",
       "address": "FPG links TAKESHITADORI B1F, 1-19-9 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:30 (last order 30 minutes before closing)",
       "area": "Harajuku / Takeshita Street"
@@ -996,6 +1026,7 @@
     "ippudo-ebisu": {
       "name": "IPPUDO Ebisu",
       "description": "The Ebisu shop of IPPUDO, the Hakata tonkotsu ramen chain, in Haines Ebisu in Hiroo 1-chome, east of Ebisu Station.",
+      "body": "The regulars are Shiromaru Motoaji with thin noodles, Akamaru Shinaji with aromatic oil and spicy miso, and the numbing, spicy Karaka-men.",
       "address": "Haines Ebisu, 1-3-12 Hiroo, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 30 minutes before closing)",
       "area": "Ebisu / Hiroo"
@@ -1012,6 +1043,7 @@
     "sabrina-hikarie": {
       "name": "Sabrina Pasta & Clam Chowder",
       "description": "Casual Italian spot known for seafood and vegetable pastas and its signature clam chowder. On 6F of Shibuya Hikarie.",
+      "body": "Enjoy original pasta and clam chowder at seats overlooking the station area. Cured ham and ajillo are also on the menu.\n\nIt has 60 seats.",
       "address": "Shibuya Hikarie 6F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:30)",
       "area": "Shibuya Station East Exit"
@@ -1019,6 +1051,7 @@
     "tokinotoki-hikarie": {
       "name": "Washoku Tokidoki Sake Tokinotoki",
       "description": "Japanese restaurant themed on fermentation, with marinated-fish set meals at lunch and skewers with sake at night. On 6F of Shibuya Hikarie.",
+      "body": "The restaurant sets out to share the voices of producers across Japan. The marinated fish served at lunch is cured in koji or miso. Evenings centre on grilled skewers and other Japanese snacks.\n\nThere are 117 seats, including two private rooms for 8–10 people.",
       "address": "Shibuya Hikarie 6F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Mon–Fri 11:00–22:30, Sat 11:00–22:30, Sun & holidays 11:00–22:00",
       "area": "Shibuya Station East Exit"
@@ -1026,6 +1059,7 @@
     "kajitsuen-liber-hikarie": {
       "name": "Kajitsuen Liber (Shibuya Hikarie)",
       "description": "Fruit parlor serving desserts made with seasonal fruit. On 6F of Shibuya Hikarie.",
+      "body": "The idea is that fruit should be a familiar part of daily life rather than something special, and the menu follows what is in season.\n\nIt has 74 seats.",
       "address": "Shibuya Hikarie 6F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order food 21:00, drinks 21:30)",
       "area": "Shibuya Station East Exit"
@@ -1033,6 +1067,7 @@
     "168-dim-sum-hikarie": {
       "name": "168 Dim Sum & Medicinal Hot Pot",
       "description": "Chinese restaurant with handmade dim sum and single-serving medicinal mushroom hot pots. On 6F of Shibuya Hikarie.",
+      "body": "Dim sum is made by hand on the principle that food and medicine share the same roots. Drinks include Chinese teas, coffee made with organic ingredients and seasonal teas.\n\nIt has 48 seats.",
       "address": "Shibuya Hikarie 6F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order food 21:00, drinks 21:30)",
       "area": "Shibuya Station East Exit"
@@ -1040,6 +1075,7 @@
     "rikyu-hikarie": {
       "name": "Gyutan Sumiyaki Rikyu (Shibuya Hikarie)",
       "description": "Beef-tongue specialist from Sendai, grilling hand-prepared tongue over charcoal. On 6F of Shibuya Hikarie.",
+      "body": "Everything from slicing to ageing is done by hand, and the tongue is then grilled quickly over charcoal.\n\nIt has 60 seats. Children’s chairs are available.",
       "address": "Shibuya Hikarie 6F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Shibuya Station East Exit"
@@ -1047,6 +1083,7 @@
     "misakikou-megumi-hikarie": {
       "name": "Maguro Donya Miura Misakiko Megumi (Shibuya Hikarie)",
       "description": "Conveyor-belt sushi run by a tuna wholesaler, with chefs pressing Miura tuna and fresh seafood at the counter. On 6F of Shibuya Hikarie.",
+      "body": "Directly run by a tuna wholesaler, it brings in tuna from Miura in Kanagawa along with fish and shellfish shipped from around Japan.\n\nIt has 55 seats. Children’s chairs are available.",
       "address": "Shibuya Hikarie 6F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:30)",
       "area": "Shibuya Station East Exit"
@@ -1054,6 +1091,7 @@
     "sososo-kenkyushitsu-hikarie": {
       "name": "Somen Sososo Kenkyushitsu",
       "description": "Somen specialist using hand-stretched \"Shima no Hikari\" noodles from Shodoshima, plus creative Japanese dishes. On 6F of Shibuya Hikarie.",
+      "body": "Choose the amount, flavour and toppings yourself and “research” your own way of eating somen. With small dishes, natural wine and sake, you can also use it like an izakaya and finish with noodles.\n\nIt has 41 seats. Semi-private seating is available.",
       "address": "Shibuya Hikarie 6F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:15)",
       "area": "Shibuya Station East Exit"
@@ -1061,6 +1099,7 @@
     "unagi-toku-hikarie": {
       "name": "Unagi Toku (Shibuya Hikarie)",
       "description": "Eel restaurant by a long-established Hamamatsu house, serving ohitsu eel with tea-broth rice and unseasoned grilled eel. On 6F of Shibuya Hikarie.",
+      "body": "The speciality is eel chazuke served from a wooden rice tub. Dishes such as eel grilled without sauce go well with wine or sake.\n\nIt has 31 seats. Children’s chairs are available.",
       "address": "Shibuya Hikarie 6F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Shibuya Station East Exit"
@@ -1068,6 +1107,7 @@
     "maisen-hikarie": {
       "name": "Tonkatsu Maisen (Shibuya Hikarie)",
       "description": "Tonkatsu specialist known for cutlets tender enough to cut with chopsticks, with lunch-only sets. On 6F of Shibuya Hikarie.",
+      "body": "In addition to tonkatsu set meals, there are dishes to go with drinks in the evening. Takeaway is limited to sandwiches.\n\nIt has 30 seats. Children’s chairs are available.",
       "address": "Shibuya Hikarie 6F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Shibuya Station East Exit"
@@ -1075,6 +1115,7 @@
     "mansaku-hikarie": {
       "name": "Miyazaki Cuisine Mansaku",
       "description": "Regional restaurant founded in Miyazaki, focusing on Miyazaki chicken and vegetables. On 6F of Shibuya Hikarie.",
+      "body": "A restaurant with 80 years of history, serving dishes made with Miyazaki chicken and fresh vegetables.\n\nIt has 66 seats. Children’s chairs are available. There are two private rooms for 5–6 people and three semi-private rooms for 3–4.",
       "address": "Shibuya Hikarie 6F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Mon–Sat 11:00–16:30, 17:00–22:30, Sun & holidays 11:00–16:30, 17:00–22:00",
       "area": "Shibuya Station East Exit"
@@ -1082,6 +1123,7 @@
     "komeraku-hikarie": {
       "name": "Komeraku (Shibuya Hikarie)",
       "description": "Dashi chazuke specialist: enjoy the rice bowl first, then pour over broth. On 6F of Shibuya Hikarie.",
+      "body": "Besides the ohitsu rice, there is a “chazuke gozen” set that combines vegetable-based Japanese side dishes with your choice of chazuke topping.\n\nIt has 34 seats. Children’s chairs are available.",
       "address": "Shibuya Hikarie 6F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Shibuya Station East Exit"
@@ -1089,6 +1131,7 @@
     "asian-dining-primo-hikarie": {
       "name": "Asian Dining PRIMO",
       "description": "Dining spot with dishes from across Asia and spice-level guides on the menu. On 6F of Shibuya Hikarie.",
+      "body": "Whether or not you like spicy food, the guide on the menu helps you choose.\n\nIt has 36 seats.",
       "address": "Shibuya Hikarie 6F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Shibuya Station East Exit"
@@ -1096,6 +1139,7 @@
     "suragsai-hikarie": {
       "name": "Shibuya Surasai",
       "description": "Korean restaurant drawing on royal-court cooking, with dishes prepared by Korean chefs. On 6F of Shibuya Hikarie.",
+      "body": "It carries on the techniques of traditional Korean cooking, based on the dynastic-era belief that food and medicine come from the same source.\n\nIt has 44 seats. Children’s chairs are available.",
       "address": "Shibuya Hikarie 6F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:30 (last order 21:30)",
       "area": "Shibuya Station East Exit"
@@ -1103,6 +1147,7 @@
     "saryo-ise-tojiro-hikarie": {
       "name": "Saryo Ise Tojiro",
       "description": "Japanese restaurant serving Ise specialties, dishes using Ise ingredients and traditional sweets. On 7F of Shibuya Hikarie.",
+      "body": "Traditional dishes and specialities of Ise lead the menu. There are also sweets by the owner and pastry chef Ibata, to enjoy with a view over Shibuya.\n\nIt has 50 seats.",
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:30 (last order food 21:30, drinks 22:00)",
       "area": "Shibuya Station East Exit"
@@ -1110,6 +1155,7 @@
     "la-bodega-hikarie": {
       "name": "Bar Español LA BODEGA",
       "description": "Spanish bar in a seafood-focused \"sea bar\" style, open from lunch through dinner. On 7F of Shibuya Hikarie.",
+      "body": "Dishes from Spain’s coastal regions are served throughout the day. There is one semi-private room for eight.\n\nIt has 60 seats.",
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 21:45, drinks 22:15)",
       "area": "Shibuya Station East Exit"
@@ -1117,6 +1163,7 @@
     "spajiro-hikarie": {
       "name": "Spajiro (Shibuya Hikarie)",
       "description": "Spaghetti restaurant with more than 35 Japanese- and Western-style pastas. On 7F of Shibuya Hikarie.",
+      "body": "There are plenty of snacks to go with drinks, and the house style is to drink casually and finish with pasta. The restaurant looks out over Shibuya.\n\nIt has 90 seats.",
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:30 (last order 22:00)",
       "area": "Shibuya Station East Exit"
@@ -1124,6 +1171,7 @@
     "8th-sea-oyster-bar-hikarie": {
       "name": "8TH SEA OYSTER Bar (Shibuya Hikarie)",
       "description": "Oyster bar serving raw oysters purified in deep-sea water and other seafood dishes. On 7F of Shibuya Hikarie.",
+      "body": "The oysters are purified using a patented technique. There are pasta, risotto and other meals, plus many wines suited to oysters.\n\nThere are 40 seats, including one private room for 8–12 people.",
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Shibuya Station East Exit"
@@ -1131,6 +1179,7 @@
     "mayalus-hikarie": {
       "name": "Modern Mexican Mayalus",
       "description": "Modern Mexican restaurant inspired by ingredients and techniques dating back to the Maya. On 7F of Shibuya Hikarie.",
+      "body": "The name joins “Maya” with “luz”, the Spanish word for light. The signature is tacos on tortillas in five colours topped with fillings and salsa, and there are Mexican desserts too. One semi-private room seats four.\n\nIt has 46 seats. Children’s chairs are available.",
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Shibuya Station East Exit"
@@ -1138,6 +1187,7 @@
     "tabisuru-kobuta-hikarie": {
       "name": "Wine Shokudo Tabisuru Kobuta",
       "description": "Relaxed wine bistro for French wine and French cooking. On 7F of Shibuya Hikarie.",
+      "body": "It aims to be somewhere to drop in for an everyday meal or on the way to the theatre or a trip.\n\nIt has 36 seats. Children’s chairs are available.",
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 21:30)",
       "area": "Shibuya Station East Exit"
@@ -1145,6 +1195,7 @@
     "disney-harvest-market-hikarie": {
       "name": "Disney HARVEST MARKET By CAFE COMPANY",
       "description": "Disney cafe-restaurant with a gift shop, themed on food worth passing on to the future. On 7F of Shibuya Hikarie.",
+      "body": "Operated by CAFE COMPANY, it presents food that is healthy for people, society and the planet through the world of Disney.\n\nThere are two semi-private rooms for four and one private room for six. It has 106 seats.",
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:00–20:00 (last order 19:00), Sat, Sun & holidays 11:00–21:00 (last order 20:00)",
       "area": "Shibuya Station East Exit"
@@ -1152,6 +1203,7 @@
     "nurukan-sato-vegekushi-hikarie": {
       "name": "Vege-kushi Sosaku Oden Nurukan Sato",
       "description": "Vegetable skewers and creative oden in rich chicken broth, paired with sake. On 7F of Shibuya Hikarie.",
+      "body": "Skewers of seasonal vegetables and creative oden in a creamy chicken broth are the mainstays.\n\nOf the 50 seats, 12 are at the counter.",
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Sun–Thu & holidays 11:00–22:00 (last order food 21:00, drinks 21:15), Fri & Sat 11:00–23:00 (last order food 22:00, drinks 22:15)",
       "area": "Shibuya Station East Exit"
@@ -1159,6 +1211,7 @@
     "kashiwa-hikarie": {
       "name": "Teppanyaki Okonomiyaki Kashiwa",
       "description": "Griddled brand-name chicken and okonomiyaki made with chicken-and-vegetable stock. On 7F of Shibuya Hikarie.",
+      "body": "The okonomiyaki broth is made by simmering chicken bones and vegetables for a long time. Lunch is served from 11:00 to 17:00.\n\nIt has 46 seats.",
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order food 21:00, drinks 21:30)",
       "area": "Shibuya Station East Exit"
@@ -1166,6 +1219,7 @@
     "racler-hikarie": {
       "name": "CHEESE KITCHEN RACLER",
       "description": "Cheese dining spot serving raclette and other cheese dishes from around the world. On 7F of Shibuya Hikarie.",
+      "body": "The menu runs from classics such as raclette to dishes using cheeses from around the world.\n\nThere are 70 seats, including one private room for 16 people. Children’s chairs are available.",
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 21:30, drinks 22:00)",
       "area": "Shibuya Station East Exit"
@@ -1173,6 +1227,7 @@
     "sizzle-gazzle-hikarie": {
       "name": "Cafe & Grill SIZZLe GAZZLe Shibuya",
       "description": "Cafe and grill with a classic interior lined with paintings and photographs, open from lunch to dinner. On 7F of Shibuya Hikarie.",
+      "body": "There is one private room for ten people, and the restaurant is open for lunch, café time and dinner.\n\nIt has 50 seats.",
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "Shibuya Station East Exit"
@@ -1180,6 +1235,7 @@
     "d47-shokudo": {
       "name": "d47 Shokudo",
       "description": "Diner serving set meals of regional ingredients and local dishes from across Japan, turning into a tavern at night. On 8F of Shibuya Hikarie.",
+      "body": "It introduces ingredients and regional dishes rooted in Japan’s varied climates and landscapes, working as a diner by day and a tavern by night.\n\nReservations can be made online. It has 56 seats. Children’s chairs are available.",
       "address": "Shibuya Hikarie 8F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch 11:30–16:00 (last order food 15:00, drinks 15:30), Dinner 18:00–21:00 (last order food 20:00, drinks 20:30)",
       "area": "Shibuya Station East Exit"
@@ -1187,13 +1243,16 @@
     "the-theatre-table-hikarie": {
       "name": "THE THEATRE TABLE",
       "description": "Casual Italian restaurant on an upper floor, serving Milanese cooking. On 11F of Shibuya Hikarie.",
+      "body": "Traditional Milanese dishes are adapted to present-day Tokyo.\n\nThere are 196 seats in all: 146 inside and 50 on the terrace.",
       "address": "Shibuya Hikarie 11F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
+      "access": "Directly connected to Shibuya Station",
       "opening_hours": "Lunch 11:00–15:30 (last order 15:00), Cafe 15:30–18:00, Dinner Fri–Sun & days before holidays 18:00–23:00 (last order 22:00), other days 18:00–22:30 (last order food 21:30, drinks 22:00)",
       "area": "Shibuya Station East Exit"
     },
     "the-theatre-coffee-hikarie": {
       "name": "THE THEATRE COFFEE",
       "description": "Coffee stand serving carefully roasted coffee and lattes from the morning. On 11F of Shibuya Hikarie.",
+      "body": "Roasting is done to bring out the natural flavour of the beans. It opens at 9:00 on weekdays and 11:00 on weekends and holidays.\n\nIt has 26 seats. Takeaway is available.",
       "address": "Shibuya Hikarie 11F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 9:00–20:00, Sat, Sun & holidays 11:00–20:00",
       "area": "Shibuya Station East Exit"
@@ -1201,6 +1260,7 @@
     "aux-bacchanales-hikarie": {
       "name": "Café Aux Bacchanales (Shibuya Hikarie)",
       "description": "French cafe that sets out to convey everyday French culture. On 7F of Shibuya Hikarie.",
+      "body": "Through its space, menu and people, it aims to create an atmosphere that does not feel like Japan. The recommended dish is an omelette over rice made fluffy with meringue.\n\nIt has 72 seats. Children’s chairs are available.",
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Shibuya Station East Exit"
@@ -1208,6 +1268,7 @@
     "gelato-pique-cafe-hikarie": {
       "name": "gelato pique cafe (Shibuya Hikarie)",
       "description": "Cafe and creperie by the loungewear brand gelato pique. On 7F of Shibuya Hikarie.",
+      "body": "It grew out of a loungewear brand whose concept is “dessert for grown-ups”. Crepes made with selected ingredients follow the idea of comfort food.\n\nIt has 60 seats. Takeaway is available.",
       "address": "Shibuya Hikarie 7F, 2-21-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:30)",
       "area": "Shibuya Station East Exit"
@@ -1215,6 +1276,7 @@
     "great-burger-stand-stream": {
       "name": "THE GREAT BURGER STAND",
       "description": "Sister shop of a popular Harajuku burger restaurant, using natural-yeast buns and coarsely ground patties. On 1F of Shibuya Stream.",
+      "body": "American food made with care for ingredients, from naturally leavened buns to coarsely ground patties.\n\nIt has 45 seats. Takeaway is available.",
       "address": "Shibuya Stream 1F, 3-21-3 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:30–22:00 (last order 21:30)",
       "area": "South of Shibuya Station, along the Shibuya River"
@@ -1222,6 +1284,7 @@
     "ocean-good-table-stream": {
       "name": "ocean good table",
       "description": "Steakhouse and cafe in one, with combo plates and steak sandwiches by day. On 1F of Shibuya Stream.",
+      "body": "At lunch and café time you can add house-roasted coffee or espresso drinks. In the evening the menu turns to bistro dishes centred on steak. The interior is modelled on a tropical island.\n\nIt has 56 seats.",
       "address": "Shibuya Stream 1F, 3-21-3 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Mon–Sat 11:30–23:00 (last order 22:00), Sun 11:30–22:00 (last order 21:00)",
       "area": "South of Shibuya Station, along the Shibuya River"
@@ -1229,6 +1292,7 @@
     "sushibuya-stream": {
       "name": "Sushibuya",
       "description": "Playful takes on Edomae sushi that double as snacks with drinks. On 1F of Shibuya Stream.",
+      "body": "Edomae sushi is given a playful twist.\n\nIt has 54 seats.",
       "address": "Shibuya Stream 1F, 3-21-3 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 17:00–2:00 next day (last order food 1:00 next day, drinks 1:30 next day), Sat 12:00–1:00 next day (last order food 24:00, drinks 0:30 next day), Sun & holidays 12:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "South of Shibuya Station, along the Shibuya River"
@@ -1236,6 +1300,7 @@
     "yoichabe-stand-stream": {
       "name": "Toyama Sakaba Yoichabe Stand",
       "description": "Modern tavern with Toyama regional dishes, sake and local beer. On 1F of Shibuya Stream.",
+      "body": "In addition to regional dishes there are casual izakaya items and cocktails. The interior combines neon tubes with hinoki cypress.\n\nIt has 20 seats.",
       "address": "Shibuya Stream 1F, 3-21-3 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "16:00–24:30 (last order 24:00)",
       "area": "South of Shibuya Station, along the Shibuya River"
@@ -1243,6 +1308,7 @@
     "antonic-shibuya": {
       "name": "The World Gin & Tonic \"Antonic\" (Shibuya Stream)",
       "description": "Gin and tonic specialist with gins from around the world. On 1F of Shibuya Stream.",
+      "body": "Bartenders help you find your match among craft gins of very different character. You can drop in for a single drink without any knowledge of gin, and some bottles are for sale.",
       "address": "Shibuya Stream 1F, 3-21-3 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Mon–Fri 17:00–23:30 (last order 23:00), Sat, Sun & holidays 14:00–23:30 (last order 23:00)",
       "area": "South of Shibuya Station, along the Shibuya River"
@@ -1250,6 +1316,7 @@
     "jojoen-ebisu-garden-place": {
       "name": "Jojoen (Yebisu Garden Place Tower)",
       "description": "Yakiniku restaurant that began in Roppongi, here with views from the 38th floor. On 38F of Yebisu Garden Place Tower.",
+      "body": "A branch of Jojoen, the yakiniku restaurant that started in Roppongi, serving carefully selected cuts for the grill. The menu includes scored chuck roll (sudare kata-rosu), premium beef tongue with leek and salt, and the house Jojoen salad.\n\nIt has 124 seats. You can also enjoy the view from the upper floors. Takeaway is available.",
       "address": "Yebisu Garden Place Tower 38F, 4-20-3 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:30–16:00 (last order 15:00), 17:00–22:30 (last order 21:30), Sat, Sun & holidays 11:30–22:30 (last order 21:30)",
       "area": "Yebisu Garden Place"
@@ -1257,6 +1324,7 @@
     "noran-ebisu": {
       "name": "NORAN",
       "description": "Korean restaurant known for Myeongdong dumplings made daily, with hot pots and wine. On 39F of Yebisu Garden Place Tower.",
+      "body": "A full-range Korean restaurant built around Myeongdong-style dumplings made daily in its own workshop, alongside hot pots such as medicinal-herb dakhanmari and vegetable side dishes (banchan). There is a wide choice of drinks, including wine to go with the food.\n\nCounter seats look out over Ebisu. There are 60 seats, including three private rooms for 4–16 people. You can also enjoy the view from the upper floors.",
       "address": "Yebisu Garden Place Tower 39F, 4-20-3 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Mon–Fri 11:30–14:30 (last order 14:00), 17:00–22:30 (last order food 21:45, drinks 22:00), Sat, Sun & holidays 11:30–15:00 (last order 14:30), 17:00–22:00 (last order 21:30)",
       "area": "Yebisu Garden Place"
@@ -1264,6 +1332,7 @@
     "yotsuba-milk-place-ebisu": {
       "name": "Yotsuba Milk Place",
       "description": "Yotsuba Milk Products' flagship shop with a cafe, bakery and retail corner featuring Hokkaido dairy. On basement level 1 of Yebisu Garden Place Center Plaza.",
+      "body": "Run by dairy maker Yotsuba under its slogan of delivering the taste of Hokkaido straight. The café serves parfaits and pancakes made with Hokkaido milk and dairy products, plus meals using Hokkaido ingredients. Bread baked on site and Yotsuba milk and dairy products are also sold.\n\nIt has 55 seats.",
       "address": "Yebisu Garden Place Center Plaza B1F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Cafe Mon–Thu 11:30–20:00 (last order 19:00), Fri–Sun 11:30–21:00 (last order 20:00)",
       "area": "Yebisu Garden Place"
@@ -1271,6 +1340,7 @@
     "unagi-yondaime-kikukawa-ebisu": {
       "name": "Unagi Yondaime Kikukawa (Yebisu Garden Place Tower)",
       "description": "Eel specialist run by an eel wholesaler, known for serving a whole eel. On 38F of Yebisu Garden Place Tower.",
+      "body": "Operated by an eel wholesaler with a 90-year history, which selects the fish itself. Eel is filleted and grilled in front of guests and served as “ippon unagi” — one whole eel, uncut.\n\nThere are 51 seats, including five private rooms for 2–16 people. You can also enjoy the view from the upper floors.",
       "address": "Yebisu Garden Place Tower 38F, 4-20-3 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–15:00 (last order 14:00) 17:00–22:00 (last order 21:00)",
       "area": "Yebisu Garden Place"
@@ -1278,6 +1348,7 @@
     "tokyo-bombay-ebisu": {
       "name": "Tokyo Bombay",
       "description": "Curry specialist founded in Kashiwa, Chiba in 1968, known for its Kashmir and Bombay curries. On 1F of Yebisu Garden Place BRICK END.",
+      "body": "Brings the taste of the curry shop born in Kashiwa, Chiba, made with the hands-on methods passed down from the previous generation. For the Ebisu branch, the beer used to adjust the flavour has been switched to Yebisu Beer; the alcohol is cooked off.\n\nIt has 10 seats.",
       "address": "Yebisu Garden Place BRICK END 1F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "11:30–22:00 (last order 21:30)",
       "area": "Yebisu Garden Place"
@@ -1285,6 +1356,7 @@
     "hana-chibo-ebisu": {
       "name": "Hana Chibo",
       "description": "Dinner-oriented okonomiyaki and teppanyaki restaurant by Osaka's Chibo. On 38F of Yebisu Garden Place Tower.",
+      "body": "A concept that develops Chibo’s founding idea of turning everyday food into dinner, pairing okonomiyaki with more elaborate teppanyaki dishes. Jazz plays in the dining room.\n\nThere are 49 seats, including one private room for 6 people. You can also enjoy the view from the upper floors.",
       "address": "Yebisu Garden Place Tower 38F, 4-20-3 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:30–15:00 (last order 14:00), 17:00–22:00 (last order 21:00), Sat, Sun & holidays 11:30–22:00 (last order 21:00)",
       "area": "Yebisu Garden Place"
@@ -1292,6 +1364,7 @@
     "konbuya-ebisu": {
       "name": "Konbuya (Yebisu Garden Place Tower)",
       "description": "Oden simmered in Rausu kelp broth, with seasonal dishes. On 38F of Yebisu Garden Place Tower.",
+      "body": "An oden restaurant known in Nishi-Azabu, whose broth is based on Rausu kombu kelp. Beyond standards such as daikon and egg, there are handmade fish and chicken balls and even fruit-tomato oden. Side dishes such as a rolled omelette made with the oden broth and a range of sake are also available.\n\nThere are 71 seats, including five private rooms for 5–12 people. You can also enjoy the view from the upper floors.",
       "address": "Yebisu Garden Place Tower 38F, 4-20-3 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:30–14:30 (last order 14:00), 17:30–23:00 (last order 22:15), Sat, Sun & holidays 11:30–15:30 (last order 15:00), 17:30–23:00 (last order 22:15)",
       "area": "Yebisu Garden Place"
@@ -1299,6 +1372,7 @@
     "asian-dining-39-ebisu": {
       "name": "ASIAN DINING 39",
       "description": "Asian buffet restaurant that opened on December 2, 2026, with appetizers, dim sum and more. On 39F of Yebisu Garden Place Tower.",
+      "body": "A buffet for freely exploring dishes from across Asia. Besides appetisers, dim sum and mains, there is a “My Bao” station where you fill a bun with the ingredients you like. Mango sticky rice is served for dessert.\n\nThere are three private rooms for 2–6 people. You can also enjoy the view from the upper floors.",
       "address": "Yebisu Garden Place Tower 39F, 4-20-3 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:30–15:00 (last order 14:00), 17:30–22:00 (last order 21:00), Sat, Sun & holidays 11:00–15:30 (last order 14:30), 17:30–22:00 (last order 21:00)",
       "area": "Yebisu Garden Place"
@@ -1306,6 +1380,7 @@
     "lucis-garden-ebisu": {
       "name": "LUCIS GARDEN Ebisu by TOH-TEN-KOH",
       "description": "Chinese restaurant produced by the long-running Toh-Ten-Koh. On 39F of Yebisu Garden Place Tower.",
+      "body": "A newer style of restaurant from Totenko that blends traditional Chinese cooking with other Asian flavours, designed to go well with wine. The menu includes a chopped salad and sweet-and-sour pork in black vinegar made with Sangen pork.\n\nThere are 68 seats, including two private rooms for 5–18 people. You can also enjoy the view from the upper floors.",
       "address": "Yebisu Garden Place Tower 39F, 4-20-3 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "11:30–15:00 (last order 14:00), 17:00–21:30 (last order 20:30)",
       "area": "Yebisu Garden Place"
@@ -1313,6 +1388,7 @@
     "rotisserie-blue-ebisu": {
       "name": "ROTISSERIE☆BLUE",
       "description": "Rotisserie chicken made with Japanese birds, plus regional French dishes. On 39F of Yebisu Garden Place Tower.",
+      "body": "Domestic spring chicken roasted in a custom-built rotisserie is the centrepiece. Regional French dishes also feature, such as galettes from Brittany and gratin from the Dauphiné, along with bouillabaisse and French toast.\n\nIt has 50 seats. You can also enjoy the view from the upper floors.",
       "address": "Yebisu Garden Place Tower 39F, 4-20-3 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–15:00 (last order 14:00), 17:00–22:00 (last order 21:00)",
       "area": "Yebisu Garden Place"
@@ -1320,6 +1396,7 @@
     "lawrys-ebisu": {
       "name": "Lawry's The Prime Rib, Ebisu",
       "description": "Prime rib specialist founded in Los Angeles in 1938. On basement level 2 of Yebisu Garden Place.",
+      "body": "Serves American-style roast beef: standing rib roasts cooked slowly on the bone. The interior of brick and aged wood is divided into a bar and lounge at the entrance, a 200-seat dining room and seven private rooms for up to 48 people.",
       "address": "Yebisu Garden Place B2F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:30–15:00 (last order 14:00), 17:00–22:00 (last order 21:00), Sat, Sun & holidays 11:00–15:00 (last order 14:00), 17:00–22:00 (last order 21:00)",
       "area": "Yebisu Garden Place"
@@ -1327,6 +1404,7 @@
     "blue-note-place-ebisu": {
       "name": "BLUE NOTE PLACE",
       "description": "Dining and music venue by Blue Note Japan, serving modern American food in a two-story atrium with live performances. On 1F of Yebisu Garden Place.",
+      "body": "Open through the day for lunch, café, dinner and drinks. Dishes keep good ingredients simple and add accents with spices and dips. Live music or DJs accompany dinner, and special performances by guest artists are held from time to time.\n\nA stand corner sells takeaway items.",
       "address": "Yebisu Garden Place 1F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch Sat, Sun & holidays 11:30–14:00 (last order 14:00), Cafe Sat, Sun & holidays 14:00–15:30 (last order 15:00), Dinner Mon–Sat 18:00–23:00 (last order 21:00), Sun & holidays 18:00–22:00 (last order 21:00), irregular holidays",
       "area": "Yebisu Garden Place"
@@ -1334,6 +1412,7 @@
     "oreno-italian-terrace-ebisu": {
       "name": "Oreno Italian Terrace / Oreno Bakery",
       "description": "Two-level shop with an in-house bakery on the first floor and an Italian restaurant above. On 1F of Yebisu Garden Place Entrance Pavilion.",
+      "body": "On the first floor, Oreno Bakery sells bread baked on site, from plain loaves to savoury breads and sandwiches. The second-floor Oreno Italian Terrace follows the Oreno Italian idea of premium ingredients at accessible prices, served with beer and wine.\n\nThe second floor has a 46-seat terrace.",
       "address": "Yebisu Garden Place Entrance Pavilion 1F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Restaurant Mon–Fri 11:30–15:00 (last order 14:00), 17:00–22:00 (last order 21:00), Sat 11:30–22:00 (last order 21:00), Sun & holidays 11:30–21:00 (last order 20:30) / Bakery 10:00–20:00",
       "area": "Yebisu Garden Place"
@@ -1341,6 +1420,7 @@
     "yebisu-bar-stand": {
       "name": "YEBISU BAR STAND",
       "description": "Casual beer bar pouring draft Yebisu. On 1F of Yebisu Garden Place Entrance Pavilion.",
+      "body": "Pours the full range of draught Yebisu, including Yebisu Beer, Yebisu Premium Black and Yebisu Meister. The food is geared to portions that are easy to order on your own.\n\nIt has 27 seats. There is terrace seating.",
       "address": "Yebisu Garden Place Entrance Pavilion 1F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:00–22:30 (last order 22:00), Sun & holidays 11:00–22:00 (last order 21:30)",
       "area": "Yebisu Garden Place"
@@ -1348,6 +1428,7 @@
     "yebisu-garden-cinema-and-cafe": {
       "name": "YEBISU GARDEN CINEMA \"& CAFE\"",
       "description": "Cafe inside the Yebisu Garden Cinema movie theater. On 1F of Yebisu Garden Place Garden Terrace Niban-kan.",
+      "body": "A café with drinks and food aimed at adults, open to everyone whether or not you are seeing a film. The lobby has counter seats with power outlets and standing tables.\n\nIt has about 20 seats.",
       "address": "Yebisu Garden Place Garden Terrace Niban-kan 1F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–19:00",
       "area": "Yebisu Garden Place"
@@ -1355,6 +1436,7 @@
     "bacio-di-giulietta-ebisu": {
       "name": "Bacio di Giulietta",
       "description": "Trattoria-pizzeria serving casual southern Italian food. On 1F of Yebisu Garden Place Garden Terrace Niban-kan.",
+      "body": "A trattoria-pizzeria whose chef trained in southern Italy. It serves antipasti and pasta that let the ingredients speak, and pizza baked in a stone oven.\n\nOf the 85 seats, 55 are on the terrace.",
       "address": "Yebisu Garden Place Garden Terrace Niban-kan 1F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Mon–Thu 11:30–16:00 (last order 15:00), 17:00–22:00 (last order 21:00), Fri 11:30–16:00 (last order 15:00), 17:00–22:30 (last order 21:30), Sat 11:00–22:30 (last order 21:30), Sun & holidays 11:00–22:00 (last order 21:00)",
       "area": "Yebisu Garden Place"
@@ -1362,6 +1444,7 @@
     "verve-coffee-ebisu": {
       "name": "Verve Coffee Roasters (Yebisu Garden Place)",
       "description": "Specialty coffee shop from Santa Cruz, California. On 1F of Yebisu Garden Place Center Plaza.",
+      "body": "The brand’s third Tokyo shop after Shinjuku and Roppongi. Beans are bought directly from growers around the world, and everything used in Japan is roasted at its own roastery in Kita-Kamakura. The coffee is known for its fruity, complex flavour.\n\nThere are 70 seats inside and 32 on the terrace.",
       "address": "Yebisu Garden Place Center Plaza 1F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "7:00–21:00",
       "area": "Yebisu Garden Place"
@@ -1369,6 +1452,7 @@
     "bocciano-ebisu": {
       "name": "BOCCIANO",
       "description": "Italian restaurant using ingredients from Ehime and the Seto Inland Sea, with Neapolitan pizza from a stone oven. On 39F of Yebisu Garden Place Tower.",
+      "body": "Recommended dishes are grilled meat, seafood and vegetables, along with Neapolitan pizza and other dishes from a custom-made stone oven. There is a broad beer line-up, plus cocktails and wine.\n\nThere are 84 seats, including one private room for 7–10 people. You can also enjoy the view from the upper floors.",
       "address": "Yebisu Garden Place Tower 39F, 4-20-3 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–16:00 (last order 15:00), 17:00–22:00 (last order 21:00)",
       "area": "Yebisu Garden Place"
@@ -1376,6 +1460,7 @@
     "atelier-lala-ebisu": {
       "name": "Atelier LaLa",
       "description": "Cafe-restaurant styled as a neighborhood canteen, with 92 seats including a terrace and an adjoining shop. On basement level 1 of Yebisu Garden Place Center Plaza.",
+      "body": "Pesticide-free vegetables from around Japan and ingredients direct from fishing ports and farms go into seasonal dishes. All of the roughly 20 natural wines can be ordered by the glass.\n\nThe attached shop sells handmade doughnuts and ice cream from the “Except for A” project, which makes use of ingredients that miss standard grading.",
       "address": "Yebisu Garden Place Center Plaza B1F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch 11:00–14:00 (last order 14:00), Cafe 14:00–16:30 (last order 16:00), Dinner 18:00–22:00 (last order 21:00)",
       "area": "Yebisu Garden Place"
@@ -1383,6 +1468,7 @@
     "miyakoshiya-coffee-ebisu": {
       "name": "Miyakoshiya Coffee (Yebisu Garden Place)",
       "description": "Classic coffee specialist with a wide range of beans. On basement level 1 of Yebisu Garden Place Center Plaza.",
+      "body": "Focuses on blends that balance five elements — body, aroma, flavour, acidity and bitterness — and stocks a wide variety of beans.\n\nIt has 100 seats. There is terrace seating.",
       "address": "Yebisu Garden Place Center Plaza B1F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–22:00",
       "area": "Yebisu Garden Place"
@@ -1390,6 +1476,7 @@
     "the-kintan-ebisu": {
       "name": "THE KINTAN",
       "description": "Steak and vegetable bar offering aged beef tongue, lean wagyu, Sendai beef and many other cuts. On 38F of Yebisu Garden Place Tower.",
+      "body": "A restaurant that serves a range of cuts “steak style”: beef tongue aged for 30 days, lean wagyu, top blade, A5-grade Sendai beef, fillet and sirloin. Wine is available to pair.\n\nThere are 88 seats, including three private rooms for 4–8 people. You can also enjoy the view from the upper floors.",
       "address": "Yebisu Garden Place Tower 38F, 4-20-3 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:30–15:00 (last order 14:30), 17:30–23:00 (last order 22:30), Sat, Sun & holidays 11:30–15:00 (last order 14:30), 17:00–23:00 (last order 22:30)",
       "area": "Yebisu Garden Place"
@@ -1397,6 +1484,7 @@
     "delicatessen-yamabuki-ebisu": {
       "name": "Delicatessen Yamabuki",
       "description": "Handmade hamburg steak and sausage specialist by the Yamabuki miso brand of Komoro, Nagano. On basement level 2 of Yebisu Garden Place Center Plaza.",
+      "body": "The first Tokyo shop of the ham and sausage maker run by Yamabuki, a miso brand with a history of more than 350 years. Products made with Shinshu ingredients, spring water from Mt. Asama and original spices are smoked over direct heat in a stone oven and shipped straight from Komoro.\n\nIn the eat-in area you can have hot dogs with a large frankfurter and deli dishes with coffee, draught beer or Shinshu wine.",
       "address": "Yebisu Garden Place Center Plaza B2F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–20:00",
       "area": "Yebisu Garden Place"
@@ -1404,6 +1492,7 @@
     "fukunokura-ebisu": {
       "name": "Fukunokura by Ofuku Shuzo",
       "description": "Sake and snacks specialist by Ofuku Shuzo, a brewery in Nagaoka, Niigata. On basement level 2 of Yebisu Garden Place Center Plaza.",
+      "body": "Carries daiginjo, ginjo, junmai and other sake under the Ofuku Masamune label from Ofuku Shuzo, a brewery with 125 years of history. The name expresses the wish that the sake should bring more good fortune with every cup.\n\nAn eat-in counter lets you try sake and snacks on the spot.",
       "address": "Yebisu Garden Place Center Plaza B2F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–20:00",
       "area": "Yebisu Garden Place"
@@ -1411,6 +1500,7 @@
     "sushi-taka-ebisu": {
       "name": "Sushi Taka Shimotakaido Asahizushi Sohonten",
       "description": "Edomae sushi served fresh at the counter. On 38F of Yebisu Garden Place Tower.",
+      "body": "A restaurant of Shimo-Takaido Asahi Sushi, which has marked 90 years in business. Chefs prepare Edomae sushi at the counter, along with seasonal dishes.\n\nIt has 25 seats. You can also enjoy the view from the upper floors.",
       "address": "Yebisu Garden Place Tower 38F, 4-20-3 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "11:30–15:00 (last order 14:30), 17:00–22:00 (last order 21:30)",
       "area": "Yebisu Garden Place"
@@ -1418,6 +1508,7 @@
     "la-table-joel-robuchon-ebisu": {
       "name": "LA TABLE de Joël Robuchon",
       "description": "More accessible modern French restaurant on the first floor of the château. On 1F of Château Restaurant Joël Robuchon.",
+      "body": "Order à la carte as well as set courses, and pair dishes casually with a wine of your choice. The room is decorated throughout in lavender.\n\nIn addition to 60 seats inside, an 11-seat garden terrace surrounded by seasonal flowers opens from spring to autumn.",
       "address": "Château Restaurant Joël Robuchon 1F, 1-13-1 Mita, Meguro-ku, Tokyo",
       "opening_hours": "12:00–15:00 (last order 13:30) 17:30–22:00 (last order 20:00)",
       "area": "Yebisu Garden Place"
@@ -1425,6 +1516,7 @@
     "rouge-bar-ebisu": {
       "name": "Rouge Bar",
       "description": "Bar decorated in red with black accents; closed Sundays and Mondays. On 1F of Château Restaurant Joël Robuchon.",
+      "body": "It serves as the waiting bar for the restaurants, but you can also visit for drinks alone.\n\nCasual wear such as T-shirts, shorts and sandals is not permitted, and men are advised to wear a jacket. It has 20 seats.",
       "address": "Château Restaurant Joël Robuchon 1F, 1-13-1 Mita, Meguro-ku, Tokyo",
       "opening_hours": "Tue–Sat 17:00–24:00 (last order 23:00), closed Sun & Mon",
       "area": "Yebisu Garden Place"
@@ -1432,6 +1524,7 @@
     "fromtop-ebisu": {
       "name": "Fromtop",
       "description": "Cafe inside the Tokyo Photographic Art Museum with seasonal parfaits and drinks.",
+      "body": "In a space filled with natural light, the café serves simple meals and desserts that bring out their ingredients. Besides seasonal parfaits there are cheesecake and vegetable curry.\n\nIt has 40 seats. There is terrace seating.",
       "address": "Tokyo Photographic Art Museum 1F, 1-13-3 Mita, Meguro-ku, Tokyo",
       "opening_hours": null,
       "area": "Yebisu Garden Place"
@@ -1439,6 +1532,7 @@
     "aochochin-ebisu": {
       "name": "Aochochin",
       "description": "Casual sake bar centered on oden. On 1F of Yebisu Garden Place BRICK END.",
+      "body": "Created by the Japanese restaurant Shirokane Akiyama, it pairs oden with sake. The owner wanted meals to come with good sound, so music plays through carefully chosen speakers.\n\nIt has 12 seats. There is terrace seating.",
       "address": "Yebisu Garden Place BRICK END 1F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "18:00–24:00, Sat, Sun & holidays only 12:00–16:00 as well, irregular holidays",
       "area": "Yebisu Garden Place"
@@ -1446,6 +1540,7 @@
     "ebisuzaka-torikou": {
       "name": "Ebisuzaka Torikou",
       "description": "Yakitori made with Date chicken from Fukushima, served with wine at a plain-wood counter. On 38F of Yebisu Garden Place Tower.",
+      "body": "Uses Date chicken raised exclusively for Torikou on feed including barley and lactic acid bacteria. Menu items include premium liver, breast with skin (dakimi) and house-made white-liver mousse.\n\nThere are 54 seats, including six private rooms for 3–20 people. You can also enjoy the view from the upper floors.",
       "address": "Yebisu Garden Place Tower 38F, 4-20-3 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "11:30–14:00 (last order 13:30), 17:00–22:30 (last order 21:30)",
       "area": "Yebisu Garden Place"
@@ -1453,6 +1548,7 @@
     "1dl-ebisu": {
       "name": "1dL",
       "description": "Wine bar for small pours of wine and sake, with five whites and five reds by the glass and over 200 bottles. On 1F of Yebisu Garden Place BRICK END.",
+      "body": "The name means one decilitre, or 100 cc. Snacks made with seasonal ingredients can be matched to the wine or sake you choose, and the food changes with the season.\n\nIt has 14 seats.",
       "address": "Yebisu Garden Place BRICK END 1F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "15:00–24:00, closed Mon",
       "area": "Yebisu Garden Place"
@@ -1460,6 +1556,7 @@
     "kaishin-no-ichigeki-ebisu": {
       "name": "Kaishin no Ichigeki",
       "description": "Showa-retro cafe and snack bar: coffee by day, drinks and singing by night. On 1F of Yebisu Garden Place BRICK END.",
+      "body": "Sing karaoke on the small stage and chat with the staff over whisky, shochu or champagne. Café hours run from 11:30 to 16:30.\n\nSmoking is allowed all day. It has 18 seats.",
       "address": "Yebisu Garden Place BRICK END 1F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Mon–Fri 11:30–16:30, 19:00–2:00 next day (last order 1:00 next day), Sat 19:00–2:00 next day (last order 1:00 next day), Sun 19:00–24:00 (last order 23:00), irregular holidays",
       "area": "Yebisu Garden Place"
@@ -1467,6 +1564,7 @@
     "music-bar-berkana-ebisu": {
       "name": "MUSIC BAR berkana",
       "description": "Music bar for drinks with jazz and city pop on vinyl. On 1F of Yebisu Garden Place BRICK END.",
+      "body": "The name comes from a rune signifying rebirth and growth. A bar counter about 11 metres long runs along the window overlooking the JR Yamanote Line. Japanese craft beer, whisky and cocktails are available.\n\nSmoking is permitted in the bar. It has 20 seats.",
       "address": "Yebisu Garden Place BRICK END 1F, 4-20 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 17:00–2:00 next day (last order 1:30 next day), Sat 15:00–2:00 next day (last order 1:30 next day), Sun & holidays 15:00–24:00 (last order 23:30)",
       "area": "Yebisu Garden Place"
@@ -1474,6 +1572,7 @@
     "teppanyaki-ebisu-westin": {
       "name": "Teppanyaki Yebisu",
       "description": "Teppanyaki restaurant on the 22nd floor of The Westin Tokyo, grilling Japanese black beef in front of guests.",
+      "body": "Chefs cook ingredients led by the “Ebisu” brand of Japanese Black beef right in front of guests. From the top-floor windows, Mt. Fuji can sometimes be seen on clear days.\n\nThere are 45 seats, including three private rooms.",
       "address": "The Westin Tokyo 22F, 1-4-1 Mita, Meguro-ku, Tokyo",
       "opening_hours": "Weekdays 11:30–15:00, 17:30–22:00, Sat, Sun & holidays 11:00–15:00, 17:00–22:00",
       "area": "Yebisu Garden Place"
@@ -1481,6 +1580,7 @@
     "sky-bar-escalier-westin": {
       "name": "Sky Bar Escalier",
       "description": "Bar behind a hidden door on the top floor of The Westin Tokyo.",
+      "body": "“Escalier” is French for staircase. Original cocktails are served in a space beyond a hidden door, and window seats look out over Tokyo.\n\nThe dress code is smart casual, and guests under 18 are not admitted after 18:00. It has 50 seats.",
       "address": "The Westin Tokyo 22F, 1-4-1 Mita, Meguro-ku, Tokyo",
       "opening_hours": "Mon–Thu 14:00–23:00, Fri 14:00–0:30 next day, Sat & days before holidays 12:00–0:30 next day, Sun & holidays 12:00–23:00",
       "area": "Yebisu Garden Place"
@@ -1488,6 +1588,7 @@
     "ryutenmon-westin": {
       "name": "Cantonese Restaurant Ryutenmon",
       "description": "The Westin Tokyo's Cantonese restaurant, serving traditional dishes in a black-and-gold room.",
+      "body": "A Cantonese restaurant pursuing traditional techniques and authentic flavour. Options include a set lunch with a choice of main dish and the “Hiryu” dinner course.\n\nThere are 108 seats, including four private rooms.",
       "address": "The Westin Tokyo 2F, 1-4-1 Mita, Meguro-ku, Tokyo",
       "opening_hours": "Weekdays 11:30–15:00 (last order 14:30), 17:30–22:00 (last order 21:30), Sat, Sun & holidays 11:00–15:00 (last order 14:30), 17:00–22:00 (last order 21:30)",
       "area": "Yebisu Garden Place"
@@ -1495,6 +1596,7 @@
     "mai-westin": {
       "name": "Japanese Restaurant Mai",
       "description": "The Westin Tokyo's Japanese restaurant, expressing the seasons through land and sea ingredients.",
+      "body": "In addition to kaiseki cuisine expressing Japan’s four seasons, it serves Edomae sushi and tempura, with a wide selection of sake.\n\nThe 93 seats include a six-seat sushi counter and five private rooms.",
       "address": "The Westin Tokyo 2F, 1-4-1 Mita, Meguro-ku, Tokyo",
       "opening_hours": "Weekdays 11:30–15:00 (last order 14:30), 17:30–22:00 (last order 21:30), Sat, Sun & holidays 11:30–15:00 (last order 14:30), 17:00–22:00 (last order 21:30)",
       "area": "Yebisu Garden Place"
@@ -1502,6 +1604,7 @@
     "the-terrace-westin": {
       "name": "International Restaurant The Terrace",
       "description": "The Westin Tokyo's buffet restaurant for breakfast, lunch and dinner.",
+      "body": "An all-day dining restaurant with an open kitchen in a spacious hall, offering an international buffet along with desserts by the pastry chefs. Child prices apply to ages 4 to 12.",
       "address": "The Westin Tokyo 1F, 1-4-1 Mita, Meguro-ku, Tokyo",
       "opening_hours": "Breakfast 6:30–10:30, Lunch weekdays 11:30–14:00, Sat, Sun & holidays 12:00–16:00 (last order 15:45), Dinner weekdays 18:00–21:30 (last order 21:00), Sat, Sun & holidays 17:00–22:00 (last order 21:30)",
       "area": "Yebisu Garden Place"
@@ -1509,6 +1612,7 @@
     "the-lounge-westin": {
       "name": "Lobby Lounge The Lounge",
       "description": "The Westin Tokyo's lobby lounge, with tea overlooking the garden.",
+      "body": "From a room of imposing columns and high ceilings, you look out on the flowers and greenery of the Westin Garden. Afternoon tea, cake sets and cocktails are served.\n\nIt has 96 seats.",
       "address": "The Westin Tokyo 1F, 1-4-1 Mita, Meguro-ku, Tokyo",
       "opening_hours": "Weekdays 10:30–21:00 (last order 20:30), Sat, Sun & holidays 11:00–21:30 (last order 21:00)",
       "area": "Yebisu Garden Place"
@@ -1516,6 +1620,7 @@
     "tempura-azabu-yokota-ebisu": {
       "name": "Tempura Azabu Yokota (Yebisu Garden Place Tower)",
       "description": "Tempura specialist frying ingredients sourced from the market. On 38F of Yebisu Garden Place Tower.",
+      "body": "The owner has long visited brokers at the fish market in person to choose ingredients. Attention goes into the batter and oil, with the heat adjusted constantly and each piece lifted out at just the right moment. There is a lunch tempura course and kaiseki menus such as “Takumi” and “Kiwami”.\n\nThere are 21 seats, including five private rooms for 2–6 people. You can also enjoy the view from the upper floors.",
       "address": "Yebisu Garden Place Tower 38F, 4-20-3 Ebisu, Shibuya-ku, Tokyo",
       "opening_hours": "11:30–15:00 (last order 14:30) 17:00–23:00 (last order 22:00)",
       "area": "Yebisu Garden Place"
@@ -1523,6 +1628,7 @@
     "the-bar-westin": {
       "name": "Executive Bar The Bar",
       "description": "The Westin Tokyo's bar, stocking about 350 whiskies from around the world.",
+      "body": "Offers whisky flights for comparing several pours, as well as whisky-based cocktails. New seasonal cocktails and the Westin Craft Gin are also on the menu.\n\nIt has 34 seats.",
       "address": "The Westin Tokyo 1F, 1-4-1 Mita, Meguro-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "Yebisu Garden Place"
@@ -1530,6 +1636,7 @@
     "joel-robuchon-ebisu": {
       "name": "Joël Robuchon",
       "description": "The château's main dining room, serving modern French cuisine in a champagne-gold setting. On 1F of Château Restaurant Joël Robuchon.",
+      "body": "The first restaurant in the world to open under the name Gastronomie Joël Robuchon. Robuchon’s modern French cuisine, which draws out the quality of each ingredient, is served as set courses. The interior glitters with Baccarat chandeliers and crystals set into the walls.",
       "address": "Château Restaurant Joël Robuchon 1F, 1-13-1 Mita, Meguro-ku, Tokyo",
       "opening_hours": "Lunch Sat, Sun & holidays only 11:30–15:00 (last order 13:00), Dinner weekdays 17:30–22:00 (last order 20:00), Sat, Sun & holidays 18:00–22:00 (last order 20:00)",
       "area": "Yebisu Garden Place"
@@ -1537,6 +1644,7 @@
     "angelina-harakado": {
       "name": "Angelina (Harakado)",
       "description": "Salon de thé known for its Mont Blanc, overlooking Omotesando, also serving lunch. On 2F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "The salon de thé sits at the top of a flight of steps facing Omotesando. Alongside its signature Mont Blanc it serves meals for lunch and dinner. A takeaway shop stands at the front.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 2F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–21:00",
       "area": "Harajuku / Jingumae Crossing"
@@ -1544,6 +1652,7 @@
     "howz-harakado": {
       "name": "HOW'z",
       "description": "Cafe-restaurant themed \"CREATE by LOCAL,\" cooking with ingredients from around Japan. On 3F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "Run by the confectioner Shunkado under the themes of family togetherness and learning from the past to create the new. Dishes use ingredients chosen by visiting producers around Japan. Original souvenir sweets and goods are also sold.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 3F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "Mon–Sat 11:00–22:30, Sun & holidays 11:00–22:00",
       "area": "Harajuku / Jingumae Crossing"
@@ -1551,6 +1660,7 @@
     "famires-harakado": {
       "name": "FAMiRES",
       "description": "Self-described family restaurant for a new era that collaborates with creators. On 5F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "The food is devised by the restaurant sio, which gives family-restaurant standards its own interpretation. Through projects with creators, it aims to be a place where new things happen.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 5F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00",
       "area": "Harajuku / Jingumae Crossing"
@@ -1558,6 +1668,7 @@
     "izakaya-stand-jump-harakado": {
       "name": "Izakaya Stand Jump",
       "description": "Red-lantern izakaya with a playful streak. On 5F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "Izakaya standards such as yakitori, ham cutlets, stewed offal and liver with garlic chives share the menu with tempura, cream soda in a beer mug and drinks made with house-roasted coffee. There is even Dom Pérignon.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 5F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1565,6 +1676,7 @@
     "shikin-hanten-harakado": {
       "name": "Shikin Hanten (Harakado)",
       "description": "Neighborhood Chinese diner by Shikin Hanten, a Harajuku fixture since 1966. On 5F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "A casual eatery opened by a Chinese restaurant that has been in Harajuku since 1966. With more than 70 seats, it welcomes people coming to eat or just to drink.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 5F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch 11:00–15:30 (last order 15:00), Dinner 17:30–23:00 (last order 21:00)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1572,6 +1684,7 @@
     "pretty-pork-factory-katsu-harakado": {
       "name": "PRETTY PORK FACTORY & KATSU PURIPO",
       "description": "Japanese-style samgyeopsal and tonkatsu, produced by Tokyo Nikushabuya. On 5F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "The second outlet of Shinjuku’s Pretty Pork Factory and Katsu Puripo. The owner evaluated more than 150 kinds of pork to select the brands served, so you can look for your own favourite.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 5F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch 11:00–16:00 (last order 14:00), Dinner 17:00–23:00 (last order 20:30)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1579,6 +1692,7 @@
     "ippudo-harakado": {
       "name": "Ippudo (Harakado)",
       "description": "Tonkotsu ramen specialist with thin noodles, founded in Daimyo, Fukuoka in 1985. On 5F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "The two signatures are Shiromaru Motoaji, the original bowl, and Akamaru Shinaji, which adds richness and depth. A mellow soup that draws out the flavour of pork bones is matched with firm thin noodles. Side dishes are also available.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 5F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:30)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1586,6 +1700,7 @@
     "tokyo-meat-sakaba-harakado": {
       "name": "TOKYO MEAT SAKABA (Harakado)",
       "description": "Tavern for Italian-style small plates at a counter around the kitchen. On 5F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "Imagining itself as Italy’s “21st region”, it promotes “Tokyo Italian”, combining Italian cooking with the culture of Tokyo. Specialities are bite-size tortelli, described as Italian boiled dumplings, and hamburger steak simmered in demi-glace in a clay pot.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 5F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:00–15:00 (last order 14:30), 17:00–23:00 (last order 22:30), Sat, Sun & holidays 11:00–23:00 (last order 22:30)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1593,6 +1708,7 @@
     "harajuku-kakiya-harakado": {
       "name": "Harajuku Kakiya Tokyo Seafood",
       "description": "Japanese-style oyster bar with 6 to 10 kinds of domestic oysters at all times. On 5F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "Besides oyster dishes, seasonal seafood and other ingredients are prepared in Japanese style. Domestic and natural wines are available to pair.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 5F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:00–15:00 (last order 14:30), 17:00–23:00 (last order 22:00), Sat, Sun & holidays 11:00–23:00 (last order 22:00)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1600,6 +1716,7 @@
     "da-pai-dang-105-harakado": {
       "name": "da pai dang 105 (Harakado)",
       "description": "Taiwanese restaurant known for house-made pan-fried soup dumplings, plus lu rou fan and Hainanese chicken rice. On 5F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "The pan-fried soup dumplings have thick wrappers, crisped on the bottom and steamed on top. Pierce the top and sip the broth first, then eat the rest with Chinese soy sauce, aromatic vinegar or black-bean chilli oil. The interior evokes a Taiwanese night market.\n\nTakeaway is available.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 5F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1607,6 +1724,7 @@
     "maguro-donya-megumi-harakado": {
       "name": "Maguro Donya Megumi (Harakado)",
       "description": "Sushi restaurant by a tuna wholesaler, with chefs pressing tuna and seasonal fish. On 5F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "In addition to tuna, it uses fish in season and fresh catches from around Sagami Bay. Preparation is done on site and the sushi is shaped by hand by its chefs.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 5F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1614,6 +1732,7 @@
     "inaba-udon-harakado": {
       "name": "Inaba Udon (Harakado)",
       "description": "Hakata udon shop founded in Fukuoka in 1951, known for its natural dashi. On 5F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "It began in 1951 in the Inaba-cho district of Fukuoka City and has kept to its method of making broth from natural ingredients. Rice bowls are served as well as udon.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 5F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00",
       "area": "Harajuku / Jingumae Crossing"
@@ -1621,6 +1740,7 @@
     "matcha-79-harakado": {
       "name": "MATCHA×79",
       "description": "Sweets cafe using matcha from a long-established Kyoto tea merchant. On 5F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "The staples are freshly piped matcha Mont Blanc and matcha shakes. Sweetness is kept restrained, and seasonal sweets and food are also offered.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 5F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:30)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1628,6 +1748,7 @@
     "the-standard-drinks-harakado": {
       "name": "THE STANDARD DRINKS",
       "description": "All-genre drink stand where you can drop in from the daytime. On 6F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "The concept is an “all-day bar”: a place for a quick drink at any hour, whether before meeting friends or as a last glass after dinner.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 6F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:30)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1635,6 +1756,7 @@
     "jungnammi-terrace-harakado": {
       "name": "JUNGNAMMI TERRACE",
       "description": "Cafe serving popular Korean dishes and drinks; its first-floor sister shop sells chewy breads shaped like vegetables. On 6F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "A space for taking in the world of Jungnammi at leisure, and a companion to the brand’s first-floor shop selling vegetable-shaped sweet breads.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 6F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00",
       "area": "Harajuku / Jingumae Crossing"
@@ -1642,6 +1764,7 @@
     "anayuki-harakado": {
       "name": "Neo Washoku Anayuki",
       "description": "Casual Japanese food in the food court. On 6F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "Onigiri rice balls and inari sushi are the mainstays, with traditional Japanese flavours given a contemporary twist.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 6F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00",
       "area": "Harajuku / Jingumae Crossing"
@@ -1649,6 +1772,7 @@
     "mexican-grill-avocado-harakado": {
       "name": "MEXICAN GRILL AVOCADO",
       "description": "Modern Mexican grill. On 6F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "Avocado goes into every item on the food menu. Burritos you can eat with one hand are the mainstay, with Corona beer and tequila cocktails to drink.\n\nPayment is cashless only.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 6F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1656,6 +1780,7 @@
     "falafel-brothers-harakado": {
       "name": "FALAFEL BROTHERS HARAJUKU",
       "description": "Middle Eastern spot serving freshly fried falafel in several styles. On 6F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "As at its other branches, everything is vegan. A range of craft beers and soft drinks is available to pair with the food.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 6F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:30)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1663,6 +1788,7 @@
     "the-mor-world-burger-harakado": {
       "name": "THE MOR WORLD BURGER",
       "description": "Home of the \"crispy burger,\" made with a spiral-shaped bun. On 6F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "The spiral bun goes with all kinds of fillings, allowing a wide range of combinations. Some burgers use premium ingredients.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 6F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:30)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1670,6 +1796,7 @@
     "the-tag-harakado": {
       "name": "the TAG by SEIKADO fruitsparlor",
       "description": "New brand from Seikado, a fruit shop with stores in Ginza, Ebisu and elsewhere. On 6F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "The name suggests something special enough to carry a tag. Specialist buyers source fruit in season, and pastry chefs judge its ripeness before turning it into fruit desserts.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 6F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1677,6 +1804,7 @@
     "giolitti-harakado": {
       "name": "Giolitti (Harakado)",
       "description": "Gelateria from Rome with over 100 years of history, which arrived in Japan in 2021. On 6F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "The main shop in Rome is near the Spanish Steps and is known as the source of the gelato eaten by Princess Ann in the film Roman Holiday.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 6F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1684,6 +1812,7 @@
     "banh-mi-sandwich-harakado": {
       "name": "Banh mi Sandwich (Harakado)",
       "description": "Banh mi specialist that opened in Takadanobaba in 2010, using soft house-made French bread. On 6F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "The original fillings are supervised by a Vietnamese adviser. At Harakado the menu adds pho and vegan options to the regular and limited-time banh mi.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 6F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:30)",
       "area": "Harajuku / Jingumae Crossing"
@@ -1691,6 +1820,7 @@
     "share-cafe-anique-harakado": {
       "name": "SHARE CAFE by Anique",
       "description": "Cafe built around fried bread and matcha. On 6F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "The age-pan (fried sweet bread) is fried to order. The matcha comes from a collaboration with the long-established tea house Hamasaen and is also used in drinks and sweets. Tie-in events with anime, street brands and creators are held as well.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 6F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00",
       "area": "Harajuku / Jingumae Crossing"
@@ -1698,6 +1828,7 @@
     "abc-canteen-harakado": {
       "name": "ABC canteen (Harakado)",
       "description": "Cafe for mini rice bowls and sweets, the third shop after Lumine Est Shinjuku and Lumine Ikebukuro. On 6F of Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "The staple is house-made chicken tatsuta fried in rice-flour coating, prepared in the shop every day. Regular-size bowls are available as well as mini ones. The crepes are also made with rice flour, and there are seasonal items.",
       "address": "Tokyu Plaza Harajuku \"Harakado\" 6F, 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00",
       "area": "Harajuku / Jingumae Crossing"
@@ -1705,6 +1836,7 @@
     "canele-et-creme-glacee-harakado": {
       "name": "CANELE ET CREME GLACEE",
       "description": "Canelés and ice cream by pâtissier Ryu Miyazaki. In Tokyu Plaza Harajuku \"Harakado\".",
+      "body": "Ryu Miyazaki was selected for Japan’s team at the 2025 edition of the contest known as the World Cup of pastry. The shop researches sweets that are considerate of the environment and the body, and supports social causes.",
       "address": "Tokyu Plaza Harajuku \"Harakado\", 6-31-21 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–21:00",
       "area": "Harajuku / Jingumae Crossing"
@@ -1712,6 +1844,7 @@
     "bills-omotesando": {
       "name": "bills Omotesando",
       "description": "All-day dining from Sydney, with terrace seats overlooking the Omohara Forest. On 7F of Tokyu Plaza Omotesando \"Omokado\".",
+      "body": "A casual all-day dining restaurant serving the menus of Bill Granger, with views over Omotesando and Harajuku.",
       "address": "Tokyu Plaza Omotesando \"Omokado\" 7F, 4-30-3 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "8:30–22:00 (last order 21:30)",
       "area": "Omotesando / Jingumae Crossing"
@@ -1719,6 +1852,7 @@
     "locul-cafe-omokado": {
       "name": "Locul Cafe",
       "description": "Cafe using beans from New Zealand roaster Allpress Espresso. On 5F of Tokyu Plaza Omotesando \"Omokado\".",
+      "body": "Besides espresso-based coffee, there is a range of original drinks and alcohol. The spacious interior also hosts pop-up events and collaboration cafés.\n\nPayment is cashless only.",
       "address": "Tokyu Plaza Omotesando \"Omokado\" 5F, 4-30-3 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–20:00 (last order 19:30)",
       "area": "Omotesando / Jingumae Crossing"
@@ -1726,6 +1860,7 @@
     "chiikawa-bakery-omokado": {
       "name": "Chiikawa Bakery",
       "description": "Bakery set in the world of the character Chiikawa, with a face-shaped entrance and an oven display. On 3F of Tokyu Plaza Omotesando \"Omokado\".",
+      "body": "Just inside is an oven-shaped installation with a long pink chimney, where Chiikawa, Hachiware, Usagi and other characters greet visitors. The bread is made under the guidance of bakery owner-chef Junichi Sawada.",
       "address": "Tokyu Plaza Omotesando \"Omokado\" 3F, 4-30-3 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–20:00",
       "area": "Omotesando / Jingumae Crossing"
@@ -1733,6 +1868,7 @@
     "akomeya-shokudo-tokyu-plaza-shibuya": {
       "name": "AKOMEYA Shokudo (Tokyu Plaza Shibuya)",
       "description": "Counter-style eatery serving rice selected by AKOMEYA TOKYO and cooked in clay pots. On 2F of Tokyu Plaza Shibuya.",
+      "body": "Rice comes with a hearty pork miso soup and accompaniments made with products from the AKOMEYA shop, plus seasonal dishes and rice-bran pickles.",
       "address": "Tokyu Plaza Shibuya 2F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:00–15:00 (last order 14:30), 17:00–21:00 (last order 20:30), Sat, Sun & holidays 11:00–21:00 (last order 20:30)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1740,6 +1876,7 @@
     "the-chara-cafe-shibuya": {
       "name": "THE Chara CAFE (Tokyu Plaza Shibuya)",
       "description": "Character cafe collaborating with anime, games and manga. On 5F of Tokyu Plaza Shibuya.",
+      "body": "A café space for getting closer to a series through its food and drink. The featured titles change from time to time.",
       "address": "Tokyu Plaza Shibuya 5F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–21:00 (last order 20:30)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1747,6 +1884,7 @@
     "teuchisoba-takenouchi-shibuya": {
       "name": "Teuchi Soba Takenouchi",
       "description": "Soba shop where domestic buckwheat is stone-milled in house and noodles are cut by hand. On 6F of Tokyu Plaza Shibuya.",
+      "body": "Buckwheat in the best condition for the season is brought in, and only the amount needed each day is ground. The noodles are made by hand with an eye on the condition of the buckwheat that day.",
       "address": "Tokyu Plaza Shibuya 6F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:30 (last order 21:30)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1754,6 +1892,7 @@
     "osaka-kitchen-shibuya": {
       "name": "OSAKA Kitchen. (Tokyu Plaza Shibuya)",
       "description": "Fluffy okonomiyaki made with plenty of yamato yam, plus wagyu and seafood teppanyaki. On 6F of Tokyu Plaza Shibuya.",
+      "body": "The okonomiyaki is finished with a special sauce brought in from Osaka. There are also Japanese Black beef steaks, seafood, seasonal dishes and a daily blackboard menu.",
       "address": "Tokyu Plaza Shibuya 6F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1761,6 +1900,7 @@
     "tonkatsu-itou-shibuya": {
       "name": "Tonkatsu Itou (Tokyu Plaza Shibuya)",
       "description": "Tonkatsu with a crisp coating and house sauce; the recommended cutlet pairs with wasabi and grated daikon. On 6F of Tokyu Plaza Shibuya.",
+      "body": "It presents tonkatsu as a proper Japanese meal. The signature Takumi pork cutlet is recommended with grated daikon and wasabi.",
       "address": "Tokyu Plaza Shibuya 6F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": " (last order food 22:00, drinks 22:30)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1768,6 +1908,7 @@
     "maruman-shibuya": {
       "name": "Kagoshima Cuisine Maruman",
       "description": "First Tokyo branch of a Kagoshima restaurant founded in 1961, with grilled local chicken, kurobuta shabu-shabu and shochu. On 6F of Tokyu Plaza Shibuya.",
+      "body": "The main restaurant is Ganso Momoyaki Maruman in Tenmonkan, Kagoshima. Along with the grilled free-range chicken thigh it calls “Kagoshima steak”, a small side dish and chilled cucumber are staples. Fresh fish and regional dishes are also served.",
       "address": "Tokyu Plaza Shibuya 6F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1775,6 +1916,7 @@
     "tsukiji-tamasushi-shibuya": {
       "name": "Tsukiji Tamasushi (Tokyu Plaza Shibuya)",
       "description": "Sushi restaurant with seasonal seafood and an all-you-can-eat course. On 6F of Tokyu Plaza Shibuya.",
+      "body": "More than 35 kinds of toppings are always available, with seafood selected each morning and prepared by the chefs.",
       "address": "Tokyu Plaza Shibuya 6F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1782,6 +1924,7 @@
     "fujii-meien-shibuya": {
       "name": "Kyoto Uji Fujii Meien",
       "description": "Tearoom using leaves from Uji's historic Fujii tea garden in meals and sweets. On 6F of Tokyu Plaza Shibuya.",
+      "body": "Fujii Chaen has been growing tea in Uji for more than 480 years. The menu includes meals that bring out the flavour of the leaves and sweets made with Uji matcha.",
       "address": "Tokyu Plaza Shibuya 6F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1789,6 +1932,7 @@
     "parlour-ohashi-shibuya": {
       "name": "Parlour Ohashi",
       "description": "Retro-modern parlor serving old-style yoshoku and sweets. On 6F of Tokyu Plaza Shibuya.",
+      "body": "A roomy interior combines nostalgia with a modern touch. Credit cards, e-money and QR-code payments are accepted.",
       "address": "Tokyu Plaza Shibuya 6F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1796,6 +1940,7 @@
     "salon-oeuf-et-moi-shibuya": {
       "name": "Salon Oeuf et moi (Tokyu Plaza Shibuya)",
       "description": "Egg specialist serving soufflé omurice, pancakes and more. On 6F of Tokyu Plaza Shibuya.",
+      "body": "The focus is a fluffy soufflé omelette over rice made with plenty of egg. There are many desserts too, enjoyed at modern tables or on sofas.",
       "address": "Tokyu Plaza Shibuya 6F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1803,6 +1948,7 @@
     "gyutanyaki-sendai-henmi-shibuya": {
       "name": "Gyutan-yaki Sendai Henmi (Tokyu Plaza Shibuya)",
       "description": "Thick-cut beef tongue seasoned only with salt and pepper, aged and then grilled. On 6F of Tokyu Plaza Shibuya.",
+      "body": "After seasoning, the tongue is aged for one to two days and then seared quickly over high heat.",
       "address": "Tokyu Plaza Shibuya 6F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1810,6 +1956,7 @@
     "unagi-shibuya-matsukawa": {
       "name": "Unagi Shibuya Matsukawa (Tokyu Plaza Shibuya)",
       "description": "Eel restaurant with over 70 years in Shibuya, preparing live domestic eel every morning. On 6F of Tokyu Plaza Shibuya.",
+      "body": "Edo-style eel cooked with a sauce handed down over the years. Besides eel over rice there are eel-filled omelettes, eel grilled without sauce and set courses.\n\nPrivate rooms for 2 to 18 people and semi-private rooms are available, and the restaurant recommends booking.",
       "address": "Tokyu Plaza Shibuya 6F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1817,6 +1964,7 @@
     "dashi-hayashi-shibuya": {
       "name": "Dashi Hayashi",
       "description": "Izakaya devoted to dashi and seafood; lunch sets include unlimited Kagoshima bonito flakes and eggs. On 6F of Tokyu Plaza Shibuya.",
+      "body": "The set lunch combines bonito flakes with rice from Kyoto’s Hachidaime Gihey, eaten with dashi soy sauce and raw egg. In the evening there are sashimi, tempura, shabu-shabu and clay-pot rice.",
       "address": "Tokyu Plaza Shibuya 6F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1824,6 +1972,7 @@
     "ramen-due-italian-shibuya": {
       "name": "Ramen Due Italian (Tokyu Plaza Shibuya)",
       "description": "Italian-inspired ramen shop known for its \"ramen fromage,\" eaten with cream cheese. On 6F of Tokyu Plaza Shibuya.",
+      "body": "Chef Ishizuka’s ramen is built around the idea of a full course in a single bowl. The Ramen Fromage is topped with a special rich cream cheese.",
       "address": "Tokyu Plaza Shibuya 6F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:00–15:00, 17:00–23:00 (last order 22:00), Sat, Sun & holidays 11:00–23:00 (last order 22:00)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1831,6 +1980,7 @@
     "wine-shop-nico-shibuya": {
       "name": "WINE SHOP nico",
       "description": "Wine shop dealing only in Japanese wine, with by-the-glass pours and food on site. On 6F of Tokyu Plaza Shibuya.",
+      "body": "Wines come from all over Japan, from Hokkaido to Kyushu. Bottles are sold to take away, and you can drink by the glass in the shop. Food, starting with cheese, is also a strong point.",
       "address": "Tokyu Plaza Shibuya 6F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "12:00–22:00",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1838,6 +1988,7 @@
     "hyoto-shibuya": {
       "name": "Shabu-shabu Kyoto Hyoto (Tokyu Plaza Shibuya)",
       "description": "Home of Kyoto-born \"dashi shabu,\" shabu-shabu eaten in a special broth. On 7F of Tokyu Plaza Shibuya.",
+      "body": "The broth is made by infusing a first dashi a second time and adding a special seasoning base. Tender, sweet brand-name pork is eaten with plenty of green onion.\n\nPayment is cashless only.",
       "address": "Tokyu Plaza Shibuya 7F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch weekdays 11:30–14:00, Sat, Sun & holidays 11:30–15:00, Dinner 17:00–23:00",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1845,6 +1996,7 @@
     "ivo-homes-pasta-shibuya": {
       "name": "IVO Home's Pasta Trattoria Shibuya Part 2",
       "description": "A Home's Pasta restaurant, popular for its soup pasta. On 7F of Tokyu Plaza Shibuya.",
+      "body": "The signature is a generous plate of pasta with plenty of sauce. Appetisers, pizza and cakes are also available.",
       "address": "Tokyu Plaza Shibuya 7F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1852,6 +2004,7 @@
     "yakitori-arakiyama-shibuya": {
       "name": "Yakitori Arakiyama",
       "description": "Counter yakitori using Date chicken and Kawamata shamo, paired with wine and sake. On 7F of Tokyu Plaza Shibuya.",
+      "body": "Chefs grill the skewers right in front of the counter. There are private rooms as well as counter seats.",
       "address": "Tokyu Plaza Shibuya 7F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch 11:00–14:00, Dinner weekdays 17:00–23:00, Sat, Sun & holidays 17:00–22:00",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1859,6 +2012,7 @@
     "ce-la-vi-club-lounge": {
       "name": "CÉ LA VI CLUB LOUNGE",
       "description": "Late-night club lounge by Singapore's CÉ LA VI. On 17F of Tokyu Plaza Shibuya.",
+      "body": "Equipped with Martin Audio speakers and subwoofers plus moving lights and lasers. Artists and DJs from Japan and abroad perform every week.",
       "address": "Tokyu Plaza Shibuya 17F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "Tue–Thu & Sun 22:00–4:00 next day, Fri & Sat 22:00–4:30 next day",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1866,6 +2020,7 @@
     "bao-by-ce-la-vi": {
       "name": "BAO by CÉ LA VI",
       "description": "Cafe and bar by Singapore's CÉ LA VI, named after bao buns. On 17F of Tokyu Plaza Shibuya.",
+      "body": "Alongside bao, an Asian-style burger, there are sweets, sides and drinks. You can sit on the terrace with a night view or order takeaway.",
       "address": "Tokyu Plaza Shibuya 17F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1873,6 +2028,7 @@
     "ce-la-vi-restaurant-sky-bar": {
       "name": "CÉ LA VI RESTAURANT & SKY BAR",
       "description": "Japan branch of CÉ LA VI, known from Singapore's Marina Bay Sands: a restaurant and bar with a view. On 18F of Tokyu Plaza Shibuya.",
+      "body": "Modern Asian dishes are made with meat, vegetables and seafood, and seasonal courses are offered.",
       "address": "Tokyu Plaza Shibuya 18F, 1-2-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -1880,6 +2036,7 @@
     "fujiya-honten-sakura-stage": {
       "name": "Fujiya Honten (Shibuya Sakura Stage)",
       "description": "Standing bar on the first floor and restaurant below, with bistro dishes and more than 100 wines. In Shibuya Sakura Stage.",
+      "body": "The menu ranges from starters to dishes using premium ingredients. Wines are chosen by a sommelier and include many natural ones, and the craft beer is brewed to a new concept each season.\n\nThere is standing room for 40 and seating for 60.",
       "address": "Shibuya Sakura Stage, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "17:00–23:00 (last order 22:00)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1887,6 +2044,7 @@
     "bar-perch-shibuya": {
       "name": "Bar Perch Shibuya",
       "description": "Hideaway bar, its name meaning a place to rest, focusing on Japanese liqueurs. On basement level 1 of Shibuya Sakura Stage.",
+      "body": "Besides the counter, there is sofa seating for 8 to 10 people.\n\nOpening days are announced on the official website. It has 17 seats.",
       "address": "Shibuya Sakura Stage B1F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "18:00–1:00 next day",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1894,6 +2052,7 @@
     "harbs-sakura-stage": {
       "name": "HARBS (Shibuya Sakura Stage)",
       "description": "Cake and cafe shop with handmade fresh cakes, original-roast coffee and teas. On 2F of Shibuya Sakura Stage.",
+      "body": "Teas are chosen to match the cakes, and the coffee is an original roast, freshly ground. The interior is based on white marble.\n\nIt has 61 seats.",
       "address": "Shibuya Sakura Stage 2F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–21:00 (last order 20:00)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1901,6 +2060,7 @@
     "pincho-sakura-stage": {
       "name": "PiNCHO! Teppan Spanish Skewers",
       "description": "Spanish bar for griddled pinchos and Spanish wine, plus jamón and paella. On 1F of Shibuya Sakura Stage.",
+      "body": "Beyond creative pinchos there are ajillo and Basque cheesecake. Lunch is served on weekdays.\n\nIt has 40 seats.",
       "address": "Shibuya Sakura Stage 1F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "Mon–Fri 11:30–15:00 (last order 14:30), 17:00–23:00 (last order food 22:00, drinks 22:30), Sat 16:00–23:00 (last order food 22:00, drinks 22:30), Sun & holidays 15:00–22:00 (last order food 21:00, drinks 21:30)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1908,6 +2068,7 @@
     "kankoku-sakaba-kokkio-sakura-stage": {
       "name": "Korean Tavern Kokkio (Shibuya Sakura Stage)",
       "description": "Korean tavern strong in chicken dishes such as dakhanmari hot pot and yangnyeom chicken. On basement level 1 of Shibuya Sakura Stage.",
+      "body": "Part of a Korean restaurant group that has spread nationwide from Osaka. Cheese dakgalbi is also served, and there are about 50 small dishes to go with Korean drinks.\n\nIt has 64 seats.",
       "address": "Shibuya Sakura Stage B1F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:30–23:00 (last order 22:00)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1915,6 +2076,7 @@
     "shibuya-kacchan-ramen": {
       "name": "Shibuya Kacchan Ramen",
       "description": "Chuka soba in piping-hot soup topped with plenty of thin-sliced char siu, open 24 hours. On 1F of Shibuya Sakura Stage.",
+      "body": "A shop in the style known as “chan-kei” ramen, and the first member of the Chan Noren association to open in Shibuya. The smooth noodles come from Daruma Seimen.\n\nIt has 14 seats.",
       "address": "Shibuya Sakura Stage 1F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "Open 24 hours",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1922,6 +2084,7 @@
     "daikon-shibuya-sakura-stage": {
       "name": "DAIKON (Shibuya Sakura Stage)",
       "description": "Entertainment bar, sister to an impersonation show pub in Azabu-Juban. On 1F of Shibuya Sakura Stage.",
+      "body": "The second DAIKON, promising fun through watching, singing and playing.\n\nIt has 17 seats.",
       "address": "Shibuya Sakura Stage 1F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "19:00–4:00 next day",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1929,6 +2092,7 @@
     "taishu-sakaba-frenchman-sakura-stage": {
       "name": "Taishu Sakaba Frenchman (Shibuya Sakura Stage)",
       "description": "Tavern by Kyoto's Bistro Frenchman, with French-style skewers and small plates. On 1F of Shibuya Sakura Stage.",
+      "body": "It takes the Kyoto main restaurant’s idea of enjoying Western food without formality and makes it more casual still.\n\nIt has 30 seats.",
       "address": "Shibuya Sakura Stage 1F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1936,6 +2100,7 @@
     "sushi-asuka-sakura-stage": {
       "name": "Sushi Asuka",
       "description": "Omakase Edomae sushi with many small tastes of seasonal ingredients. On 1F of Shibuya Sakura Stage.",
+      "body": "The concept is “lots of seasonal ingredients, a little at a time”.\n\nIt has 24 seats.",
       "address": "Shibuya Sakura Stage 1F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:30–15:00 (last order 13:30), 17:00–23:00 (last order 21:30)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1943,6 +2108,7 @@
     "yakiniku-nanahachi-sakura-stage": {
       "name": "Yakiniku 78 (Nanahachi)",
       "description": "Yakiniku centered on classic beef cuts, with plenty of side dishes for drinking. On 4F of Shibuya Sakura Stage.",
+      "body": "Along with staples such as kimchi and namul, it has side dishes to go with beer and wine, making it a good second stop. It is designed for everything from family meals to casual business dinners.\n\nIt has 42 seats.",
       "address": "Shibuya Sakura Stage 4F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1950,6 +2116,7 @@
     "suigyoza-mr-lee-sakura-stage": {
       "name": "Suigyoza MR. LEE",
       "description": "Known for hand-wrapped boiled dumplings, paired with Taiwanese craft beer and whisky; lu rou fan at lunch. On 4F of Shibuya Sakura Stage.",
+      "body": "The pan-fried dumplings are hand-wrapped too. At lunch there are fried rice, ramen and desserts such as douhua. Wines from various countries are also available.\n\nIt has 51 seats.",
       "address": "Shibuya Sakura Stage 4F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1957,6 +2124,7 @@
     "teppan-banana-steak-sakura-stage": {
       "name": "Teppan BANANA STEAK",
       "description": "Wagyu steak and hamburg steak grilled in front of you and served as set meals with rice and miso soup. On 4F of Shibuya Sakura Stage.",
+      "body": "A live-kitchen restaurant where you can watch the food cook on the griddle. Care also goes into the white rice.\n\nIt has 23 seats.",
       "address": "Shibuya Sakura Stage 4F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1964,6 +2132,7 @@
     "sushi-soul-sakura-stage": {
       "name": "SUSHI SOUL",
       "description": "Casual sushi with soul music playing, pairing nigiri and creative small plates with wine. On 4F of Shibuya Sakura Stage.",
+      "body": "The open kitchen makes it easy to chat with the chefs. Rolls to go with drinks, inari sushi and tempura are also served.\n\nIt has 42 seats.",
       "address": "Shibuya Sakura Stage 4F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1971,6 +2140,7 @@
     "sakaba-jaro-sakura-stage": {
       "name": "Sakaba Jaro",
       "description": "Tavern where you can watch Japanese-cuisine chefs at work in a live kitchen. On 4F of Shibuya Sakura Stage.",
+      "body": "Tavern standards are joined by creative and seasonal dishes that change often, as do the sake and shochu. At lunch there are Japanese set meals with fish or meat.\n\nIt has 51 seats.",
       "address": "Shibuya Sakura Stage 4F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1978,6 +2148,7 @@
     "la-esquina-shibuya": {
       "name": "La Esquina SHIBUYA",
       "description": "Mexican diner known for craft tacos on house-made tortillas, with Mexican beer and tequila. On 4F of Shibuya Sakura Stage.",
+      "body": "Frozen margaritas made with seasonal fruit and premium 100% agave tequilas are available. You can also stop at the bar counter by the entrance for just a drink.\n\nIt has 48 seats.",
       "address": "Shibuya Sakura Stage 4F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:30–15:00, 17:00–23:00 (last order 22:00)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1985,6 +2156,7 @@
     "prefry-tokyo-sakura-stage": {
       "name": "Prefry Tokyo",
       "description": "Bistro-style spot for karaage and Japanese-style drinks, with a menu supervised by chef Chihiro Maruyama. On 4F of Shibuya Sakura Stage.",
+      "body": "Tomohiro Maruyama is the chef behind Maison Cinquantecinq, Lanterne and Aelu in Yoyogi-Uehara. Lunch centres on fried-chicken set meals; evenings bring dishes to share with shochu and sours.\n\nBookings are handled by SHIBUYA SAKURAGAOKA BEER HALL, which has 138 restaurant seats and 38 free seats.",
       "address": "Shibuya Sakura Stage 4F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:30)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1992,6 +2164,7 @@
     "chuka-kana-tenshin-sakura-stage": {
       "name": "Chuka Kana Tenshin",
       "description": "Dim sum-focused Chinese restaurant supervised by Kana Igarashi of Chuka Kana Hanten in Eifukucho. On 4F of Shibuya Sakura Stage.",
+      "body": "Original recipes follow the motto “wholesome and healthy”. Drinks focus on natural wines from Japan, with non-alcoholic options too.\n\nBookings are handled by SHIBUYA SAKURAGAOKA BEER HALL, which has 138 restaurant seats and 38 free seats.",
       "address": "Shibuya Sakura Stage 4F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:30)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -1999,6 +2172,7 @@
     "stabler-shibuya": {
       "name": "STABLER SHIBUYA",
       "description": "Meat sandwich shop produced by the apparel brand STABLER. On 4F of Shibuya Sakura Stage.",
+      "body": "STABLER is an American workwear brand. The signature is the Shimokitazawa Meat Sandwich, with fries and onion rings on the side.\n\nBookings are handled by SHIBUYA SAKURAGAOKA BEER HALL, which has 138 restaurant seats and 38 free seats.",
       "address": "Shibuya Sakura Stage 4F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:30)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -2006,6 +2180,7 @@
     "ciel-pizza-shibuya": {
       "name": "Ciel Pizza",
       "description": "Pizza shop celebrating Japan's own take on pizza, using Japanese ingredients. On 4F of Shibuya Sakura Stage.",
+      "body": "Its theme brings together pizza, nature and Japanese culture, aiming for the feeling of happy childhood memories of eating pizza with the family. Closed on Tuesdays.\n\nBookings are handled by SHIBUYA SAKURAGAOKA BEER HALL, which has 138 restaurant seats and 38 free seats.",
       "address": "Shibuya Sakura Stage 4F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:00–14:30, 17:00–23:00 (last order 22:30), Sat, Sun & holidays 11:00–23:00 (last order 22:30), closed Tue",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -2013,6 +2188,7 @@
     "stand-pho-you-shibuya": {
       "name": "Stand Phở You",
       "description": "Pho and Asian dishes using fresh rice noodles made from Japanese rice, additive-free and gluten-free. On 4F of Shibuya Sakura Stage.",
+      "body": "Setting out to find new ways to use Japanese rice, it uses domestic rice not only for noodles but also for its rice flour and rice oil. The offering changes with the hour: pho at lunch, Asian sweets in the afternoon, and small plates with beer, lime sours and natural wine at night.\n\nClosed on Mondays (Tuesdays when Monday is a holiday). Bookings are handled by SHIBUYA SAKURAGAOKA BEER HALL, which has 138 restaurant seats and 38 free seats.",
       "address": "Shibuya Sakura Stage 4F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–15:00, 17:00–23:00 (last order 22:30), closed Mon (or Tuesday if Monday is a holiday)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -2020,6 +2196,7 @@
     "tipsy-tiger-shibuya": {
       "name": "Tipsy Tiger",
       "description": "Spice-focused restaurant with no borders: curry at lunch and dishes for drinks at night. On 4F of Shibuya Sakura Stage.",
+      "body": "Spice dishes from Asia and beyond are made without additives or MSG. There are chai and sweets in the afternoon, and spiced shochu or natural orange wine at night. A tipsy tiger is the shop’s trademark.\n\nClosed on Mondays (Tuesdays when Monday is a holiday). Bookings are handled by SHIBUYA SAKURAGAOKA BEER HALL, which has 138 restaurant seats and 38 free seats.",
       "address": "Shibuya Sakura Stage 4F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–15:00, 17:00–23:00 (last order 22:30), closed Mon (or Tuesday if Monday is a holiday)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -2027,6 +2204,7 @@
     "stereo-shibuya": {
       "name": "Restaurant & Music Lounge STEREO",
       "description": "High-rise venue with two spaces, a restaurant and a music lounge. On 38F of Shibuya Sakura Stage.",
+      "body": "The restaurant serves French cuisine made with ingredients from around Japan as set courses. The music lounge is a café by day and a place for cocktails, wine and food by night, with DJs at weekends. Large windows look out over Tokyo.",
       "address": "Shibuya Sakura Stage 38F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "Restaurant Lunch 11:30–15:00 (last order 14:00), Dinner 17:30–22:30 / Lounge Cafe 11:30–17:30, Dinner 17:30–23:00 (last order food 21:30, drinks 22:30)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -2034,6 +2212,7 @@
     "fusou-shibuya": {
       "name": "FUSOU",
       "description": "Counter-style modern French restaurant where a chef specializing in aged meat cooks before you. On 38F of Shibuya Sakura Stage.",
+      "body": "It is in “manoma” on the 38th floor and suits anniversaries and business dinners. It does not open on Sundays or Mondays.\n\nIt has 12 seats.",
       "address": "Shibuya Sakura Stage 38F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "Tue–Fri 18:30–22:30, Sat 12:30–15:30, 18:30–22:30",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -2041,6 +2220,7 @@
     "ruru-shibuya": {
       "name": "RURU SHIBUYA",
       "description": "Japanese-modern cafe styled like a garden, with water running over lava stone. On 2F of Shibuya Sakura Stage.",
+      "body": "Its features are the sound of running water and tables it calls “wet landscape” tables.\n\nIt has 15 seats.",
       "address": "Shibuya Sakura Stage 2F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–20:30 (last order 20:00)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -2048,6 +2228,7 @@
     "dandadan-sakura-stage": {
       "name": "Dandadan Gyoza, Shibuya Sakura Stage",
       "description": "Gyoza tavern known for juicy pan-fried dumplings hand-wrapped in a special skin. On 1F of Shibuya Sakura Stage.",
+      "body": "The wrappers were developed in-house, and each dumpling is sealed by hand to keep in the juices, then cooked on a dedicated grill. They are made to go with either rice or drinks.\n\nIt has 54 seats.",
       "address": "Shibuya Sakura Stage 1F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:30–24:00",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -2055,6 +2236,7 @@
     "tachigui-sushi-kakida-sakura-stage": {
       "name": "Tachigui Sushi Kakida",
       "description": "Standing Edomae sushi with whole-bought bluefin tuna and fish from ports across Japan, including a refillable course. On 4F of Shibuya Sakura Stage.",
+      "body": "Fish comes from fishermen in Noto and ports in Toyama, Kanagawa and elsewhere. You can also order piece by piece, and sake such as Juyondai and Aramasa is on hand.\n\nThe counter has room for eight.",
       "address": "Shibuya Sakura Stage 4F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–15:00 (last order 14:30), 17:00–23:00 (last order 22:30)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -2062,6 +2244,7 @@
     "lixiaoqi-malatang-sakura-stage": {
       "name": "Li Xiaoqi Malatang, Shibuya Sakura Stage",
       "description": "Sichuan-based malatang specialist where you choose ingredients, spice level and broth. On 1F of Shibuya Sakura Stage.",
+      "body": "With many ingredients to combine, every bowl can be different. The casual layout makes it easy to eat alone.\n\nIt has 45 seats.",
       "address": "Shibuya Sakura Stage 1F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 22:00)",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -2069,6 +2252,7 @@
     "butayama-sakura-stage": {
       "name": "Butayama, Shibuya Sakura Stage",
       "description": "Ramen with powerful pork broth piled with vegetables and pork simmered for five hours. On 1F of Shibuya Sakura Stage.",
+      "body": "The soy-based seasoning is full-bodied and the noodles are thick and chewy.\n\nIt has 12 seats.",
       "address": "Shibuya Sakura Stage 1F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–2:00 next day",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -2076,6 +2260,7 @@
     "shibu-pub": {
       "name": "shibu pub",
       "description": "Beer pub with its own brewery, also serving its \"drinkable chicken\". On 4F of Shibuya Sakura Stage.",
+      "body": "With a brewery on site, it pours a wide range of beers, including freshly made ones.\n\nThere are 138 restaurant seats, 38 free seats and 10 counter seats.",
       "address": "Shibuya Sakura Stage 4F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -2083,6 +2268,7 @@
     "ganso-aburado-sakura-stage": {
       "name": "Ganso Aburado, Shibuya Sakura Stage",
       "description": "Abura soba shop where you season custom noodles to taste with tabletop condiments. On basement level 2 of Shibuya Sakura Stage.",
+      "body": "Aburasoba is a soupless noodle dish: mix it well, then adjust the flavour with the condiments.\n\nIt has 23 seats.",
       "address": "Shibuya Sakura Stage B2F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -2090,6 +2276,7 @@
     "machida-shoten-sakura-stage": {
       "name": "Machida Shoten, Shibuya Sakura Stage",
       "description": "Ramen with rich pork-bone soup and medium-thick noodles. On basement level 1 of Shibuya Sakura Stage.",
+      "body": "The soup uses plenty of pork bone and is made to draw out only the savoury flavour, without any odour.\n\nThere are 25 seats: 13 at the counter and three tables for four.",
       "address": "Shibuya Sakura Stage B1F, 1-1 Sakuragaokacho, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00",
       "area": "South of Shibuya Station / Sakuragaoka"
@@ -2097,6 +2284,7 @@
     "shunsai-shibuya-panorama": {
       "name": "Sushi Kappo Shunsai",
       "description": "Eight-seat sushi kappo at the Shibuya Excel Hotel Tokyu, opened November 30, 2026, serving courses of sushi and small dishes. On 25F of Shibuya Mark City.",
+      "body": "A hideaway-style counter beyond Bistro A Viento. Sushi prepared in front of you is interwoven with kappo dishes using seasonal ingredients.",
       "address": "Shibuya Mark City 25F, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Shibuya Station West / Dogenzaka"
@@ -2104,6 +2292,7 @@
     "bistro-a-viento-shibuya": {
       "name": "Bistro A Viento",
       "description": "French bistro on the top floor of the Shibuya Excel Hotel Tokyu, opened November 30, 2026, with city views. On 25F of Shibuya Mark City.",
+      "body": "French bistro classics are given a lightness and playfulness to suit Shibuya, with wine to enjoy casually.",
       "address": "Shibuya Mark City 25F, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Shibuya Station West / Dogenzaka"
@@ -2111,6 +2300,7 @@
     "bakery-restaurant-c-mark-city": {
       "name": "BAKERY RESTAURANT C (Shibuya Mark City)",
       "description": "Bakery restaurant with bread baked in house and dishes to match. On 2F of Shibuya Mark City.",
+      "body": "Croissants and cube-shaped bread are the main items, paired with craft-style drinks and food.\n\nIt has 110 seats.",
       "address": "Shibuya Mark City 2F, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "8:00–22:00",
       "area": "Shibuya Station West / Dogenzaka"
@@ -2118,13 +2308,16 @@
     "goodness-shibuya": {
       "name": "goodNess Shibuya",
       "description": "Hawaiian dining from the team behind Kona's Coffee, with pancakes, loco moco and steak from breakfast to dinner. On 4F of Shibuya Mark City.",
+      "body": "Under the concept of a Hawaiian feast, it serves dishes such as garlic shrimp as well as wine and cocktails. Breakfast is from 8:00 to 11:00.\n\nA minimum charge applies. It has 60 seats.",
       "address": "Shibuya Mark City 4F, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
+      "access": "Directly connected to Shibuya Station",
       "opening_hours": "8:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "Shibuya Station West / Dogenzaka"
     },
     "estacion-cafe-shibuya": {
       "name": "Lounge \"Estación Cafe\"",
       "description": "Lounge on the fifth floor of the Shibuya Excel Hotel Tokyu with ceilings about 8 meters high; the name is Spanish for \"station\". In Shibuya Mark City.",
+      "body": "A lounge directly above the station, with counter seats overlooking the Shibuya Scramble Crossing. Hotel-made sweets are available to take away, handy as gifts.\n\nIt has 153 seats.",
       "address": "Shibuya Mark City, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Shibuya Station West / Dogenzaka"
@@ -2132,6 +2325,7 @@
     "sanana-mark-city": {
       "name": "Sanana (Shibuya Mark City)",
       "description": "Japanese dining and drinks in a calm, modern-Kyoto setting, also suited to parties. On 4F of Shibuya Mark City.",
+      "body": "Kyoto-style obanzai side dishes and seasonal ingredients seared over fire are the mainstays, with set meals at lunch and banquet courses at night. Beyond the lattice door are private rooms, sunken-floor seating and a counter.\n\nIt has 84 seats.",
       "address": "Shibuya Mark City 4F, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch 11:00–16:00, Dinner weekdays 17:00–23:00 (last order 22:00), Sat, Sun & holidays 16:00–22:00 (last order 21:00)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -2139,6 +2333,7 @@
     "le-connaisseur-mark-city": {
       "name": "Le Connaisseur (Shibuya Mark City)",
       "description": "Cigar bar for relaxed drinks, cigars and music. On 4F of Shibuya Mark City.",
+      "body": "Whisky, cocktails and non-alcoholic cocktails are served, and first-timers to bars and cigars are welcome.\n\nSmoking is allowed at every seat, including cigarettes and heated tobacco. There is a table charge.",
       "address": "Shibuya Mark City 4F, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "Tue–Sat 18:00–4:00 next day (last order 3:30 next day), Sun & holidays 17:00–23:00 (last order 22:30)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -2146,6 +2341,7 @@
     "ginza-lion-mark-city": {
       "name": "Ginza Lion (Shibuya Mark City)",
       "description": "Branch of the long-running beer hall, with single-pour draft beer and Western-style dishes. On 4F of Shibuya Mark City.",
+      "body": "Eight draught beers include Sapporo Black Label, Yebisu, Edelpils, Shirohonoka and Sorachi 1984. Food ranges from potato salad and marinated herring to fried chicken and German-style potatoes. Party plans with all-you-can-drink are available.",
       "address": "Shibuya Mark City 4F, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "Mon–Thu 11:30–22:00 (last order 21:30), Fri 11:30–22:30 (last order 22:00), Sat 11:30–22:00 (last order 21:30), Sun & holidays 11:30–21:30 (last order 21:00)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -2153,6 +2349,7 @@
     "menya-gojo-mark-city": {
       "name": "Menya Gojo",
       "description": "Ramen shop borrowing from Edo-style soba sauce, with both rich sardine-seafood and light broths. On 4F of Shibuya Mark City.",
+      "body": "With roots in the handmade soba restaurant Ishizuki, it brings soba broth — kombu and bonito dashi with a soy-based kaeshi — to ramen, blending in pork bone and dried sardines. Tsukemen is also available.\n\nIt has 11 seats.",
       "address": "Shibuya Mark City 4F, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:30 (last order 21:30)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -2160,6 +2357,7 @@
     "rokujutei-mark-city": {
       "name": "Wagyu Hitsumabushi Rokujutei",
       "description": "Wagyu set meals served with soup and three sides. On 4F of Shibuya Mark City.",
+      "body": "The wagyu is grilled over an open flame in front of the counter and served with Akitakomachi rice.\n\nIt has 30 seats.",
       "address": "Shibuya Mark City 4F, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:30 (last order 21:30)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -2167,6 +2365,7 @@
     "sobashiki-mark-city": {
       "name": "Ishiusubiki Nihachi Soba Sobashiki",
       "description": "Stone-milled Edo-style nihachi soba with seasonal ingredients. On 4F of Shibuya Mark City.",
+      "body": "Buckwheat is sourced from different regions according to the season, stone-milled and made into noodles by hand. Traditional Edo-style soba is combined with modern Japanese techniques, and dishes of seasonal ingredients are also served.\n\nIt has 34 seats.",
       "address": "Shibuya Mark City 4F, 1-12-3 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:30 (last order 21:30)",
       "area": "Shibuya Station West / Dogenzaka"
@@ -2174,6 +2373,7 @@
     "shibuya-yokocho": {
       "name": "Shibuya Yokocho",
       "description": "24-hour food alley lined with regional stalls from Hokkaido to Okinawa, plus Korean food, sumo-style meals and a retro cafe-bar. On South 1F of MIYASHITA PARK.",
+      "body": "Food markets are arranged by region — Hokkaido, Tohoku, Kanto, Tokai, Hokuriku, Kinki, Chugoku, Shikoku, Kyushu and Okinawa — each with ingredients direct from producers and local specialities. There are also shops for Yokohama Chinese food, Korean food, seafood, meat and yakitori, and at Rikishi-meshi Yorozu former sumo wrestlers who once cooked for their stables prepare the meals.",
       "address": "MIYASHITA PARK South 1F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "Open 24 hours",
       "area": "North of Shibuya Station"
@@ -2181,6 +2381,7 @@
     "dadai-miyashita-park": {
       "name": "DADAÏ THAI VIETNAMESE DIM SUM",
       "description": "Modern Asian restaurant combining Thai and Vietnamese cooking with dim sum. On North 1F of MIYASHITA PARK.",
+      "body": "Fiery Thai food and vegetable-rich Vietnamese cooking are joined by steamed dishes and dim sum. Fish sauces such as nam pla and nuoc mam season the food.\n\nIt has 166 seats. There is terrace seating.",
       "address": "MIYASHITA PARK North 1F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "Mon–Fri 11:30–15:00, 17:00–23:00 (last order food 22:00, drinks 22:30), Sat 11:30–23:00 (last order food 22:00, drinks 22:30), Sun & holidays 11:30–22:00 (last order food 21:00, drinks 21:30)",
       "area": "North of Shibuya Station"
@@ -2188,6 +2389,7 @@
     "miyashita-cafe": {
       "name": "MIYASHITA CAFE",
       "description": "New concept from Fukuoka's soft-serve cafe Daimyo Softcream. On South 2F of MIYASHITA PARK.",
+      "body": "Beyond soft serve, it has a wider choice of coffee and sweets, along with seasonal soft-serve flavours.\n\nIt has 14 seats.",
       "address": "MIYASHITA PARK South 2F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–21:00 (last order 21:00)",
       "area": "North of Shibuya Station"
@@ -2195,6 +2397,7 @@
     "pain-et-espresso-machiawase": {
       "name": "Bread, Espresso & Machiawase",
       "description": "Bakery cafe billed as a place to meet up, with exclusive egg dishes. On South 2F of MIYASHITA PARK.",
+      "body": "It aims for bread and coffee you could have every day, and grew from the wish to create a new meeting place in Shibuya.\n\nIt has 40 seats. There is terrace seating.",
       "address": "MIYASHITA PARK South 2F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "8:00–21:00 (last order 20:00)",
       "area": "North of Shibuya Station"
@@ -2202,6 +2405,7 @@
     "cafe-kitsune-miyashita-park": {
       "name": "Café Kitsuné (MIYASHITA PARK)",
       "description": "Cafe by the fashion label Maison Kitsuné, serving house-roasted coffee. On North 2F of MIYASHITA PARK.",
+      "body": "The café began in Aoyama in 2013 and has since spread around the world. Original-blend coffee can be paired with baguette sandwiches and house-made sweets.\n\nIt has 20 seats.",
       "address": "MIYASHITA PARK North 2F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–21:00 (last order 20:30)",
       "area": "North of Shibuya Station"
@@ -2209,6 +2413,7 @@
     "tenroin-cafe-shibuya": {
       "name": "Tenroin Cafe SHIBUYA",
       "description": "Book cafe by Tenroin Shoten, good for work or study, with seminars and workshops. On South 3F of MIYASHITA PARK.",
+      "body": "Under the theme “Reading Life”, Tenroin Shoten offers books and the experiences beyond them. The Shibuya shop focuses in particular on cameras and photography.\n\nIt has 45 seats. There is terrace seating.",
       "address": "MIYASHITA PARK South 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–21:00 (last order 20:30)",
       "area": "North of Shibuya Station"
@@ -2216,6 +2421,7 @@
     "kinniku-shokudo-miyashita-park": {
       "name": "Kinniku Shokudo (MIYASHITA PARK)",
       "description": "Restaurant specializing in high-protein, low-carb, low-calorie meals. On South 3F of MIYASHITA PARK.",
+      "body": "The food is aimed at people in training and those cutting back on fried food and carbohydrates. In the evening, lean red meat and chicken dishes can be paired with low-calorie drinks.\n\nThere are 56 seats, including one private room. There is terrace seating.",
       "address": "MIYASHITA PARK South 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "North of Shibuya Station"
@@ -2223,6 +2429,7 @@
     "panda-express-miyashita-park": {
       "name": "Panda Express (MIYASHITA PARK)",
       "description": "American Chinese chain born in California in 1983. On South 3F of MIYASHITA PARK.",
+      "body": "The chain has more than 2,000 outlets worldwide. Choose what you like from the dishes on offer, starting with its Orange Chicken.\n\nYou can eat in the 322-seat food hall.",
       "address": "MIYASHITA PARK South 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:00–22:30, Sat, Sun & holidays 10:30–22:30",
       "area": "North of Shibuya Station"
@@ -2230,6 +2437,7 @@
     "maguro-market-miyashita-park": {
       "name": "MAGURO MARKET",
       "description": "Poke bowls and sushi rolls centered on tuna. On South 3F of MIYASHITA PARK.",
+      "body": "Seafood comes with classic or original sauces.\n\nEat in the 322-seat food hall, or take it up to the park as the shop suggests.",
       "address": "MIYASHITA PARK South 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:00–22:30, Sat, Sun & holidays10:30–22:30 (last order 21:30)",
       "area": "North of Shibuya Station"
@@ -2237,6 +2445,7 @@
     "new-light-miyashita-park": {
       "name": "NEW LIGHT",
       "description": "Restaurant known for wood-fired meat, with an à la carte European menu. On North 3F of MIYASHITA PARK.",
+      "body": "Dishes use ingredients from around the world, and you can also visit just for the bar counter that opens onto the terrace. The interior was designed by Yasumichi Morita.\n\nThere are 180 seats, including two private rooms. There is terrace seating.",
       "address": "MIYASHITA PARK North 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "North of Shibuya Station"
@@ -2244,6 +2453,7 @@
     "aoyama-shanwei-miyashita-park": {
       "name": "Aoyama Shanwei (MIYASHITA PARK)",
       "description": "Chinese home cooking with a secret spice blend, a spin-off of a popular Aoyama restaurant. On North 3F of MIYASHITA PARK.",
+      "body": "The cooking aims to bring out savoury flavour along with the heat. In addition to its famous “Mao Zedong spare ribs”, there are small plates and ramen, with Sichuan-pepper sours, Shaoxing wine and Chinese tea to drink.\n\nIt has 102 seats. Children’s chairs are available.",
       "address": "MIYASHITA PARK North 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "North of Shibuya Station"
@@ -2251,6 +2461,7 @@
     "hainan-jeefan-5-miyashita-park": {
       "name": "Hainan Jeefan Shokudo 5",
       "description": "Singapore's Hainanese chicken rice, from a favorite of Azabu-Juban and Ebisu. On North 3F of MIYASHITA PARK.",
+      "body": "Fragrant rice is cooked with aromatics and chicken fat, and the chicken is poached at low temperature. Add house-made chilli sauce, ginger sauce and sweet soy to taste. Other Singaporean dishes reflect the city’s mix of Chinese, Malay and Indian food cultures.\n\nIt has 60 seats. There is terrace seating.",
       "address": "MIYASHITA PARK North 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "North of Shibuya Station"
@@ -2258,6 +2469,7 @@
     "ushitora-stand-miyashita-park": {
       "name": "Ushitora STAND",
       "description": "Craft beer from Tochigi's Ushitora Brewery served with Tochigi gyoza. On North 3F of MIYASHITA PARK.",
+      "body": "Ushitora Brewery calls itself “the brewery that is serious about fooling around” and keeps no regular line-up. Its beer is not sold bottled or canned elsewhere; only at its shops is it canned on the spot.",
       "address": "MIYASHITA PARK North 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:30)",
       "area": "North of Shibuya Station"
@@ -2265,6 +2477,7 @@
     "gran-sol-tokyo": {
       "name": "GRAN SOL TOKYO",
       "description": "Spanish bar serving acclaimed pintxos from the San Sebastián area, its first location in Japan. On North 3F of MIYASHITA PARK.",
+      "body": "The first Japanese outlet of a bar that won the world pincho and tapas championship. Made-to-order pinchos and tapas can be paired with txakoli wine imported directly from Spain.\n\nIt has 52 seats. There is terrace seating.",
       "address": "MIYASHITA PARK North 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "North of Shibuya Station"
@@ -2272,6 +2485,7 @@
     "dra-eightman-miyashita-park": {
       "name": "DRA Eightman",
       "description": "Spin-off of Shibuya's Italian bar Shibu DRA, adding Japanese touches to the menu. On North 3F of MIYASHITA PARK.",
+      "body": "Specialities include the “Rossini”, oven-baked pizza and a peperoncino heaped with whitebait in front of you. The room is arranged around an open kitchen.\n\nThere are 66 seats, including one private room.",
       "address": "MIYASHITA PARK North 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "North of Shibuya Station"
@@ -2279,6 +2493,7 @@
     "miyashita-naru": {
       "name": "Miyashita Naru",
       "description": "Spin-off of the Udagawacho izakaya Naru, known for griddled rolled omelet and sake. On North 3F of MIYASHITA PARK.",
+      "body": "For the griddled rolled omelette you choose the egg, dashi and toppings. Teppan dishes are cooked right in front of the counter, and seasonal and rare sake are available. You can drink from midday.\n\nIt has 40 seats.",
       "address": "MIYASHITA PARK North 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "North of Shibuya Station"
@@ -2286,6 +2501,7 @@
     "shibuya-winery-tokyo": {
       "name": "Shibuya Winery Tokyo",
       "description": "Wine bar with an on-site winery, pairing wine made on the spot with lean meat dishes. On North 3F of MIYASHITA PARK.",
+      "body": "Shibuya’s first wine bar with its own urban winery. The brewing tanks can be seen through glass, and the meat focuses on grass-fed beef and lamb. Along with its own wine it stocks about 100 wines from around the world.\n\nThere are 45 seats, including one private room.",
       "address": "MIYASHITA PARK North 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "North of Shibuya Station"
@@ -2293,6 +2509,7 @@
     "kith-treats-miyashita-park": {
       "name": "Kith Treats (MIYASHITA PARK)",
       "description": "Cereal ice cream bar from New York. On North 2F of MIYASHITA PARK.",
+      "body": "Kith Treats started in New York in 2015. It serves ice cream mixed with cereal and other sweets.\n\nIt has 8 seats.",
       "address": "MIYASHITA PARK North 2F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–21:00 (last order 20:50)",
       "area": "North of Shibuya Station"
@@ -2300,6 +2517,7 @@
     "the-matcha-tokyo-miyashita-park": {
       "name": "THE MATCHA TOKYO (MIYASHITA PARK)",
       "description": "Matcha cafe with drinks and food made from organic matcha. On South 2F of MIYASHITA PARK.",
+      "body": "The matcha is grown without pesticides on tea plantations with Rainforest certification.\n\nIt has 23 seats.",
       "address": "MIYASHITA PARK South 2F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–21:00 (last order 20:45)",
       "area": "North of Shibuya Station"
@@ -2307,6 +2525,7 @@
     "vegego-miyashita-park": {
       "name": "VEGEGO 오늘의 식단&CAFÉ",
       "description": "Cafe diner serving Korean home cooking as set meals. On South 3F of MIYASHITA PARK.",
+      "body": "On the idea that beauty and health start with daily meals, it offers many combinations of dishes.",
       "address": "MIYASHITA PARK South 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:00–22:30, Sat, Sun & holidays10:30–22:30 (last order 21:30)",
       "area": "North of Shibuya Station"
@@ -2314,6 +2533,7 @@
     "obon-de-gohan-miyashita-park": {
       "name": "Obon de Gohan (MIYASHITA PARK)",
       "description": "Set-meal restaurant and cafe serving homemade dishes on a tray. On North 3F of MIYASHITA PARK.",
+      "body": "Besides set meals there are dashi chazuke, udon, desserts and café drinks.\n\nIt has 48 seats. There is terrace seating. Children’s chairs are available.",
       "address": "MIYASHITA PARK North 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 21:45)",
       "area": "North of Shibuya Station"
@@ -2321,6 +2541,7 @@
     "jbs-tokyo-miyashita-park": {
       "name": "JB's TOKYO (MIYASHITA PARK)",
       "description": "Smash burger specialist making its own buns, ketchup and pickles. On South 2F of MIYASHITA PARK.",
+      "body": "Buns are made with Hokkaido wheat, without margarine or shortening, and the hand-formed patties are 100% beef. Shakes made with house-made milk and butter rusks are also sold.\n\nIt has 35 seats.",
       "address": "MIYASHITA PARK South 2F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–21:00 (last order 20:30)",
       "area": "North of Shibuya Station"
@@ -2328,6 +2549,7 @@
     "pizza-slice-miyashita-park": {
       "name": "PIZZA SLICE (MIYASHITA PARK)",
       "description": "New York-style pizza by the slice, cut from 50 cm pies. On South 3F of MIYASHITA PARK.",
+      "body": "Big, simply flavoured pizza is sold slice by slice. Vegetarian options are available.",
       "address": "MIYASHITA PARK South 3F, 6-20-10 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:30 (last order 21:30)",
       "area": "North of Shibuya Station"
@@ -2335,6 +2557,7 @@
     "antico-caffe-atre-ebisu": {
       "name": "Antico Caffè Al Avis (Atre Ebisu)",
       "description": "Cafe modeled on an Italian bar, with panini and dolci. On 1F of Atre Ebisu.",
+      "body": "The concept is the bar that is part of daily life in Italy. Barista-made coffee drinks go with panini and dolci, from morning to night.\n\nIt has 65 seats.",
       "address": "Atre Ebisu 1F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "7:00–22:00 (last order 21:30)",
       "area": "Ebisu Station"
@@ -2342,6 +2565,7 @@
     "blue-bottle-atre-ebisu": {
       "name": "Blue Bottle Coffee (Atre Ebisu)",
       "description": "Hand-drip coffee brewed to order, with seasonal pastries. On 1F of Atre Ebisu.",
+      "body": "Each cup is hand-dripped to order. The handmade pastries change with the season, and the interior is based on white.",
       "address": "Atre Ebisu 1F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "8:00–21:00",
       "area": "Ebisu Station"
@@ -2349,6 +2573,7 @@
     "kamukura-atre-ebisu": {
       "name": "Dotonbori Kamukura (Atre Ebisu)",
       "description": "Ramen with a soup devised by its French-trained founder. On 2F of Atre Ebisu.",
+      "body": "The goal was a gentle soup you could eat every day. The founder, a former French chef, spent a year and a half perfecting the original recipe.\n\nIt has 103 seats.",
       "address": "Atre Ebisu 2F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–23:30 (last order 23:00)",
       "area": "Ebisu Station"
@@ -2356,6 +2581,7 @@
     "sembikiya-atre-ebisu": {
       "name": "Sembikiya (Atre Ebisu)",
       "description": "Fruit shop with an adjoining fruit parlor. On 3F of Atre Ebisu.",
+      "body": "The fruit parlour is set amid displays of seasonal fruit.",
       "address": "Atre Ebisu 3F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–21:00 (fruit parlor last order 20:30)",
       "area": "Ebisu Station"
@@ -2363,6 +2589,7 @@
     "harbs-atre-ebisu": {
       "name": "HARBS (Atre Ebisu)",
       "description": "Fresh cake shop and cafe rotating seasonal cakes from some 50 recipes. On 4F of Atre Ebisu.",
+      "body": "From around 50 original recipes, 13 seasonal cakes are always available. The teas and coffee are blended to go with the cakes.",
       "address": "Atre Ebisu 4F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–20:00 (last order 19:00)",
       "area": "Ebisu Station"
@@ -2370,6 +2597,7 @@
     "kushinobo-atre-ebisu": {
       "name": "Kushinobo (Atre Ebisu)",
       "description": "Deep-fried skewers, each with its own ingredients, with counter seats for solo diners. On 6F of Atre Ebisu.",
+      "body": "Each freshly fried skewer has its own combination of ingredients and preparation.\n\nWith 20 counter seats and three tables, solo diners are welcome.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order food 21:00, drinks 21:30)",
       "area": "Ebisu Station"
@@ -2377,6 +2605,7 @@
     "saikabo-atre-ebisu": {
       "name": "Saikabo (Atre Ebisu)",
       "description": "Korean restaurant devoted to family recipes. On 6F of Atre Ebisu.",
+      "body": "The name refers to a Korean custom in which the bride’s family welcomes the groom with the dishes handed down in their home. The restaurant aims for that kind of affectionate home cooking.\n\nIt has 64 seats.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order food 21:00, drinks 21:30)",
       "area": "Ebisu Station"
@@ -2384,6 +2613,7 @@
     "mango-tree-cafe-atre-ebisu": {
       "name": "Mango Tree Cafe (Atre Ebisu)",
       "description": "Sister to Bangkok's Mango Tree, serving gapao, pad thai and other Thai favorites. On 6F of Atre Ebisu.",
+      "body": "A sister of Mango Tree, whose main restaurant is in Bangkok. It serves standards such as gapao, pad thai and green curry.\n\nIt has 92 seats. Children’s chairs are available.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Ebisu Station"
@@ -2391,6 +2621,7 @@
     "aoba-gyutan-atre-ebisu": {
       "name": "Sendai Gyutan Aoba (Atre Ebisu)",
       "description": "Beef tongue aged by an original method, served with grated yamato yam. On 6F of Atre Ebisu.",
+      "body": "The beef tongue is aged by an original method and grilled by hand. It comes with grated yam, made from yamatoimo shipped direct from the growers, and domestic barley rice.\n\nIt has 30 seats.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Ebisu Station"
@@ -2398,6 +2629,7 @@
     "ebisu-katsusai": {
       "name": "Ebisu Katsusai",
       "description": "Tonkatsu fried in 100% rice bran oil. On 6F of Atre Ebisu.",
+      "body": "The cutlets are fried in 100% rice oil. For the signature tender fillet cutlet set, the restaurant suggests starting with olive oil and rock salt.\n\nThere are 37 table seats and 6 at the counter.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Ebisu Station"
@@ -2405,6 +2637,7 @@
     "kashunan-atre-ebisu": {
       "name": "Kashunan",
       "description": "Japanese restaurant for soba, seasonal dishes and drinks. On 6F of Atre Ebisu.",
+      "body": "In addition to soba, there are dishes of seasonal ingredients and sake.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Ebisu Station"
@@ -2412,6 +2645,7 @@
     "komeraku-atre-ebisu": {
       "name": "Komeraku (Atre Ebisu)",
       "description": "Set meals of creative dashi chazuke, and of regional dishes with regional soups. On 6F of Atre Ebisu.",
+      "body": "There are “ochazuke” sets with creative dashi chazuke and “kyodo” sets pairing regional dishes with regional soups. Both come with handmade side dishes and a sweet.\n\nIt has 36 seats.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:30)",
       "area": "Ebisu Station"
@@ -2419,6 +2653,7 @@
     "mumbai-dining-atre-ebisu": {
       "name": "Mumbai Dining (Atre Ebisu)",
       "description": "Indian restaurant serving curries and traditional mithai sweets. On 6F of Atre Ebisu.",
+      "body": "Along with curry, it makes traditional Indian sweets known as mithai, which can be taken away. Naan and rice are unlimited at lunch, and afternoon tea sets are served from 14:00 to 17:00.\n\nIt has 32 seats.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Ebisu Station"
@@ -2426,6 +2661,7 @@
     "tsubame-grill-atre-ebisu": {
       "name": "Tsubame Grill (Atre Ebisu)",
       "description": "Western-style restaurant known for its hamburg steak topped with beef stew. On 6F of Atre Ebisu.",
+      "body": "Food is prepared without preservatives or artificial seasonings. The signature is the Tsubame-style hamburg steak covered in house-made beef stew.\n\nIt has 88 seats.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Ebisu Station"
@@ -2433,6 +2669,7 @@
     "awkitchen-grill-bar-atre-ebisu": {
       "name": "AWkitchen GRILL&BAR",
       "description": "Italian restaurant known for vegetable-rich pasta and farm bagna cauda from contract growers. On 6F of Atre Ebisu.",
+      "body": "Vegetables come from contract farms across Japan, and the signatures are “pasta for eating vegetables” and farm-style bagna cauda. Lunch includes a vegetable buffet, and evenings offer antipasti and grilled dishes with wine.\n\nChildren’s chairs are available.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order food 21:00, drinks 21:30)",
       "area": "Ebisu Station"
@@ -2440,6 +2677,7 @@
     "tohoko-atre-ebisu": {
       "name": "Chinese Cuisine Toho-Ko (Atre Ebisu)",
       "description": "Chinese restaurant centered on Sichuan and Cantonese dishes, plus medicinal hot pot. On 6F of Atre Ebisu.",
+      "body": "Sichuan and Cantonese dishes are the focus, and there is also a medicinal hot pot made with selected spices.\n\nIt has 88 seats. Children’s chairs are available.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:00)",
       "area": "Ebisu Station"
@@ -2447,6 +2685,7 @@
     "tanto-tanto-osteria-atre-ebisu": {
       "name": "Tanto Tanto Osteria",
       "description": "Sister to an Italian restaurant with over 30 years of history, featuring a four-bread buffet. On 6F of Atre Ebisu.",
+      "body": "A sister of an Italian restaurant with more than 30 years of history. A buffet of four breads is available at lunch and dinner, with pasta, pizza, beef-tongue stew and hamburger steak.\n\nIt has 98 seats. Children’s chairs are available.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order food 21:00, drinks 21:30)",
       "area": "Ebisu Station"
@@ -2454,6 +2693,7 @@
     "ginza-lion-atre-ebisu": {
       "name": "Ginza Lion (Atre Ebisu)",
       "description": "Beer hall with draft beer and Western-style dishes, with roomy sofa seating. On 6F of Atre Ebisu.",
+      "body": "Renovated in 2021 with a roomier layout centred on sofa seating. The mainly Western-style menu covers snacks for draught beer, meals and desserts. Window seats look out over Ebisu.\n\nIt has 120 seats. Children’s chairs are available.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order food 21:15, drinks 21:30)",
       "area": "Ebisu Station"
@@ -2461,6 +2701,7 @@
     "kokappo-ohashi-atre-ebisu": {
       "name": "Kokappo Ohashi (Atre Ebisu)",
       "description": "Japanese restaurant evoking the inns of Kyoto's Ishibe-koji lane. On 6F of Atre Ebisu.",
+      "body": "The interior is modelled on an inn in Ishibe-koji lane in Kyoto’s Gion, and the obanzai dishes are carefully prepared. Semi-private rooms are available.\n\nThere are 36 table seats and 10 at the counter.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order food 21:00, drinks 21:30)",
       "area": "Ebisu Station"
@@ -2468,6 +2709,7 @@
     "sushi-kyotatsu-atre-ebisu": {
       "name": "Sushi Kyotatsu (Atre Ebisu)",
       "description": "Edomae sushi on red-vinegar rice, with wild Japanese bluefin tuna and house-made conger eel. On 6F of Atre Ebisu.",
+      "body": "It uses fish in season bought at Toyosu, including domestic wild bluefin tuna. The rice is seasoned with red vinegar, and Edomae techniques such as kombu curing are applied.\n\nThere are 44 table seats and 14 at the counter.",
       "address": "Atre Ebisu 6F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:30)",
       "area": "Ebisu Station"
@@ -2475,6 +2717,7 @@
     "shake-shack-atre-ebisu": {
       "name": "Shake Shack (Atre Ebisu)",
       "description": "Burger restaurant with hamburgers, hot dogs and freshly made desserts. On 1F of Atre Ebisu West Building.",
+      "body": "As well as burgers there are hot dogs and freshly made desserts.",
       "address": "Atre Ebisu West Building 1F, 1-6-1 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–22:00 (last order 21:30)",
       "area": "Ebisu Station"
@@ -2482,6 +2725,7 @@
     "sarutahiko-coffee-atre-ebisu": {
       "name": "Sarutahiko Coffee (Atre Ebisu)",
       "description": "Specialty coffee shop aiming to make you happy with just one cup. On 1F of Atre Ebisu West Building.",
+      "body": "Its aim is to be “a coffee shop where a single cup makes you happy”. It uses speciality coffee and takes care from roasting to extraction to bring out each bean’s character.",
       "address": "Atre Ebisu West Building 1F, 1-6-1 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "8:00–22:00",
       "area": "Ebisu Station"
@@ -2489,6 +2733,7 @@
     "pariya-atre-ebisu": {
       "name": "PARIYA Delicatessen (Atre Ebisu)",
       "description": "Delicatessen founded in 1996, with deli dishes and lunch boxes to eat in or take out. On 2F of Atre Ebisu West Building.",
+      "body": "PARIYA was founded in 1996. You choose from deli dishes made with spices and herbs, and the Ebisu shop also carries gelato, shortcake and baked sweets.",
       "address": "Atre Ebisu West Building 2F, 1-6-1 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–21:00 (last order food 20:00, drinks 20:30)",
       "area": "Ebisu Station"
@@ -2496,6 +2741,7 @@
     "kimijimaya-atre-ebisu": {
       "name": "Ebisu Kimijimaya",
       "description": "Curated liquor shop with a standing bar, by Yokohama Kimijimaya, founded in 1892. On 4F of Atre Ebisu West Building.",
+      "body": "A shop of Yokohama Kimijimaya, a liquor specialist founded in 1892. Wine, sake and shochu line a space inspired by a sake cellar in Paris. At the standing bar you can drink by the glass with cheese, cured ham or takoyaki.",
       "address": "Atre Ebisu West Building 4F, 1-6-1 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–22:00 (last order food 21:00, drinks 21:30)",
       "area": "Ebisu Station"
@@ -2503,6 +2749,7 @@
     "le-grenier-a-pain-atre-ebisu": {
       "name": "Le Grenier à Pain (Atre Ebisu)",
       "description": "Bakery that won the Paris baguette competition in 2010 and 2015. On 4F of Atre Ebisu West Building.",
+      "body": "Baguettes use 100% French wheat from Viron, and croissants are made with Isigny cultured butter. Traditional French sweets are also sold, and there is a café.",
       "address": "Atre Ebisu West Building 4F, 1-6-1 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–21:00 (last order 21:00)",
       "area": "Ebisu Station"
@@ -2510,6 +2757,7 @@
     "din-tai-fung-atre-ebisu": {
       "name": "Din Tai Fung (Atre Ebisu)",
       "description": "Dim sum restaurant from Taipei, famous for its xiaolongbao. On 7F of Atre Ebisu West Building.",
+      "body": "Founded in Taipei, it was named one of the world’s ten best restaurants by The New York Times in 1993. It also has restaurants in the United States, China, Singapore and elsewhere.",
       "address": "Atre Ebisu West Building 7F, 1-6-1 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–22:00 (last order 21:15)",
       "area": "Ebisu Station"
@@ -2517,6 +2765,7 @@
     "garden-white-atre-ebisu": {
       "name": "Garden White",
       "description": "Restaurant with pasta made in house and California-style vegetable and herb deli dishes. On 8F of Atre Ebisu West Building.",
+      "body": "Its “California Italian” menu features pasta made in-house, deli dishes led by vegetables and herbs, pizza and grills.\n\nChildren’s chairs are available.",
       "address": "Atre Ebisu West Building 8F, 1-6-1 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "Ebisu Station"
@@ -2524,6 +2773,7 @@
     "gelato-pique-cafe-atre-ebisu": {
       "name": "gelato pique cafe creperie (Atre Ebisu)",
       "description": "Crepe shop by the loungewear brand gelato pique, themed on desserts for grown-ups. On 2F of Atre Ebisu West Building.",
+      "body": "The crepes use an original flour mix made entirely from French wheat. The batter is brushed with Échiré butter and cooked crisp outside and chewy inside.",
       "address": "Atre Ebisu West Building 2F, 1-6-1 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–21:00",
       "area": "Ebisu Station"
@@ -2531,6 +2781,7 @@
     "le-bar-a-vin-52-atre-ebisu": {
       "name": "Le Bar à Vin 52 AZABU TOKYO (Atre Ebisu)",
       "description": "Wine bar produced by the supermarket Seijo Ishii. On 4F of Atre Ebisu West Building.",
+      "body": "The “52” in the name stands for the weeks in a year: food and wine to enjoy all year round.",
       "address": "Atre Ebisu West Building 4F, 1-6-1 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Ebisu Station"
@@ -2538,6 +2789,7 @@
     "salon-bake-and-tea-atre-ebisu": {
       "name": "SALON BAKE & TEA (Atre Ebisu)",
       "description": "Salon de thé for seasonal parfaits and afternoon tea. On 3F of Atre Ebisu West Building.",
+      "body": "Parfaits and afternoon tea made with seasonal ingredients, plus creations by the pastry chef, are served in a room with a live kitchen.\n\nIt has 48 seats. Takeaway is available.",
       "address": "Atre Ebisu West Building 3F, 1-6-1 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–20:00 (last order 19:00)",
       "area": "Ebisu Station"
@@ -2545,6 +2797,7 @@
     "the-matcha-tokyo-atre-ebisu": {
       "name": "THE MATCHA TOKYO (Atre Ebisu)",
       "description": "Organic matcha drinks and sweets specialist. On 3F of Atre Ebisu.",
+      "body": "Besides drinks and sweets, it sells tea utensils and gifts.",
       "address": "Atre Ebisu 3F, 1-5-5 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–20:00",
       "area": "Ebisu Station"
@@ -2552,6 +2805,7 @@
     "bacari-atre-ebisu": {
       "name": "Bacara (Atre Ebisu)",
       "description": "Venetian food and natural wine, with more than 30 small plates and deli dishes on the counter. On 4F of Atre Ebisu West Building.",
+      "body": "More than 30 small plates and deli dishes line the counter.\n\nThe restaurant area has 15 tables for up to 34 people and takes reservations; the standing and café areas do not.",
       "address": "Atre Ebisu West Building 4F, 1-6-1 Ebisu-Minami, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00",
       "area": "Ebisu Station"
@@ -2559,6 +2813,7 @@
     "jose-luis-shibuya": {
       "name": "José Luis",
       "description": "First Japanese branch of a Spanish restaurant founded in Madrid in 1957. On 13F of Shibuya Scramble Square.",
+      "body": "Its traditional tortilla and paella are made with Japanese ingredients and techniques.",
       "address": "Shibuya Scramble Square 13F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Directly connected to Shibuya Station"
@@ -2566,6 +2821,7 @@
     "okonomi-tamachan-scramble-square": {
       "name": "Okonomi Tamachan (Shibuya Scramble Square)",
       "description": "Griddle dishes such as the Tamachan Deluxe and grilled offal, plus Korean side dishes. On 13F of Shibuya Scramble Square.",
+      "body": "Exclusive to this branch is “Tamachan de Kakeretto”, an okonomiyaki covered in hot raclette cheese. There is also a “Teppan Horumon Special” with foie gras and truffle. Reservations are taken for dinner only.",
       "address": "Shibuya Scramble Square 13F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Directly connected to Shibuya Station"
@@ -2573,6 +2829,7 @@
     "teppanyaki-10-shibuya": {
       "name": "TEPPANYAKI 10 (Shibuya Scramble Square)",
       "description": "Open-kitchen teppanyaki with both counter and table seating. On 12F of Shibuya Scramble Square.",
+      "body": "Ingredients include Japanese Black beef and spiny lobster shipped from Toyosu Market. Counter guests can watch the cooking on the griddle, while tables are set with candles.",
       "address": "Shibuya Scramble Square 12F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch 11:00–15:30 (last order 14:30), Dinner 17:00–23:00 (last order 21:00)",
       "area": "Directly connected to Shibuya Station"
@@ -2580,6 +2837,7 @@
     "toriya-kou-neo-shibuya": {
       "name": "Toriya Kou NEO",
       "description": "Yakitori made with the restaurant's own-brand Takumi no Daisen chicken. On 12F of Shibuya Scramble Square.",
+      "body": "Skilled grillers prepare creative skewers and side dishes. The interior incorporates art, and pairings with drinks are part of the experience.",
       "address": "Shibuya Scramble Square 12F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch 11:00–15:30 (last order 14:30), Dinner 17:00–23:00 (last order 22:00)",
       "area": "Directly connected to Shibuya Station"
@@ -2587,6 +2845,7 @@
     "sushi-matsue-shibuya": {
       "name": "Sushi Matsue (Shibuya Scramble Square)",
       "description": "Sushi restaurant with over 50 years in Ebisu, focusing on omakase courses that begin with small dishes. On 12F of Shibuya Scramble Square.",
+      "body": "Fish comes from Toyosu and from markets in Hokkaido and Kyushu, and the sake, shochu and wine are chosen to match the sushi.\n\nReservations are for dinner only. Semi-private rooms are available for an extra charge.",
       "address": "Shibuya Scramble Square 12F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch 11:00–15:00 (last order 14:30), Dinner 17:00–23:00 (last order 21:30)",
       "area": "Directly connected to Shibuya Station"
@@ -2594,6 +2853,7 @@
     "tempura-tentora-shibuya": {
       "name": "Tempura Tentora (Shibuya Scramble Square)",
       "description": "Bar-style tempura spot pairing freshly fried tempura with champagne. On 13F of Shibuya Scramble Square.",
+      "body": "Sashimi-grade seafood and seasonal ingredients are fried to order, and there are original variations on tempura.",
       "address": "Shibuya Scramble Square 13F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Directly connected to Shibuya Station"
@@ -2601,6 +2861,7 @@
     "crisp-salad-works-scramble-square": {
       "name": "CRISP SALAD WORKS (Shibuya Scramble Square)",
       "description": "Custom salad shop with about 30 toppings. On 2F of Shibuya Scramble Square.",
+      "body": "Salads are chopped to the size you like and tossed with dressing. Order and pay in advance with the app to pick up without queuing.",
       "address": "Shibuya Scramble Square 2F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–22:00",
       "area": "Directly connected to Shibuya Station"
@@ -2608,6 +2869,7 @@
     "paradise-lounge-shibuya": {
       "name": "Paradise Lounge",
       "description": "Music bar above Shibuya, designed by Tom Dixon's team with music selected by Tomoyuki Tanaka (FPM). On 45F of Shibuya Scramble Square.",
+      "body": "The food was devised by Zaiyu Hasegawa on the theme of “fry”, with modern takes on hot dogs and fries. Soft-serve ice cream is also available.",
       "address": "Shibuya Scramble Square 45F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–22:30 (last order 22:00)",
       "area": "Directly connected to Shibuya Station"
@@ -2615,6 +2877,7 @@
     "hanwarai-shibuya": {
       "name": "Hanwarai",
       "description": "First shopping-complex branch of the Jingumae soba restaurant Tamawarai, also offering vegetarian soba. On 12F of Shibuya Scramble Square.",
+      "body": "The interior was designed by architect Kengo Kuma, with earthen walls by plasterer Syuhei Hasado, to feel like a house in a back alley.\n\nClosed on Mondays.",
       "address": "Shibuya Scramble Square 12F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch 11:00–15:30 (last order 14:30), Dinner 17:00–21:00 (last order 20:00), closed Mon",
       "area": "Directly connected to Shibuya Station"
@@ -2622,6 +2885,7 @@
     "din-tai-fung-scramble-square": {
       "name": "Din Tai Fung (Shibuya Scramble Square)",
       "description": "Taipei-based dim sum restaurant famous for its xiaolongbao. On 13F of Shibuya Scramble Square.",
+      "body": "In 1993 The New York Times named it one of the world’s ten best restaurants. The aim is to serve the same flavour as the Taipei main restaurant.",
       "address": "Shibuya Scramble Square 13F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Directly connected to Shibuya Station"
@@ -2629,6 +2893,7 @@
     "shabu-shabu-tsukada-shibuya": {
       "name": "Shabu-Shabu Tsukada (Shibuya Scramble Square)",
       "description": "Individual-pot shabu-shabu with Japanese black beef and seasonal domestic vegetables. On 12F of Shibuya Scramble Square.",
+      "body": "The restaurant was designed by creative director Kashiwa Sato so that each guest can focus on their own pot.",
       "address": "Shibuya Scramble Square 12F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch 11:00–15:00 (last order 14:30), Dinner 17:00–23:00 (last order 22:00)",
       "area": "Directly connected to Shibuya Station"
@@ -2636,6 +2901,7 @@
     "ocha-room-ashita-itoen": {
       "name": "ocha room ashita ITOEN",
       "description": "Cafe by tea company Ito En, with tea drinks, sweets and warabi mochi made on site. On 10F of Shibuya Scramble Square.",
+      "body": "From rare teas served in the traditional way to matcha in new styles, drinks come in a variety of tea ware. Only some items are available to take away.",
       "address": "Shibuya Scramble Square 10F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–21:00",
       "area": "Directly connected to Shibuya Station"
@@ -2643,6 +2909,7 @@
     "smith-teamaker-shibuya": {
       "name": "SMITH TEAMAKER SHIBUYA TASTING ROOM",
       "description": "Shop and cafe where you can taste Smith Teamaker's black, green and herbal teas. On 4F of Shibuya Scramble Square.",
+      "body": "The shop sells the products and hosts workshops, while the 35-seat café serves tea and food.",
       "address": "Shibuya Scramble Square 4F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–21:00",
       "area": "Directly connected to Shibuya Station"
@@ -2650,6 +2917,7 @@
     "arizuki-scramble-square": {
       "name": "Arizuki (Shibuya Scramble Square)",
       "description": "Motsunabe restaurant that opened in Ebisu in 2003, with six flavors including miso. On 13F of Shibuya Scramble Square.",
+      "body": "The motsunabe uses small intestine from domestic beef, with spicy and sukiyaki-style versions too. At lunch, solo diners can have it at the counter. There are also branches overseas.",
       "address": "Shibuya Scramble Square 13F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Directly connected to Shibuya Station"
@@ -2657,6 +2925,7 @@
     "kagurazaka-saryo-scramble-square": {
       "name": "Kagurazaka Saryo (Shibuya Scramble Square)",
       "description": "Japanese-style cafe by the Kagurazaka townhouse cafe, with windows overlooking Shibuya. On 14F of Shibuya Scramble Square.",
+      "body": "From Kagurazaka Saryo, tucked away in the back streets of Kagurazaka, it serves Japanese sweets and drinks.",
       "address": "Shibuya Scramble Square 14F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–23:00",
       "area": "Directly connected to Shibuya Station"
@@ -2664,6 +2933,7 @@
     "awkitchen-figlia-shibuya": {
       "name": "PASTA HOUSE AWkitchen figlia (Shibuya Scramble Square)",
       "description": "Pasta house serving fresh pasta with vegetables from growers around Japan. On 13F of Shibuya Scramble Square.",
+      "body": "Part of the AWkitchen group, known for vegetables and pasta, which has long explored combinations of the two.",
       "address": "Shibuya Scramble Square 13F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Directly connected to Shibuya Station"
@@ -2671,6 +2941,7 @@
     "la-coquina-cerveceria-shibuya": {
       "name": "La Coquina cervecería (Shibuya Scramble Square)",
       "description": "Casual Spanish restaurant with seasonal shellfish, steamed or grilled. On 13F of Shibuya Scramble Square.",
+      "body": "Paella and soup make the most of the flavour of shellfish. It works as a bar as well as for a meal.",
       "address": "Shibuya Scramble Square 13F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:30)",
       "area": "Directly connected to Shibuya Station"
@@ -2678,6 +2949,7 @@
     "kushinobo-scramble-square": {
       "name": "Kushinobo (Shibuya Scramble Square)",
       "description": "Kushikatsu specialist founded in 1950, frying classic and creative skewers. On 12F of Shibuya Scramble Square.",
+      "body": "Seasonal ingredients are coated in custom-made breadcrumbs and fried in an original blend of oils. They come with house-made Kushinobo sauce, sesame-mustard sauce and sesame rock salt.",
       "address": "Shibuya Scramble Square 12F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch 11:00–15:00 (last order 14:30), Dinner 17:00–23:00 (last order 22:00)",
       "area": "Directly connected to Shibuya Station"
@@ -2685,6 +2957,7 @@
     "rokumei-coffee-shibuya": {
       "name": "ROKUMEI COFFEE CO. (Shibuya Scramble Square)",
       "description": "Specialty coffee roaster from Nara. On 2F of Shibuya Scramble Square.",
+      "body": "Choose from coffees of differing character; drip bags and gifts are also sold. Until 10:00 it is takeaway only.",
       "address": "Shibuya Scramble Square 2F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 8:00–21:00, Sat, Sun & holidays 9:00–21:00",
       "area": "Directly connected to Shibuya Station"
@@ -2692,6 +2965,7 @@
     "annas-by-landtmann-shibuya": {
       "name": "ANNA'S by Landtmann",
       "description": "Cafe supervised by Vienna's Café Landtmann, founded in 1873. On 6F of Shibuya Scramble Square.",
+      "body": "The concept is “beauty from within”, with smoothies and other drinks made from seasonal fruit, herbs and vegetables. Coffee and sweets from the Vienna café are also served.\n\nIt has 30 seats.",
       "address": "Shibuya Scramble Square 6F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–21:00",
       "area": "Directly connected to Shibuya Station"
@@ -2699,6 +2973,7 @@
     "between-yomogi-stand-shibuya": {
       "name": "BETWEEN by THE YOMOGI STAND",
       "description": "Stand serving drinks made with fermented yomogi grown in Aso, Kumamoto. On 7F of Shibuya Scramble Square.",
+      "body": "Drinks use “Hakko Yomogi”, fermented mugwort from natural cultivation, and are caffeine-free.",
       "address": "Shibuya Scramble Square 7F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–20:00",
       "area": "Directly connected to Shibuya Station"
@@ -2706,6 +2981,7 @@
     "moheji-scramble-square": {
       "name": "MOHEJI (Shibuya Scramble Square)",
       "description": "Monja restaurant by Tsukishima Monja Moheji, with French touches. On 12F of Shibuya Scramble Square.",
+      "body": "Seafood is selected by a Toyosu seafood wholesaler founded in 1871. Both traditional Tsukishima-style monja and evolved versions by a French chef are served.",
       "address": "Shibuya Scramble Square 12F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Directly connected to Shibuya Station"
@@ -2713,6 +2989,7 @@
     "alain-ducasse-chocolat-shibuya": {
       "name": "Alain Ducasse Chocolat Paris (Shibuya Scramble Square)",
       "description": "Chocolate and biscuit shop by chef Alain Ducasse, with a cafe. On 1F of Shibuya Scramble Square.",
+      "body": "The chocolate is made by traditional methods from cacao beans selected around the world. Everything is handmade at dedicated workshops in Paris and Tokyo.",
       "address": "Shibuya Scramble Square 1F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–21:00 (last order 20:30)",
       "area": "Directly connected to Shibuya Station"
@@ -2720,6 +2997,7 @@
     "tsurutontan-scramble-square": {
       "name": "TsuruTonTan UDON NOODLE Brasserie (Shibuya Scramble Square)",
       "description": "Udon specialist with springy noodles, Japanese dishes and drinks. On 13F of Shibuya Scramble Square.",
+      "body": "The branch is called Tsurutontan Udon Noodle Brasserie. It is open all day, and private rooms are available for parties.",
       "address": "Shibuya Scramble Square 13F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–23:00 (last order 22:00)",
       "area": "Directly connected to Shibuya Station"
@@ -2727,6 +3005,7 @@
     "real-drip-coffee-no12-shibuya": {
       "name": "REAL DRIP COFFEE No.12 by Ueshima Coffee",
       "description": "Cafe drawing on Ueshima Coffee's expertise. On 5F of Shibuya Scramble Square.",
+      "body": "In addition to drip coffee there are seasonal drinks and food made with house-made coffee oil.",
       "address": "Shibuya Scramble Square 5F, 2-24-12 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "10:00–21:00",
       "area": "Directly connected to Shibuya Station"
@@ -2734,20 +3013,25 @@
     "ivy-place": {
       "name": "IVY PLACE",
       "description": "Restaurant at Daikanyama T-SITE, open from breakfast through dinner.",
+      "body": "It serves breakfast from 8:00 and stays open for dinner until 23:00.\n\nPets are welcome at some terrace seats. High chairs and children’s tableware are provided, and guests with preschool children are seated in the café area or private room.",
       "address": "16-15 Sarugakucho, Shibuya-ku, Tokyo",
+      "access": "6 min walk from the main exit of Daikanyama Station (Tokyu Toyoko Line)",
       "opening_hours": "Breakfast 8:00–11:30 (last order 10:45), Lunch 11:30–16:00 (last order 15:00), Dinner weekdays 18:00–23:00 (last order 22:00), Sat, Sun & holidays 17:30–23:00 (last order 22:00)",
       "area": "Daikanyama / Kyu-Yamate-dori"
     },
     "smokehouse-harajuku": {
       "name": "SMOKEHOUSE",
       "description": "Smoked-food restaurant on the second floor along Cat Street.",
+      "body": "The idea was to put the company’s own craft beer centre stage and pair it with American barbecue. Craft spirits are also served. All seats are non-smoking.",
       "address": "2F, 5-17-13 Jingumae, Shibuya-ku, Tokyo",
+      "access": "5 min walk from Exit 7 of Meiji-jingumae Station (Tokyo Metro)",
       "opening_hours": "11:30–22:00 (last order 21:00)",
       "area": "Harajuku / Cat Street"
     },
     "hikiniku-to-come-shibuya": {
       "name": "Hikiniku to Come Shibuya",
       "description": "Specialist in freshly ground, freshly grilled hamburg steak with just-cooked rice; guests sign up online for a slot.",
+      "body": "Online sign-up opens at midnight on the 1st of each month for dates through the end of the following month, and same-day sign-up closes at 11:00. A limited number of paid tickets lets visitors from afar secure a slot in advance.\n\nThere is no waiting area inside, so you wait on the stairs or nearby at your chosen time. Groups are seated once everyone has arrived.",
       "address": "Shiizu Building 3F, 2-28-1 Dogenzaka, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–15:00, 17:00–21:00, closed Wed",
       "area": "Shibuya / Dogenzaka"
@@ -2755,6 +3039,7 @@
     "caffe-michelangelo-daikanyama": {
       "name": "Caffè Michelangelo",
       "description": "Daikanyama cafe run by Hiramatsu, with indoor and terrace seating beneath a 300-year-old zelkova.",
+      "body": "Italian dishes made by the chef, from antipasti and pasta to fish, meat and dolci, are served throughout the day. In addition to indoor and terrace seating there is a courtyard. It adjoins Ristorante ASO and was renovated in 2023.",
       "address": "29-3 Sarugakucho, Shibuya-ku, Tokyo",
       "opening_hours": "Weekdays 11:00–22:00 (last order 21:15), Sat, Sun & holidays 10:30–22:00 (last order 21:15), closed Wed",
       "area": "Daikanyama / Kyu-Yamate-dori"
@@ -2762,27 +3047,34 @@
     "fuunji-shinjuku-honten": {
       "name": "Fuunji Shinjuku Honten",
       "description": "Ramen and tsukemen shop in Yoyogi 2-chome with 15 counter seats, closing when the soup runs out.",
+      "body": "Whole domestic chicken, chicken bones, kombu, bonito flakes and dried round herring are simmered for eight hours into a creamy broth, then strained and rested for a day. The medium-thick straight noodles are custom-made from domestic wheat.",
       "address": "Hokuto Daiichi Building 1F, 2-14-3 Yoyogi, Shibuya-ku, Tokyo",
+      "access": "1 min walk from Exit 6 of Shinjuku Station (Toei Shinjuku and Oedo lines); 5 min from the South Exit of JR Shinjuku Station",
       "opening_hours": "11:00–15:00, 17:00–21:00 (closes when soup runs out), open daily",
       "area": "Yoyogi / Shinjuku Station South"
     },
     "udon-shin-yoyogi": {
       "name": "Udon Shin",
       "description": "Udon shop in Yoyogi 2-chome, within walking distance of the south side of Shinjuku Station.",
+      "body": "The noodles seek a balance between firmness and stretch. Nothing is cut or boiled ahead of time: each bowl is freshly rolled, cut and cooked, so it may take 10 to 15 minutes after ordering.",
       "address": "Soma Building 1F, 2-20-16 Yoyogi, Shibuya-ku, Tokyo",
+      "access": "2 min walk from Exit 6 of Shinjuku Station (Toei Shinjuku, Keio New and Oedo lines); 6 min from the New South Exit of JR Shinjuku Station; 5 min from Minami-Shinjuku Station (Odakyu Line)",
       "opening_hours": "11:00–22:00 (last order 22:00)",
       "area": "Yoyogi / Shinjuku Station South"
     },
     "reikyo-tomigaya": {
       "name": "Taiwanese Restaurant Reikyo (Tomigaya)",
       "description": "Taiwanese restaurant five minutes on foot from Yoyogi-koen and Yoyogi-Hachiman stations.",
+      "body": "A branch of Reikyo, a Taiwanese restaurant founded in 1955 and known for its pork sausages made with an original seasoning. It closes between lunch and dinner every day.",
       "address": "House Ikeda 1F, 1-14-18 Tomigaya, Shibuya-ku, Tokyo",
+      "access": "5 min walk from Exit 1 of Yoyogi-koen Station (Tokyo Metro Chiyoda Line) or the South Exit of Yoyogi-Hachiman Station (Odakyu Line)",
       "opening_hours": "Tue–Fri 11:30–14:00, 17:00–23:20 (last order food 22:30, drinks 22:50), Sat, Sun & holidays 12:00–14:40, 17:00–22:20, closed Mon",
       "area": "Tomigaya / Yoyogi Park"
     },
     "camelback-tomigaya": {
       "name": "CAMELBACK sandwich&espresso",
       "description": "Sandwich and espresso shop in Kamiyamacho, the flagship of CAMELBACK TOKYO.",
+      "body": "It is known for sandwiches by a chef who trained in sushi and espresso by its barista. The popular “sushi chef’s egg sandwich” puts a dashi-rich rolled omelette in a soft roll.",
       "address": "42-2 Kamiyamacho, Shibuya-ku, Tokyo",
       "opening_hours": "8:00–18:00",
       "area": "Kamiyamacho / Oku-Shibuya"
@@ -2790,6 +3082,7 @@
     "biocafe-shibuya": {
       "name": "BiOcafe",
       "description": "Organic cafe-restaurant using vegetables grown without pesticides or chemical fertilizer, with vegan and gluten-free options.",
+      "body": "It uses vegetables grown specially for it by farmers in gluten-free burgers, macrobiotic sweets and superfood dishes. The organic wines are bought directly in Italy by the owner.",
       "address": "Patio I 1F, 16-14 Udagawacho, Shibuya-ku, Tokyo",
       "opening_hours": "Lunch 11:00–16:00 (last order 15:30), Cafe 15:30–18:00, Dinner 18:00–23:00 (last order food 22:00, drinks 22:30)",
       "area": "Shibuya / Udagawacho"
@@ -2797,6 +3090,7 @@
     "pain-to-espresso-to-omotesando": {
       "name": "Bread, Espresso &",
       "description": "Bakery cafe on a back street near Omotesando, part of the Bread, Espresso & group.",
+      "body": "Run directly by the company, it opens at 8:00 in the morning, with different menus for weekdays and for weekends and holidays.",
       "address": "3-4-9 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "8:00–19:00 (last order 18:30), irregular holidays",
       "area": "Omotesando / Jingumae"
@@ -2804,6 +3098,7 @@
     "crepe-to-espresso-to-jingumae": {
       "name": "Crepe, Espresso &",
       "description": "Crepe shop from the Bread, Espresso & group.",
+      "body": "The signature is its crisp golden crepe, toasty outside and chewy inside. Rather than piling on cream and fruit, it aims for simple flavours.",
       "address": "4-13-20 Jingumae, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–18:00, irregular holidays",
       "area": "Omotesando / Jingumae"
@@ -2811,6 +3106,7 @@
     "crepe-to-espresso-to-reiwa": {
       "name": "Crepe, Espresso & Reiwa",
       "description": "The Shibuya 1-chome shop of Crepe, Espresso &.",
+      "body": "The full name is Crepe to Espresso to –Reiwa–. It is in the Hulic Shibuya Mitake-dori Building and has no fixed closing days.",
       "address": "Hulic Shibuya Mitake-dori Building, 1-11-1 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": "11:00–18:00, irregular holidays",
       "area": "Shibuya / Miyamasuzaka"
@@ -2818,6 +3114,7 @@
     "streamer-coffee-shibuya": {
       "name": "STREAMER COFFEE COMPANY Shibuya",
       "description": "The first shop and flagship of STREAMER COFFEE COMPANY, established in 2010.",
+      "body": "Its motto is “All roads lead to Shibuya”. Two espresso machines are in use, a Black Eagle and a Slayer, and there are drip coffee and cold brew as well.",
       "address": "1-20-28 Shibuya, Shibuya-ku, Tokyo",
       "opening_hours": null,
       "area": "Shibuya / Miyashita Park area"
@@ -2825,14 +3122,18 @@
     "legato-shibuya": {
       "name": "Cafe Legato",
       "description": "Restaurant on the 15th floor at the top of Dogenzaka, with views over Shibuya, 220 seats and seasonal afternoon tea.",
+      "body": "An Italian restaurant for lunch, afternoon tea and dinner. Seating includes the floor in front of the open kitchen, window seats and a bar lounge, plus three private rooms. Minimum charges apply in the evening, depending on the area.",
       "address": "E-Space Tower 15F, 3-6 Maruyamacho, Shibuya-ku, Tokyo",
+      "access": "Nearest stations: JR Shibuya and Shinsen (Keio Inokashira Line)",
       "opening_hours": null,
       "area": "Shibuya / Maruyamacho"
     },
     "tableaux-daikanyama": {
       "name": "TABLEAUX",
       "description": "Dinner restaurant in Daikanyama run by Global-Dining.",
+      "body": "Next door is the Tableaux Lounge, where you can follow dinner with live music, cocktails, vintage wines, whisky and cigars.\n\nThere are 150 seats, including one private room. Payment is cashless only.",
       "address": "11-6 Sarugakucho, Shibuya-ku, Tokyo",
+      "access": "Nearest station: Daikanyama (Tokyu Toyoko Line)",
       "opening_hours": "17:30–23:30 (last order food 22:30, drinks 23:00), open daily",
       "area": "Daikanyama"
     },

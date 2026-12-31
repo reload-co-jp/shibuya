@@ -192,7 +192,13 @@ describe("data", () => {
       for (const locale of ["en", "zh"] as const) {
         const localized = localizePlace(place, locale)
         expect(localized.body, `${locale} ${place.id}`).not.toBe(place.body)
-        expect(localized.access, `${locale} ${place.id}`).not.toBe(place.access)
+        if (place.access) {
+          expect(localized.access, `${locale} ${place.id}`).not.toBe(
+            place.access
+          )
+        } else {
+          expect(localized.access, `${locale} ${place.id}`).toBeUndefined()
+        }
       }
     }
   })

@@ -2789,6 +2789,328 @@
       "address": "东京都涩谷区猿乐町11-6",
       "opening_hours": "17:30〜23:30（最后点餐 餐食22:30，饮品23:00），全年无休",
       "area": "代官山"
+    },
+    "shoto-museum": {
+      "name": "涩谷区立松涛美术馆",
+      "description": "位于松涛住宅区的涩谷区立美术馆。除特别展外，还举办公募展和沙龙展。",
+      "address": "东京都涩谷区松涛2-14-14",
+      "opening_hours": "特别展 10:00〜18:00，公募展・沙龙展 9:00〜17:00；周一（逢节假日开馆）、节假日次日、换展期间、12月29日〜1月3日休馆",
+      "area": "涩谷・松涛"
+    },
+    "ota-memorial-museum": {
+      "name": "太田纪念美术馆",
+      "description": "位于原宿的浮世绘专门美术馆。以第五代太田清藏收集的约12,000件藏品为核心，通过企划展介绍肉笔画与版画。",
+      "address": "东京都涩谷区神宫前1-10-10",
+      "opening_hours": "10:30〜17:30（最终入馆 17:00），休馆日请查看官方日历",
+      "area": "原宿"
+    },
+    "toguri-museum": {
+      "name": "户栗美术馆",
+      "description": "1987年在松涛的锅岛家宅邸旧址开馆的陶瓷专门美术馆。收藏伊万里烧、锅岛烧以及中国、朝鲜半岛的陶瓷，每年举办四次企划展。",
+      "address": "东京都涩谷区松涛1-11-3",
+      "opening_hours": "10:00〜17:00（周五・周六至20:00，闭馆前30分钟停止入馆），周一・周二休馆（逢节假日开馆），换展期间及年末年初休馆",
+      "area": "涩谷・松涛"
+    },
+    "watarium": {
+      "name": "WATARI-UM美术馆",
+      "description": "1990年9月开馆的私立现代美术馆。由瑞士建筑师马里奥・博塔设计，花岗岩与混凝土相间的条纹外墙十分醒目。",
+      "address": "东京都涩谷区神宫前3-7-6",
+      "opening_hours": null,
+      "area": "原宿"
+    },
+    "yamatane-museum": {
+      "name": "山种美术馆",
+      "description": "1966年作为日本首座日本画专门美术馆开馆，2009年迁至广尾。以近现代日本画为中心，收藏约1,800件作品，其中包括6件重要文化财。",
+      "address": "东京都涩谷区广尾3-12-36",
+      "opening_hours": null,
+      "area": "惠比寿・广尾"
+    },
+    "kokugakuin-museum": {
+      "name": "国学院大学博物馆",
+      "description": "通过考古与神道展览介绍日本文化和历史的大学博物馆，免费入馆。因馆内修缮工程，预计休馆至2027年4月下旬。",
+      "address": "东京都涩谷区东4-10-28 国学院大学涩谷校区内",
+      "opening_hours": "长期休馆中（2026年11月30日起，预计2027年4月下旬重新开放）。平时 10:00〜18:00（最终入馆 17:30），不定期休馆",
+      "area": "涩谷・东"
+    },
+    "bunka-costume-museum": {
+      "name": "文化学园服饰博物馆",
+      "description": "距新宿站南口步行约7分钟的服饰专门博物馆。收藏日本、欧洲、亚洲等地的服装与染织品，并通过企划展公开展出。",
+      "address": "东京都涩谷区代代木3-22-7 新宿文化Quint大厦1楼",
+      "opening_hours": "周一〜周五 10:00〜16:30，周六 10:00〜15:00（闭馆前30分钟停止入馆），周日・节假日・年末年初・暑假・6月23日・换展期间休馆",
+      "area": "代代木"
+    },
+    "meiji-jingu-museum": {
+      "name": "明治神宫博物馆",
+      "description": "保存并展示明治天皇与昭宪皇太后相关物品的设施。由隈研吾设计，2019年10月开馆，距原宿站步行约5分钟。",
+      "address": "东京都涩谷区代代木神园町1-1",
+      "opening_hours": "10:00〜16:30（闭馆前30分钟停止入馆），周四休馆（逢节假日开馆），换展期间休馆",
+      "area": "原宿"
+    },
+    "yoyogi-hachimangu": {
+      "name": "代代木八幡宫",
+      "description": "相传创建于建历2年（1212年）、供奉应神天皇的神社，以消灾开运闻名。距代代木八幡站、代代木公园站步行约5分钟。",
+      "address": "东京都涩谷区代代木5-1-1",
+      "opening_hours": null,
+      "area": "代代木"
+    },
+    "togo-jinja": {
+      "name": "东乡神社",
+      "description": "位于原宿、供奉东乡平八郎的神社。作为胜利与至诚之神，吸引人们前来祈求比赛、考试顺利和良缘。",
+      "address": "东京都涩谷区神宫前1-5-3",
+      "opening_hours": "4〜10月 6:00〜17:00，11〜3月 6:30〜17:00（1月1日 0:00开门，1月1〜3日 18:00关门）",
+      "area": "原宿"
+    },
+    "hatonomori-hachiman": {
+      "name": "鸠森八幡神社",
+      "description": "位于千驮谷、供奉应神天皇与神功皇后的八幡神社。境内设有富士冢、能乐殿和将棋堂。",
+      "address": "东京都涩谷区千驮谷1-1-24",
+      "opening_hours": "全天可参拜，受理时间 9:00〜17:00（全年无休）",
+      "area": "千驮谷"
+    },
+    "nabeshima-shoto-park": {
+      "name": "锅岛松涛公园",
+      "description": "位于松涛、拥有涌泉池和水车的区立公园。原为锅岛家开设的茶园旧址，樱花季节有许多人前来赏花。",
+      "address": "东京都涩谷区松涛2-10-7",
+      "opening_hours": null,
+      "area": "涩谷・松涛"
+    },
+    "kitaya-park": {
+      "name": "涩谷区立北谷公园",
+      "description": "位于神南的区立公园。作为涩谷区首个Park-PFI项目于2021年4月翻新，并设有咖啡馆，广场上会举办音乐活动和市集。",
+      "address": "东京都涩谷区神南1-7-3",
+      "opening_hours": null,
+      "area": "涩谷・神南"
+    },
+    "tokyu-theatre-orb": {
+      "name": "东急Theatre Orb",
+      "description": "位于涩谷Hikarie 11楼的剧场，以音乐剧为主，也上演海外引进剧目。从门厅可眺望涩谷街景。",
+      "address": "东京都涩谷区涩谷2-21-1 涩谷Hikarie 11楼",
+      "opening_hours": null,
+      "area": "涩谷站东口"
+    },
+    "new-national-theatre": {
+      "name": "新国立剧场",
+      "description": "上演歌剧、芭蕾、舞蹈和戏剧的国立剧场。设有歌剧宫、中剧场和小剧场，与初台站直接相连。",
+      "address": "东京都涩谷区本町1-1-1",
+      "opening_hours": null,
+      "area": "初台"
+    },
+    "national-noh-theatre": {
+      "name": "国立能乐堂",
+      "description": "位于千驮谷的能乐专门国立剧场，上演能与狂言。",
+      "address": "东京都涩谷区千驮谷4-18-1",
+      "opening_hours": null,
+      "area": "千驮谷"
+    },
+    "le-cinema-shibuya-miyashita": {
+      "name": "Bunkamura Le Cinéma 涩谷宫下",
+      "description": "位于涩谷东映Plaza内的电影院。因Bunkamura改建，“Le Cinéma”迁址并于2023年6月开业。影厅设在7楼和9楼，售票处在1楼。",
+      "address": "东京都涩谷区涩谷1-24-12 涩谷东映Plaza 7楼・9楼",
+      "opening_hours": "10:00开馆（结束时间视放映安排而定）",
+      "area": "涩谷"
+    },
+    "eurospace": {
+      "name": "EUROSPACE",
+      "description": "位于圆山町文化设施“KINOHAUS”3楼的艺术影院，2楼设有现场演出厅“EUROLIVE”。",
+      "address": "东京都涩谷区圆山町1-5 KINOHAUS 3楼",
+      "opening_hours": null,
+      "area": "涩谷・圆山町"
+    },
+    "image-forum": {
+      "name": "Theatre Image Forum",
+      "description": "位于宫益坂上方、青山通附近的艺术影院，放映国内外纪录片、艺术电影以及导演专题。",
+      "address": "东京都涩谷区涩谷2-10-2",
+      "opening_hours": null,
+      "area": "涩谷"
+    },
+    "human-trust-cinema-shibuya": {
+      "name": "Human Trust Cinema涩谷",
+      "description": "位于明治通沿线cocoti大厦7・8楼的Theatres Cinema Group影院，距涩谷站步行约7分钟。",
+      "address": "东京都涩谷区涩谷1-23-16 cocoti大厦7・8楼",
+      "opening_hours": null,
+      "area": "涩谷"
+    },
+    "www-shibuya": {
+      "name": "涩谷WWW / WWW X",
+      "description": "位于西班牙坂Rise大厦的Live House。利用原电影院阶梯式地面的“WWW”于2010年开业，楼上的“WWW X”于2016年开业。",
+      "address": "东京都涩谷区宇田川町13-17 Rise大厦",
+      "opening_hours": null,
+      "area": "涩谷・宇田川町"
+    },
+    "spotify-o-west": {
+      "name": "Spotify O-WEST",
+      "description": "位于圆山町的Live House。街对面是O-EAST和O-Crest，同一栋楼内有O-nest，也会作为多会场巡回活动的场地。",
+      "address": "东京都涩谷区圆山町2-3 2楼",
+      "opening_hours": null,
+      "area": "涩谷・圆山町"
+    },
+    "liquidroom": {
+      "name": "LIQUIDROOM",
+      "description": "距惠比寿站步行约3分钟的Live House。举办各种类型的演出和俱乐部活动，并设有画廊和咖啡馆。",
+      "address": "东京都涩谷区东3-16-6",
+      "opening_hours": null,
+      "area": "惠比寿"
+    },
+    "veats-shibuya": {
+      "name": "Veats Shibuya",
+      "description": "位于宇田川町地下的演出与咖啡空间，最多可容纳600人，举办专场演出和艺人活动。",
+      "address": "东京都涩谷区宇田川町33-1 Grand Tokyo涩谷大厦B1・B2",
+      "opening_hours": null,
+      "area": "涩谷・宇田川町"
+    },
+    "shibuya-scramble-square": {
+      "name": "涩谷Scramble Square",
+      "description": "位于涩谷站正上方并与车站直连的47层综合设施，2019年11月开业。内有商店与餐厅、共创设施“SHIBUYA QWS”和观景设施“SHIBUYA SKY”。",
+      "address": "东京都涩谷区涩谷2-24-12",
+      "opening_hours": "商店 10:00〜21:00（餐厅等部分店铺不同）",
+      "area": "涩谷站"
+    },
+    "tokyu-plaza-shibuya": {
+      "name": "东急Plaza涩谷",
+      "description": "位于涩谷站西口“涩谷Fukuras”内的商业设施，除商店和餐厅外，屋顶还设有“SHIBU NIWA”。",
+      "address": "东京都涩谷区道玄坂1-2-3 涩谷Fukuras内",
+      "opening_hours": null,
+      "area": "涩谷站西口"
+    },
+    "shibuya-mark-city": {
+      "name": "涩谷Mark City",
+      "description": "与京王井之头线涩谷站直接相连的综合设施。以4楼的餐饮街为中心，汇集餐厅和商店，并设有酒店和高速巴士乘车处。",
+      "address": "东京都涩谷区道玄坂1-12-1",
+      "opening_hours": null,
+      "area": "涩谷・道玄坂"
+    },
+    "shibuya-owada": {
+      "name": "涩谷区文化综合中心大和田",
+      "description": "2010年11月开馆的区立综合文化设施，内有樱花厅、传承厅、天象馆、体验型科学馆“Hachilab”、图书馆和画廊。",
+      "address": "东京都涩谷区樱丘町23-21",
+      "opening_hours": null,
+      "area": "涩谷・樱丘"
+    },
+    "cosmo-planetarium-shibuya": {
+      "name": "Cosmo天象馆涩谷",
+      "description": "位于涩谷区文化综合中心大和田12楼的天象馆。除常规放映外，还会配合流星雨等举办特别放映。",
+      "address": "东京都涩谷区樱丘町23-21 涩谷区文化综合中心大和田12楼",
+      "opening_hours": "周二〜周五 12:00〜20:00，周六日・节假日 10:00〜20:00，周一（逢节假日则顺延至其后的工作日）及年末年初休馆",
+      "area": "涩谷・樱丘"
+    },
+    "hillside-terrace": {
+      "name": "代官山Hillside Terrace",
+      "description": "位于旧山手通沿线、由槙文彦设计的综合设施。汇集商店、咖啡馆和画廊，也举办展览、讲座和音乐会。",
+      "address": "东京都涩谷区猿乐町18-8",
+      "opening_hours": null,
+      "area": "代官山"
+    },
+    "forestgate-daikanyama": {
+      "name": "Forestgate代官山",
+      "description": "距代官山站步行约1分钟的综合设施，由MAIN栋和TENOHA栋组成，设有商店和餐厅。",
+      "address": "东京都涩谷区代官山町20-23",
+      "opening_hours": null,
+      "area": "代官山"
+    },
+    "gyre-omotesando": {
+      "name": "GYRE",
+      "description": "位于表参道的商业设施。楼层如漩涡般错落叠加的建筑由荷兰建筑师团队MVRDV设计。除商店和餐厅外，还举办艺术展览。",
+      "address": "东京都涩谷区神宫前5-10-1",
+      "opening_hours": "商店 11:00〜20:00，餐厅 11:00〜24:00（因店铺而异），不定期休息",
+      "area": "表参道"
+    },
+    "shibuya-cast": {
+      "name": "涩谷CAST",
+      "description": "位于明治通沿线的综合设施。在“Garden”广场和多功能空间举办灯饰、市集、展览等活动。",
+      "address": "东京都涩谷区涩谷1-23-21",
+      "opening_hours": null,
+      "area": "涩谷"
+    },
+    "yoyogi-national-gymnasium": {
+      "name": "国立代代木竞技场",
+      "description": "为1964年东京奥运会建造的竞技场。由丹下健三设计的第一、第二体育馆举办体育赛事和演唱会。",
+      "address": "东京都涩谷区神南2-1-1",
+      "opening_hours": null,
+      "area": "原宿"
+    },
+    "tokyo-metropolitan-gymnasium": {
+      "name": "东京体育馆",
+      "description": "位于千驮谷站前的都立体育馆。主馆举办赛事和活动，室内泳池和健身房也对个人开放。",
+      "address": "东京都涩谷区千驮谷1-17-1",
+      "opening_hours": "个人使用设施 平日 9:00〜23:00，周六 9:00〜22:00，周日・节假日 9:00〜21:00（结束前1小时停止入场）",
+      "area": "千驮谷"
+    },
+    "kinone-shogi": {
+      "name": "棋之音（将棋会馆）",
+      "description": "位于日本将棋联盟将棋会馆所在大楼1楼的设施，设有售卖将棋用品和限定商品的商店、可对弈的道场以及咖啡馆。",
+      "address": "东京都涩谷区千驮谷1-18-5 Hulic将棋会馆千驮谷大厦1楼",
+      "opening_hours": "10:00〜21:00（咖啡馆最后点单 20:30），年末年初休息",
+      "area": "千驮谷"
+    },
+    "kyu-asakura-house": {
+      "name": "旧朝仓家住宅",
+      "description": "建于大正8年（1919年）的重要文化财宅邸，可参观大正时期的两层住宅与回游式庭园。普通票500日元。",
+      "address": "东京都涩谷区猿乐町29-20",
+      "opening_hours": "10:00〜18:00（11〜2月至16:30，闭馆前30分钟停止入馆），周一（逢节假日则顺延至其后的工作日）及12月29日〜1月3日休馆",
+      "area": "代官山"
+    },
+    "meiji-jingu-gyoen": {
+      "name": "明治神宫御苑",
+      "description": "位于明治神宫境内的庭园。有约150种1,500株花菖蒲盛开的菖蒲田和涌泉“清正井”。入苑费500日元。",
+      "address": "东京都涩谷区代代木神园町1-1",
+      "opening_hours": "3〜10月 9:00〜16:30，11〜2月 9:00〜16:00，6月 8:00〜17:00（周末至18:00），全年无休",
+      "area": "代代木"
+    },
+    "takeshita-street": {
+      "name": "竹下通",
+      "description": "从原宿站竹下口延伸至明治通的商店街。时尚、杂货和甜品店林立，吸引国内外游客到访。",
+      "address": "东京都涩谷区神宫前1丁目",
+      "opening_hours": "可自由漫步（11:00〜18:00为步行者专用），营业时间因店铺而异",
+      "area": "原宿"
+    },
+    "yebisu-brewery-tokyo": {
+      "name": "YEBISU BREWERY TOKYO",
+      "description": "位于惠比寿花园广场的惠比寿啤酒体验设施。营业日和营业时间请查看官方网站。",
+      "address": "东京都涩谷区惠比寿4-20-1 惠比寿花园广场内",
+      "opening_hours": null,
+      "area": "惠比寿"
+    },
+    "pokemon-center-shibuya": {
+      "name": "宝可梦中心涩谷",
+      "description": "位于涩谷PARCO 6楼的宝可梦官方商店。除周边商品外，还可在“宝可梦设计实验室”订制原创设计的T恤等。",
+      "address": "东京都涩谷区宇田川町15-1 涩谷PARCO 6楼",
+      "opening_hours": "10:00〜21:00",
+      "area": "涩谷・宇田川町"
+    },
+    "nintendo-tokyo": {
+      "name": "Nintendo TOKYO",
+      "description": "位于涩谷PARCO 6楼的任天堂直营官方商店。营业日以涩谷PARCO为准，拥挤时可能发放号码牌。",
+      "address": "东京都涩谷区宇田川町15-1 涩谷PARCO 6楼",
+      "opening_hours": null,
+      "area": "涩谷・宇田川町"
+    },
+    "kiddy-land-harajuku": {
+      "name": "KIDDY LAND原宿店",
+      "description": "位于表参道沿线的角色周边与玩具专卖店。各楼层设有人气角色专区，并举办限时快闪活动。",
+      "address": "东京都涩谷区神宫前6-1-9",
+      "opening_hours": "11:00〜20:00（可能变更）",
+      "area": "表参道"
+    },
+    "mandarake-shibuya": {
+      "name": "Mandarake涩谷店",
+      "description": "位于涩谷BEAM地下2楼的二手专卖店，经营漫画、同人志、玩具等，也提供收购服务。",
+      "address": "东京都涩谷区宇田川町31-2 涩谷BEAM B2楼",
+      "opening_hours": "12:00〜20:00，全年无休",
+      "area": "涩谷・宇田川町"
+    },
+    "spbs-honten": {
+      "name": "SPBS总店（SHIBUYA PUBLISHING & BOOKSELLERS）",
+      "description": "2007年创立于奥涩谷神山町的书店。以文化、艺术、文学类书籍为主，也备有ZINE和独立出版物。",
+      "address": "东京都涩谷区神山町17-3 Terrace神山1楼",
+      "opening_hours": "11:00〜21:00，不定期休息",
+      "area": "奥涩谷"
+    },
+    "shibuya-loft": {
+      "name": "涩谷LOFT",
+      "description": "位于宇田川町的生活杂货专卖店。经营文具、化妆品、厨房用品等，也举办角色和化妆品的限时快闪活动。",
+      "address": "东京都涩谷区宇田川町18-2",
+      "opening_hours": "11:00〜21:00",
+      "area": "涩谷・宇田川町"
     }
   }
 }
